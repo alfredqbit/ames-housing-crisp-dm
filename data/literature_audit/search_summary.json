@@ -1,0 +1,66 @@
+{
+ "search_date": "2026-11-27",
+ "window": "2019-01-01 to 2026-11-27",
+ "queries": {
+  "openalex_ames_housing": 84,
+  "openalex_ames_house_price": 48,
+  "crossref_title_first60": 60,
+  "crossref_total_matches": 589134
+ },
+ "records_identified": 192,
+ "unique_records": 149,
+ "excluded_at_title": 104,
+ "kept_for_retrieval": 45,
+ "title_exclusions": {
+  "type": 32,
+  "year": 1,
+  "crossref_only_title_without_ames": 32,
+  "not_house_price_title": 27,
+  "other_market": 9,
+  "non_english_title": 3
+ },
+ "not_read": 27,
+ "not_read_reasons": {
+  "no DOI": 2,
+  "IEEE Xplore": 12,
+  "paywall": 4,
+  "site or file problems": 9
+ },
+ "full_text_read": 18,
+ "excluded_at_eligibility": 1,
+ "included": 17,
+ "validation": {
+  "single split": 9,
+  "k-fold CV": 4,
+  "none (in-sample)": 1,
+  "not reported": 3
+ },
+ "repeated_resampling": 0,
+ "preprocessing": {
+  "inside pipeline": 1,
+  "whole data before split": 5,
+  "no split": 1,
+  "not reported": 10
+ },
+ "uncertainty": {
+  "test or interval": 2,
+  "spread only": 2,
+  "coefficients only": 1,
+  "none": 12
+ },
+ "beyond": {
+  "time or other data": 0,
+  "Kaggle leaderboard": 1,
+  "no": 16
+ },
+ "code_link": 1,
+ "metric_counts": {
+  "RMSE": 11,
+  "R2": 10,
+  "MAE": 8,
+  "MSE": 6,
+  "RMSLE": 3,
+  "MAPE": 2
+ },
+ "upper95_zero_of_n": 0.16156611126074016
+}

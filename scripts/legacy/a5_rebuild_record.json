@@ -1,0 +1,38 @@
+{
+ "what": "Hold-out results of the rebuild of the study from its written report (Assignment 5, delivered 2026-11-05), copied from that assignment's results.json",
+ "holdout_full_model": {
+  "rmsle": 0.11302970946946372,
+  "mae_usd": 12616.171886505084
+ },
+ "holdout_rfe_subset": {
+  "rmsle": 0.12192299066878207,
+  "mae_usd": 14144.1492592666
+ },
+ "holdout_boosting_full": {
+  "rmsle": 0.12035881765937506,
+  "mae_usd": 13671.453138708213
+ },
+ "split_rule": "np.random.default_rng(7255).permutation(1460)[:292] as hold-out (the original study used train_test_split(test_size=0.2, random_state=7255, stratify=price decile))",
+ "created_features_defined_differently": {
+  "original": [
+   "QualxSF = OverallQual x TotalSF",
+   "QualxAge = OverallQual x HouseAge",
+   "GrLivArea_sq = GrLivArea squared",
+   "RoomsPerArea = 1000 x TotRmsAbvGrd / GrLivArea"
+  ],
+  "rebuild": [
+   "QualSF = OverallQual x GrLivArea",
+   "BsmtFinRatio = (BsmtFinSF1 + BsmtFinSF2) / TotalBsmtSF",
+   "AvgRoomSF = GrLivArea / TotRmsAbvGrd",
+   "LotRatio = GrLivArea / LotArea"
+  ]
+ },
+ "n_created_features": 20,
+ "n_created_defined_differently": 4,
+ "other_differences": [
+  "one-hot encoding pooled categories with fewer than 10 houses (the original kept every category)",
+  "ridge penalty grid of 60 values (the original used 30)",
+  "boosting without the minimum leaf size of 10 and the L2 penalty of 1 of the original",
+  "garage year of houses without a garage set to 0 with garage age 0 (the original set it to the year built)"
+ ]
+}

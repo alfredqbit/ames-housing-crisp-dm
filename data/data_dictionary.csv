@@ -1,0 +1,82 @@
+column,role,type_in_file,description,missing,distinct_values,missing_means,treatment_in_the_ladder
+Id,identifier,numeric,Row identifier,0,1460,,not used
+MSSubClass,predictor,numeric,"Building class, a numeric code for the type of dwelling",0,15,,"categorical from S1 on (a code, not a quantity)"
+MSZoning,predictor,categorical,Zoning class of the property,0,5,,one-hot encoded
+LotFrontage,predictor,numeric,Length of street bordering the lot (feet),259,110,unknown value,numeric
+LotArea,predictor,numeric,Area of the lot (sq ft),0,1073,,numeric
+Street,predictor,categorical,Surface of the access road,0,2,,one-hot encoded
+Alley,predictor,categorical,"Surface of the alley access, if any",1369,2,the house lacks the feature,one-hot encoded
+LotShape,predictor,categorical,Regularity of the lot's shape,0,4,,integer code from S2 on (ordered scale)
+LandContour,predictor,categorical,How level the lot is,0,4,,one-hot encoded
+Utilities,predictor,categorical,Utilities connected to the property,0,2,,integer code from S2 on (ordered scale)
+LotConfig,predictor,categorical,"Position of the lot (inside, corner, cul-de-sac)",0,5,,one-hot encoded
+LandSlope,predictor,categorical,Slope of the lot,0,3,,integer code from S2 on (ordered scale)
+Neighborhood,predictor,categorical,Neighborhood within the city of Ames,0,25,,one-hot encoded
+Condition1,predictor,categorical,"Nearness to a main road, a railroad, or a park",0,9,,one-hot encoded
+Condition2,predictor,categorical,"A second such condition, if present",0,8,,one-hot encoded
+BldgType,predictor,categorical,"Kind of building (single-family, duplex, townhouse)",0,5,,one-hot encoded
+HouseStyle,predictor,categorical,Number of stories and style,0,8,,one-hot encoded
+OverallQual,predictor,numeric,"Rating of materials and finish, 1 to 10",0,10,,numeric
+OverallCond,predictor,numeric,"Rating of overall condition, 1 to 10",0,9,,numeric
+YearBuilt,predictor,numeric,Year of construction,0,112,,numeric
+YearRemodAdd,predictor,numeric,Year of the last remodeling or addition (year built if none),0,61,,numeric
+RoofStyle,predictor,categorical,Shape of the roof,0,6,,one-hot encoded
+RoofMatl,predictor,categorical,Roofing material,0,8,,one-hot encoded
+Exterior1st,predictor,categorical,Main exterior covering,0,15,,one-hot encoded
+Exterior2nd,predictor,categorical,"Second exterior covering, if any",0,16,,one-hot encoded
+MasVnrType,predictor,categorical,Kind of masonry veneer,8,4,unknown value,one-hot encoded
+MasVnrArea,predictor,numeric,Area of masonry veneer (sq ft),8,327,unknown value,numeric
+ExterQual,predictor,categorical,Quality of the exterior material,0,4,,integer code from S2 on (ordered scale)
+ExterCond,predictor,categorical,Present condition of the exterior,0,5,,integer code from S2 on (ordered scale)
+Foundation,predictor,categorical,Kind of foundation,0,6,,one-hot encoded
+BsmtQual,predictor,categorical,"Height of the basement, as a quality rating",37,4,the house lacks the feature,integer code from S2 on (ordered scale)
+BsmtCond,predictor,categorical,Condition of the basement,37,4,the house lacks the feature,integer code from S2 on (ordered scale)
+BsmtExposure,predictor,categorical,Walkout or garden-level exposure of the basement,38,4,the house lacks the feature,integer code from S2 on (ordered scale)
+BsmtFinType1,predictor,categorical,Rating of the first finished basement area,37,6,the house lacks the feature,integer code from S2 on (ordered scale)
+BsmtFinSF1,predictor,numeric,Size of the first finished basement area (sq ft),0,637,,numeric
+BsmtFinType2,predictor,categorical,Rating of a second finished basement area,38,6,the house lacks the feature,integer code from S2 on (ordered scale)
+BsmtFinSF2,predictor,numeric,Size of the second finished basement area (sq ft),0,144,,numeric
+BsmtUnfSF,predictor,numeric,Unfinished basement area (sq ft),0,780,,numeric
+TotalBsmtSF,predictor,numeric,Total basement area (sq ft),0,721,,numeric
+Heating,predictor,categorical,Kind of heating,0,6,,one-hot encoded
+HeatingQC,predictor,categorical,Quality and condition of the heating,0,5,,integer code from S2 on (ordered scale)
+CentralAir,predictor,categorical,Central air conditioning (yes or no),0,2,,one-hot encoded
+Electrical,predictor,categorical,Electrical system,1,5,unknown value,one-hot encoded
+1stFlrSF,predictor,numeric,First-floor area (sq ft),0,753,,numeric
+2ndFlrSF,predictor,numeric,Second-floor area (sq ft),0,417,,numeric
+LowQualFinSF,predictor,numeric,"Finished area of low quality, all floors (sq ft)",0,24,,numeric
+GrLivArea,predictor,numeric,Living area above ground (sq ft),0,861,,numeric
+BsmtFullBath,predictor,numeric,Full bathrooms in the basement,0,4,,numeric
+BsmtHalfBath,predictor,numeric,Half bathrooms in the basement,0,3,,numeric
+FullBath,predictor,numeric,Full bathrooms above ground,0,4,,numeric
+HalfBath,predictor,numeric,Half bathrooms above ground,0,3,,numeric
+BedroomAbvGr,predictor,numeric,Bedrooms above ground,0,8,,numeric
+KitchenAbvGr,predictor,numeric,Kitchens above ground,0,4,,numeric
+KitchenQual,predictor,categorical,Quality of the kitchen,0,4,,integer code from S2 on (ordered scale)
+TotRmsAbvGrd,predictor,numeric,"Rooms above ground, not counting bathrooms",0,12,,numeric
+Functional,predictor,categorical,Functionality rating (typical to severely damaged),0,7,,integer code from S2 on (ordered scale)
+Fireplaces,predictor,numeric,Number of fireplaces,0,4,,numeric
+FireplaceQu,predictor,categorical,Quality of the fireplace,690,5,the house lacks the feature,integer code from S2 on (ordered scale)
+GarageType,predictor,categorical,Location of the garage,81,6,the house lacks the feature,one-hot encoded
+GarageYrBlt,predictor,numeric,Year the garage was built,81,97,the house lacks the feature,numeric
+GarageFinish,predictor,categorical,Interior finish of the garage,81,3,the house lacks the feature,integer code from S2 on (ordered scale)
+GarageCars,predictor,numeric,Capacity of the garage in cars,0,5,,numeric
+GarageArea,predictor,numeric,Area of the garage (sq ft),0,441,,numeric
+GarageQual,predictor,categorical,Quality of the garage,81,5,the house lacks the feature,integer code from S2 on (ordered scale)
+GarageCond,predictor,categorical,Condition of the garage,81,5,the house lacks the feature,integer code from S2 on (ordered scale)
+PavedDrive,predictor,categorical,Paving of the driveway,0,3,,integer code from S2 on (ordered scale)
+WoodDeckSF,predictor,numeric,Area of wood deck (sq ft),0,274,,numeric
+OpenPorchSF,predictor,numeric,Area of open porch (sq ft),0,202,,numeric
+EnclosedPorch,predictor,numeric,Area of enclosed porch (sq ft),0,120,,numeric
+3SsnPorch,predictor,numeric,Area of three-season porch (sq ft),0,20,,numeric
+ScreenPorch,predictor,numeric,Area of screened porch (sq ft),0,76,,numeric
+PoolArea,predictor,numeric,Area of the pool (sq ft),0,8,,numeric
+PoolQC,predictor,categorical,Quality of the pool,1453,3,the house lacks the feature,integer code from S2 on (ordered scale)
+Fence,predictor,categorical,Quality of the fence,1179,4,the house lacks the feature,integer code from S2 on (ordered scale)
+MiscFeature,predictor,categorical,"Other feature (shed, second garage, tennis court, and so on)",1406,4,the house lacks the feature,one-hot encoded
+MiscVal,predictor,numeric,Dollar value of the other feature,0,21,,numeric
+MoSold,predictor,numeric,Month of sale,0,12,,numeric
+YrSold,predictor,numeric,Year of sale,0,5,,numeric
+SaleType,predictor,categorical,"Kind of sale contract (warranty deed, new construction, and so on)",0,9,,one-hot encoded
+SaleCondition,predictor,categorical,"Condition of sale (normal, abnormal, partial, family, and so on)",0,6,,one-hot encoded
+SalePrice,target,numeric,Sale price in dollars (the target),0,663,,modeled as log(1 + price)

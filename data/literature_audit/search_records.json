@@ -1,0 +1,1595 @@
+{
+ "10.5281/zenodo.21993498": {
+  "doi": "10.5281/zenodo.21993498",
+  "title": "Ames Housing Dataset",
+  "year": 2026,
+  "type": "dataset",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.54254/2754-1169/2026.ld37972": {
+  "doi": "10.54254/2754-1169/2026.ld37972",
+  "title": "Linear and Nonlinear Models for Ames Housing Prices",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "CR_title"
+  ],
+  "container": "Advances in Economics, Management and Political Sciences"
+ },
+ "10.54691/bcpbm.v38i.4014": {
+  "doi": "10.54691/bcpbm.v38i.4014",
+  "title": "Price Prediction of Ames Housing Through Advanced Regression Techniques",
+  "year": 2023,
+  "type": "article",
+  "cited": 4,
+  "src": [
+   "OA_housing",
+   "OA_houseprice",
+   "CR_title"
+  ],
+  "container": "BCP Business &amp; Management"
+ },
+ "10.1109/i2itcon69735.2026.11747837": {
+  "doi": "10.1109/i2itcon69735.2026.11747837",
+  "title": "Stacked Ensemble Learning for House Price Prediction on the Ames Housing Dataset",
+  "year": 2026,
+  "type": "conference-paper",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice",
+   "CR_title"
+  ],
+  "container": "2026 2nd International Conference on Information, Implementation and Innovation in Technology (I2ITCON)"
+ },
+ "10.54254/2755-2721/45/20241031": {
+  "doi": "10.54254/2755-2721/45/20241031",
+  "title": "Research on predicting Ames housing price based on forward selection regression and principal component regression",
+  "year": 2024,
+  "type": "article",
+  "cited": 2,
+  "src": [
+   "OA_housing",
+   "CR_title"
+  ],
+  "container": "Applied and Computational Engineering"
+ },
+ "10.1016/j.dib.2025.112155": {
+  "doi": "10.1016/j.dib.2025.112155",
+  "title": "Spatializing Ames: Complementing the Ames, IA housing dataset for spatial social-ecological analysis",
+  "year": 2025,
+  "type": "data-paper",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "CR_title"
+  ],
+  "container": "Data in Brief"
+ },
+ "theamesiowahousingdatarpackageameshousingversion004": {
+  "doi": "",
+  "title": "The Ames Iowa Housing Data [R package AmesHousing version 0.0.4]",
+  "year": 2020,
+  "type": "software",
+  "cited": 3,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.20944/preprints202511.1759.v1": {
+  "doi": "10.20944/preprints202511.1759.v1",
+  "title": "Feature Engineering and Predictive Modeling for Housing Prices: A Case Study Using the Ames, Iowa Dataset",
+  "year": 2025,
+  "type": "preprint",
+  "cited": 2,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.12341/jssms14109": {
+  "doi": "10.12341/jssms14109",
+  "title": "Semi-Varying Coefficient Models Explore the Housing Price Problem for AMES City of Iowa State in American",
+  "year": 2021,
+  "type": "article",
+  "cited": 1,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1007/978-3-030-30967-1_9": {
+  "doi": "10.1007/978-3-030-30967-1_9",
+  "title": "Optimizing Ensemble Weights for Machine Learning Models: A Case Study for Housing Price Prediction",
+  "year": 2019,
+  "type": "conference-paper",
+  "cited": 60,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.1108/ijhma-02-2022-0025": {
+  "doi": "10.1108/ijhma-02-2022-0025",
+  "title": "Explainable housing price prediction with determinant analysis",
+  "year": 2022,
+  "type": "article",
+  "cited": 31,
+  "src": [
+   "OA_housing",
+   "OA_houseprice",
+   "CR_title"
+  ],
+  "container": "International Journal of Housing Markets and Analysis"
+ },
+ "10.54097/xbqqjf85": {
+  "doi": "10.54097/xbqqjf85",
+  "title": "A Stable and Interpretable NNLS Ensemble for House Price Prediction on the Ames Dataset",
+  "year": 2025,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice",
+   "CR_title"
+  ],
+  "container": "Highlights in Business, Economics and Management"
+ },
+ "studenthousingcooperativeswouldahousingcooperativebenefitstudentsatiowastate": {
+  "doi": "",
+  "title": "Student Housing Cooperatives: Would a Housing Cooperative Benefit Students at Iowa State?",
+  "year": 2019,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.54254/2755-2721/46/20241300": {
+  "doi": "10.54254/2755-2721/46/20241300",
+  "title": "Prediction of second-hand house prices in Ames city based on data mining",
+  "year": 2024,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.54254/2753-8818/2026.36726": {
+  "doi": "10.54254/2753-8818/2026.36726",
+  "title": "Housing Price Modelling with Multiple Linear Regression and Regularisation",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.23977/autml.2023.040103": {
+  "doi": "10.23977/autml.2023.040103",
+  "title": "House Price Forecasting in Ames Based on Bayesian Regularized BP Neural Network",
+  "year": 2023,
+  "type": "article",
+  "cited": 4,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.1201/9781042015863-49": {
+  "doi": "10.1201/9781042015863-49",
+  "title": "Predicting the Market: A Critical Review of Machine and Deep Learning Approaches for Housing Price Prediction",
+  "year": 2026,
+  "type": "book-chapter",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.56397/jwe.2023.09.03": {
+  "doi": "10.56397/jwe.2023.09.03",
+  "title": "Housing Price Prediction Using Machine Learning Algorithm",
+  "year": 2023,
+  "type": "article",
+  "cited": 13,
+  "src": [
+   "OA_housing",
+   "CR_title"
+  ],
+  "container": "Journal of World Economy"
+ },
+ "10.54254/2754-1169/50/20230596": {
+  "doi": "10.54254/2754-1169/50/20230596",
+  "title": "Empowering Home Buyers: A Data-Ddriven Approach to Real Estate Pricing in Ames, Iowa",
+  "year": 2023,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "anefficientandinterpretablexgboostframeworkforhousingpricepredictionenhancements": {
+  "doi": "",
+  "title": "An Efficient and Interpretable XGBoost Framework for Housing Price Prediction: Enhancements in Accuracy and Computational Performance",
+  "year": 2024,
+  "type": "article",
+  "cited": 1,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.82553/josc.2026.202604241237962": {
+  "doi": "10.82553/josc.2026.202604241237962",
+  "title": "TinyML Based Optimization of Nonlinear Models for Housing Price Prediction on Resource Constrained Embedded Systems",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.54254/2754-1169/85/20240870": {
+  "doi": "10.54254/2754-1169/85/20240870",
+  "title": "House Price Prediction Based on Machine Learning Algorithms - Taking Ames as an Example",
+  "year": 2024,
+  "type": "article",
+  "cited": 2,
+  "src": [
+   "OA_housing",
+   "OA_houseprice",
+   "CR_title"
+  ],
+  "container": "Advances in Economics, Management and Political Sciences"
+ },
+ "10.3390/realestate3040022": {
+  "doi": "10.3390/realestate3040022",
+  "title": "Identifying Predictively Essential Information in Machine Learning: An Econometric-Guided Framework with Cross-Dataset Evidence from Housing Markets",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.54097/hset.v39i.6638": {
+  "doi": "10.54097/hset.v39i.6638",
+  "title": "Comparative Analysis of Machine Learning Performance in House Price Prediction for Ames Iowa",
+  "year": 2023,
+  "type": "article",
+  "cited": 3,
+  "src": [
+   "OA_housing",
+   "OA_houseprice",
+   "CR_title"
+  ],
+  "container": "Highlights in Science, Engineering and Technology"
+ },
+ "10.12677/fia.2026.154110": {
+  "doi": "10.12677/fia.2026.154110",
+  "title": "House Price Prediction Based on the Ames Dataset\u2014Model Comparison and Hyperparameter Optimization",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice",
+   "CR_title"
+  ],
+  "container": "Frontiers of International Accounting"
+ },
+ "10.1080/10527001.2020.1849929": {
+  "doi": "10.1080/10527001.2020.1849929",
+  "title": "Does the Written Word Matter? The Role of Uncovering and Utilizing Information from Written Comments in Housing Ads",
+  "year": 2020,
+  "type": "article",
+  "cited": 13,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.54254/2753-8818/2026.dl34409": {
+  "doi": "10.54254/2753-8818/2026.dl34409",
+  "title": "Feature Attribution and Error Diagnosis of a Random Forest Housing Price Prediction Model Integrating SHAP and LIME",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.5281/zenodo.21803841": {
+  "doi": "10.5281/zenodo.21803841",
+  "title": "House Price Prediction with Regularized Regression",
+  "year": 2026,
+  "type": "software",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.63503/c.acset.2025.20": {
+  "doi": "10.63503/c.acset.2025.20",
+  "title": "HOUSE PRICE PREDICTION USING LINEAR REGRESSION",
+  "year": 2025,
+  "type": "conference-paper",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.54691/bcpbm.v36i.3378": {
+  "doi": "10.54691/bcpbm.v36i.3378",
+  "title": "The real estate price prediction of US prediction based on multi-factorial linear regression models",
+  "year": 2023,
+  "type": "article",
+  "cited": 5,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1109/wids-psu54548.2022.00015": {
+  "doi": "10.1109/wids-psu54548.2022.00015",
+  "title": "Analysis of the Dimensionality Issues in House Price Forecasting Modeling",
+  "year": 2022,
+  "type": "conference-paper",
+  "cited": 12,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.48550/arxiv.2610.09525": {
+  "doi": "10.48550/arxiv.2610.09525",
+  "title": "Align Before You Combine: Reference Space Calibration for Supervision Without Ground Truth",
+  "year": 2026,
+  "type": "preprint",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.48550/arxiv.2409.02130": {
+  "doi": "10.48550/arxiv.2409.02130",
+  "title": "From Predictive Importance to Causality: Which Machine Learning Model Reflects Reality?",
+  "year": 2024,
+  "type": "preprint",
+  "cited": 2,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.54097/hbem.v21i.14541": {
+  "doi": "10.54097/hbem.v21i.14541",
+  "title": "Enhancing Neural Network with Particle Swarm: A House Price Prediction Case",
+  "year": 2023,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.9734/jerr/2026/v28i51905": {
+  "doi": "10.9734/jerr/2026/v28i51905",
+  "title": "Machine Learning Algorithms for House Price Prediction: A Comparative Study",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.1201/9780367816377-21": {
+  "doi": "10.1201/9780367816377-21",
+  "title": "Hierarchical Clustering",
+  "year": 2019,
+  "type": "book-chapter",
+  "cited": 3,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1201/9781315108230-3": {
+  "doi": "10.1201/9781315108230-3",
+  "title": "A Review of the Predictive Modeling Process",
+  "year": 2019,
+  "type": "book-chapter",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1016/b978-0-443-15845-2.00007-4": {
+  "doi": "10.1016/b978-0-443-15845-2.00007-4",
+  "title": "Visualizing data for understanding",
+  "year": 2025,
+  "type": "book-chapter",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1201/9781315108230-7": {
+  "doi": "10.1201/9781315108230-7",
+  "title": "Detecting Interaction Effects",
+  "year": 2019,
+  "type": "book-chapter",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "predictinghousepriceswithmachinelearningmethods": {
+  "doi": "",
+  "title": "Predicting house prices with machine learning methods",
+  "year": 2019,
+  "type": "dissertation",
+  "cited": 9,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.1201/9781003402848-9": {
+  "doi": "10.1201/9781003402848-9",
+  "title": "Preprocessing",
+  "year": 2023,
+  "type": "book-chapter",
+  "cited": 3,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1109/aiiot58121.2023.10174323": {
+  "doi": "10.1109/aiiot58121.2023.10174323",
+  "title": "REALM: Automating Real Estate Appraisal with Machine Learning Models",
+  "year": 2023,
+  "type": "conference-paper",
+  "cited": 7,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.12957/cadinf.2025.91017": {
+  "doi": "10.12957/cadinf.2025.91017",
+  "title": "An\u00e1lise preditiva de pre\u00e7os imobili\u00e1rios utilizando t\u00e9cnicas de aprendizado supervisionado.",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.3390/math13132152": {
+  "doi": "10.3390/math13132152",
+  "title": "Scalable SHAP-Informed Neural Network",
+  "year": 2025,
+  "type": "article",
+  "cited": 5,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1109/wids-psu61003.2024.00038": {
+  "doi": "10.1109/wids-psu61003.2024.00038",
+  "title": "Assessment of the Hybrid Deep Learning Models and Hedonic Pricing Model for House Price Prediction",
+  "year": 2024,
+  "type": "conference-paper",
+  "cited": 9,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.62051/e9x5cc73": {
+  "doi": "10.62051/e9x5cc73",
+  "title": "Predicting House Prices Using Machine Learning Models",
+  "year": 2025,
+  "type": "article",
+  "cited": 2,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.2139/ssrn.7211120": {
+  "doi": "10.2139/ssrn.7211120",
+  "title": "The Cost of Complexity: A Benchmark of Linear and Tree-Ensemble Models on Structured Tabular Data",
+  "year": 2026,
+  "type": "preprint",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.52465/josre.v2i1.176": {
+  "doi": "10.52465/josre.v2i1.176",
+  "title": "Optimization house price prediction model using gradient boosted regression trees (GBRT) and xgboost algorithm",
+  "year": 2023,
+  "type": "article",
+  "cited": 7,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "": {
+  "doi": "",
+  "title": "\u041c\u0435\u0442\u043e\u0434\u0438 \u043c\u0430\u0448\u0438\u043d\u043d\u043e\u0433\u043e \u043d\u0430\u0432\u0447\u0430\u043d\u043d\u044f \u0434\u043b\u044f \u043f\u0435\u0440\u0435\u0434\u0431\u0430\u0447\u0435\u043d\u043d\u044f \u0446\u0456\u043d \u043d\u0430 \u0436\u0438\u0442\u043b\u043e",
+  "year": 2026,
+  "type": "dissertation",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.63887/jtie.2026.2.4.13": {
+  "doi": "10.63887/jtie.2026.2.4.13",
+  "title": "A Study on House Price Prediction Based on Multi-Model Fusion: Centered on PCA and Random Forest",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.5281/zenodo.18929530": {
+  "doi": "10.5281/zenodo.18929530",
+  "title": "Analisando o Mercado Imobili\u00e1rio Atrav\u00e9s Da Regress\u00e3o Linear M\u00faltipla",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.3390/analytics3010003": {
+  "doi": "10.3390/analytics3010003",
+  "title": "An Optimal House Price Prediction Algorithm: XGBoost",
+  "year": 2024,
+  "type": "article",
+  "cited": 110,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.1109/worldsuas70880.2026.11767152": {
+  "doi": "10.1109/worldsuas70880.2026.11767152",
+  "title": "SHAP-Driven Feature Selection for Interpretable House Price Prediction Using XGBoost",
+  "year": 2026,
+  "type": "conference-paper",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.3390/computation14110298": {
+  "doi": "10.3390/computation14110298",
+  "title": "Democratizing Quantitative Asset Pricing for SMEs: A Leakage-Aware Ensemble Architecture",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.53560/ppasa(63-2)708": {
+  "doi": "10.53560/ppasa(63-2)708",
+  "title": "A Robust Stacked Ensemble Approach for House Price Prediction",
+  "year": 2026,
+  "type": "article",
+  "cited": 1,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.1007/978-3-032-38436-2_17": {
+  "doi": "10.1007/978-3-032-38436-2_17",
+  "title": "User-Adapted and Interactive Explainability with Knowledge Graphs",
+  "year": 2027,
+  "type": "conference-paper",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1109/isssc66652.2025.11388391": {
+  "doi": "10.1109/isssc66652.2025.11388391",
+  "title": "Accurate House Price Prediction using Ensemble Machine Learning Model",
+  "year": 2025,
+  "type": "conference-paper",
+  "cited": 1,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.2139/ssrn.7299342": {
+  "doi": "10.2139/ssrn.7299342",
+  "title": "Critical Parameter Importance Assessment for Nuclear Reactor Accidents Using XGBoost, a Constrained Genetic Algorithm, and Boruta-RF",
+  "year": 2026,
+  "type": "preprint",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.14419/swvhrx34": {
+  "doi": "10.14419/swvhrx34",
+  "title": "Optimal Biasing Parameter Selection for Shrinkage Estimators in High-Dimensional Multicollinear Systems",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.22167/2675-6528-202603906": {
+  "doi": "10.22167/2675-6528-202603906",
+  "title": "Compara\u00e7\u00e3o entre modelos de regress\u00e3o e aprendizado de m\u00e1quina aplicados \u00e0 previs\u00e3o de pre\u00e7os imobili\u00e1rios",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.3389/fphys.2019.01147": {
+  "doi": "10.3389/fphys.2019.01147",
+  "title": "Influence of Social Isolation During Prolonged Simulated Weightlessness by Hindlimb Unloading",
+  "year": 2019,
+  "type": "article",
+  "cited": 63,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.32515/2664-262x.2025.11(42).1.14-26": {
+  "doi": "10.32515/2664-262x.2025.11(42).1.14-26",
+  "title": "A Data-Driven Approach for Balancing Overfitting and Underfitting in Decision Tree Models",
+  "year": 2025,
+  "type": "article",
+  "cited": 10,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1007/s13198-020-00946-3": {
+  "doi": "10.1007/s13198-020-00946-3",
+  "title": "Big data analytics predicting real estate prices",
+  "year": 2020,
+  "type": "article",
+  "cited": 51,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "socialisolationimpactsselectresponsestosimulatedweightlessness": {
+  "doi": "",
+  "title": "Social Isolation Impacts Select Responses to Simulated Weightlessness",
+  "year": 2019,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "housepricespredictionusingstatisticswithmachinelearning": {
+  "doi": "",
+  "title": "House Prices Prediction Using Statistics with Machine Learning",
+  "year": 2023,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.1007/978-3-031-45630-5_6": {
+  "doi": "10.1007/978-3-031-45630-5_6",
+  "title": "Ordinary Least Squares Regression",
+  "year": 2023,
+  "type": "book-chapter",
+  "cited": 17,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.5281/zenodo.20773103": {
+  "doi": "10.5281/zenodo.20773103",
+  "title": "Structural Symmetry Analysis and Advanced Regression Modeling for the Stabilization and Prediction of Continuous Variables in Sparse Tabular Environments Permanent Preservation Repository: Zenodo Digital Identifier: DOI (Pending Automatic Assignment)",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1109/bdeim55082.2021.00047": {
+  "doi": "10.1109/bdeim55082.2021.00047",
+  "title": "Optimizations of Training Dataset on House Price Estimation",
+  "year": 2021,
+  "type": "conference-paper",
+  "cited": 5,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.3390/econometrics13040049": {
+  "doi": "10.3390/econometrics13040049",
+  "title": "Choosing Right Bayesian Tools: A Comparative Study of Modern Bayesian Methods in Spatial Econometric Models",
+  "year": 2025,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1111/jomf.12930": {
+  "doi": "10.1111/jomf.12930",
+  "title": "Pandemic precarity: COVID \u201019's impact on Mexican and Central American immigrant families",
+  "year": 2023,
+  "type": "article",
+  "cited": 9,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1109/comnetsat63286.2024.10862860": {
+  "doi": "10.1109/comnetsat63286.2024.10862860",
+  "title": "Significant Features for House Price Prediction Using Machine Learning",
+  "year": 2024,
+  "type": "conference-paper",
+  "cited": 4,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.1061/9780784483961.018": {
+  "doi": "10.1061/9780784483961.018",
+  "title": "Characterizing Residential Energy Consumption Patterns in the Rural Midwest",
+  "year": 2022,
+  "type": "conference-paper",
+  "cited": 1,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.5281/zenodo.20057715": {
+  "doi": "10.5281/zenodo.20057715",
+  "title": "House Price Prediction Using Machine Learning: A Regression-Based Approach for Automated Property Valuation",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing",
+   "OA_houseprice"
+  ]
+ },
+ "10.1186/s12954-026-01512-z": {
+  "doi": "10.1186/s12954-026-01512-z",
+  "title": "Substance use treatment utilization and unmet demand among recently incarcerated syringe services program participants in Washington state",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.31274/air.26504": {
+  "doi": "10.31274/air.26504",
+  "title": "Effects of commercially available toys for piglets with intact teeth on sow teat damage",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1109/aero47225.2020.9172595": {
+  "doi": "10.1109/aero47225.2020.9172595",
+  "title": "PHALANX: Expendable projectile sensor networks for planetary exploration",
+  "year": 2020,
+  "type": "conference-paper",
+  "cited": 7,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1177/24705470261437060": {
+  "doi": "10.1177/24705470261437060",
+  "title": "When Stress Accumulates: Interacting Effects of Childhood Adversity, Multidimensional Victimization, and Protective Resources on Adolescent Suicidal Behaviors",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1152/physiol.2024.39.s1.1751": {
+  "doi": "10.1152/physiol.2024.39.s1.1751",
+  "title": "A Prebiotic Diet Increases Cardiovascular Adaptability Under Hypergravity-Induced Stress",
+  "year": 2024,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1212/wnl.0000000000217548": {
+  "doi": "10.1212/wnl.0000000000217548",
+  "title": "Beliefs and Behaviors Shaping Community Engagement in Preventative Care for Brain and Heart Disease: A Qualitative Focus Group Study (P5-20.005)",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.20378/irb-58759": {
+  "doi": "10.20378/irb-58759",
+  "title": "Investigating the wage and wealth consequences of temporary employment in and outside of Europe",
+  "year": 2023,
+  "type": "dissertation",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1215/00021482-10795965": {
+  "doi": "10.1215/00021482-10795965",
+  "title": "Study USA",
+  "year": 2023,
+  "type": "article",
+  "cited": 2,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "windspeedineasilyassembledpremiseswithdifferentdesignconstructionsforsidecurtain": {
+  "doi": "",
+  "title": "Wind speed in easily assembled premises with different design constructions for side curtains in winter",
+  "year": 2021,
+  "type": "article",
+  "cited": 3,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1097/phh.0000000000002288": {
+  "doi": "10.1097/phh.0000000000002288",
+  "title": "From Skittish to Skilled: Policy Engagement Needs to Be Our Superpower",
+  "year": 2025,
+  "type": "article",
+  "cited": 3,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.1086/723098": {
+  "doi": "10.1086/723098",
+  "title": "Index",
+  "year": 2022,
+  "type": "paratext",
+  "cited": 0,
+  "src": [
+   "OA_housing"
+  ]
+ },
+ "10.54254/2755-2721/55/20241483": {
+  "doi": "10.54254/2755-2721/55/20241483",
+  "title": "House price prediction using machine learning for Ames, Iowa",
+  "year": 2024,
+  "type": "article",
+  "cited": 4,
+  "src": [
+   "OA_houseprice",
+   "CR_title"
+  ],
+  "container": "Applied and Computational Engineering"
+ },
+ "housepriceprediction": {
+  "doi": "",
+  "title": "House Price Prediction",
+  "year": 2020,
+  "type": "dissertation",
+  "cited": 4,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1109/swc65939.2025.00055": {
+  "doi": "10.1109/swc65939.2025.00055",
+  "title": "Advanced Machine Learning for House Price Prediction",
+  "year": 2025,
+  "type": "conference-paper",
+  "cited": 0,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1109/ickecs65700.2025.11035241": {
+  "doi": "10.1109/ickecs65700.2025.11035241",
+  "title": "Predicting House Prices Using Various Machine Learning Algorithms",
+  "year": 2025,
+  "type": "conference-paper",
+  "cited": 0,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.4236/oalib.1108346": {
+  "doi": "10.4236/oalib.1108346",
+  "title": "Incorporating Multiple Linear Regression in Predicting the House Prices Using a Big Real Estate Dataset with 80 Independent Variables",
+  "year": 2022,
+  "type": "article",
+  "cited": 20,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1109/aic61668.2024.10730866": {
+  "doi": "10.1109/aic61668.2024.10730866",
+  "title": "Extensive Data Preprocessing and Exploratory Data Analysis for House Price Prediction using Machine Learning and Deep Learning with an Introduction to AutoML Technologies",
+  "year": 2024,
+  "type": "conference-paper",
+  "cited": 3,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1007/978-981-92-3551-3_16": {
+  "doi": "10.1007/978-981-92-3551-3_16",
+  "title": "Bi-dimensional Plug-in Enhancement for Tabular Learning: Explicit Feature and Sample Interaction for House Price Prediction",
+  "year": 2026,
+  "type": "conference-paper",
+  "cited": 0,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1109/access.2023.3284549": {
+  "doi": "10.1109/access.2023.3284549",
+  "title": "Optimal Real Estate Pricing and Offer Acceptance Strategy",
+  "year": 2023,
+  "type": "article",
+  "cited": 6,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.70917/ijcisim-2026-4497": {
+  "doi": "10.70917/ijcisim-2026-4497",
+  "title": "Predictive Modeling of Real Estate Prices Using Machine Learning Techniques",
+  "year": 2026,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.31530/cjnst.2025.1.1.2": {
+  "doi": "10.31530/cjnst.2025.1.1.2",
+  "title": "A Newly Proposed Hybrid Model for Predicting Real Estate Stock Prices in Kurdistan Region of Iraq",
+  "year": 2025,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1109/iit59782.2023.10366490": {
+  "doi": "10.1109/iit59782.2023.10366490",
+  "title": "Quantification of Explainability in Black Box Models using Complexity Measures",
+  "year": 2023,
+  "type": "conference-paper",
+  "cited": 2,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1109/nana56854.2022.00082": {
+  "doi": "10.1109/nana56854.2022.00082",
+  "title": "An optimized prediction algorithm based on XGBoost",
+  "year": 2022,
+  "type": "conference-paper",
+  "cited": 56,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.21203/rs.3.rs-11026230/v1": {
+  "doi": "10.21203/rs.3.rs-11026230/v1",
+  "title": "Spectral Resonance Decomposition: Causal-Invariant Adaptive Basis Modeling with Calibrated Uncertainty",
+  "year": 2026,
+  "type": "preprint",
+  "cited": 0,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1016/j.eswa.2021.115165": {
+  "doi": "10.1016/j.eswa.2021.115165",
+  "title": "Normalized nonconformity measures for automated valuation models",
+  "year": 2021,
+  "type": "article",
+  "cited": 20,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.20415/rhiz/035.e03": {
+  "doi": "10.20415/rhiz/035.e03",
+  "title": "Hometown Queens and Superheroes: Ari Moore\u2019s Queer History of Buffalo",
+  "year": 2019,
+  "type": "article",
+  "cited": 0,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.7326/m19-3775": {
+  "doi": "10.7326/m19-3775",
+  "title": "The American College of Physicians' Endorsement of Single-Payer Reform: A Sea Change for the Medical Profession",
+  "year": 2020,
+  "type": "conference-abstract",
+  "cited": 2,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1093/af/vfae025": {
+  "doi": "10.1093/af/vfae025",
+  "title": "Computational approaches for enteric methane mitigation research: from fermi calculations to artificial intelligence paradigms",
+  "year": 2024,
+  "type": "article",
+  "cited": 9,
+  "src": [
+   "OA_houseprice"
+  ]
+ },
+ "10.1201/9781003501244-66": {
+  "doi": "10.1201/9781003501244-66",
+  "title": "Housing price prediction using multiple regression",
+  "year": 2024,
+  "type": "book-chapter",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Computational Methods in Science and Technology"
+ },
+ "10.1109/icist.2019.8836731": {
+  "doi": "10.1109/icist.2019.8836731",
+  "title": "Housing Price Prediction Based on CNN",
+  "year": 2019,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "2019 9th International Conference on Information Science and Technology (ICIST)"
+ },
+ "10.48175/ijarsct-22501": {
+  "doi": "10.48175/ijarsct-22501",
+  "title": "Housing Price Prediction using Linear Regression",
+  "year": 2024,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "International Journal of Advanced Research in Science, Communication and Technology"
+ },
+ "10.4018/978-1-7998-9220-5.ch163": {
+  "doi": "10.4018/978-1-7998-9220-5.ch163",
+  "title": "Machine Learning for Housing Price Prediction",
+  "year": 2023,
+  "type": "book-chapter",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Encyclopedia of Data Science and Machine Learning"
+ },
+ "10.35940/ijitee.c9741.0111322": {
+  "doi": "10.35940/ijitee.c9741.0111322",
+  "title": "Housing Price Prediction with Machine Learning",
+  "year": 2022,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "International Journal of Innovative Technology and Exploring Engineering"
+ },
+ "10.1109/seb4sdg60871.2024.10629723": {
+  "doi": "10.1109/seb4sdg60871.2024.10629723",
+  "title": "Housing Price Prediction Using Machine Learning Techniques",
+  "year": 2024,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "2024 International Conference on Science, Engineering and Business for Driving Sustainable Development Goals (SEB4SDG)"
+ },
+ "10.12982/cmjs.2022.102": {
+  "doi": "10.12982/cmjs.2022.102",
+  "title": "Housing Price Prediction by Divided Regression Analysis",
+  "year": 2022,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Chiang Mai Journal of Science"
+ },
+ "10.20967/jcscm.2022.03.002": {
+  "doi": "10.20967/jcscm.2022.03.002",
+  "title": "A Literature Survey on Housing Price Prediction",
+  "year": 2022,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Journal of Computer Science &amp; Computational Mathematics"
+ },
+ "10.1109/icseiet58677.2023.10303359": {
+  "doi": "10.1109/icseiet58677.2023.10303359",
+  "title": "Housing Price Prediction Model Using Machine Learning",
+  "year": 2023,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "2023 International Conference on Sustainable Emerging Innovations in Engineering and Technology (ICSEIET)"
+ },
+ "10.48175/ijarsct-15953": {
+  "doi": "10.48175/ijarsct-15953",
+  "title": "Housing Price Prediction using Machine  Learning Technique",
+  "year": 2024,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "International Journal of Advanced Research in Science, Communication and Technology"
+ },
+ "10.23919/ccc58697.2023.10240009": {
+  "doi": "10.23919/ccc58697.2023.10240009",
+  "title": "Housing Price Prediction Based on Data Augmentation",
+  "year": 2023,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "2023 42nd Chinese Control Conference (CCC)"
+ },
+ "10.1007/978-3-032-18211-1_9": {
+  "doi": "10.1007/978-3-032-18211-1_9",
+  "title": "Optimizing Smart Housing: Regression Techniques for Price Prediction",
+  "year": 2026,
+  "type": "book-chapter",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Lecture Notes in Networks and Systems"
+ },
+ "10.1145/3677779.3677831": {
+  "doi": "10.1145/3677779.3677831",
+  "title": "Housing price prediction based on multiple regression algorithms",
+  "year": 2024,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Proceedings of the International Conference on Modeling, Natural Language Processing and Machine Learning"
+ },
+ "10.1109/taai54685.2021.00018": {
+  "doi": "10.1109/taai54685.2021.00018",
+  "title": "Housing Price Prediction by Using Generative Adversarial Networks",
+  "year": 2021,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "2021 International Conference on Technologies and Applications of Artificial Intelligence (TAAI)"
+ },
+ "10.54097/hset.v39i.6696": {
+  "doi": "10.54097/hset.v39i.6696",
+  "title": "Housing Price Prediction Model and Impact Factors Analysis",
+  "year": 2023,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Highlights in Science, Engineering and Technology"
+ },
+ "10.1016/j.procs.2020.06.111": {
+  "doi": "10.1016/j.procs.2020.06.111",
+  "title": "Housing Price Prediction via Improved Machine Learning Techniques",
+  "year": 2020,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Procedia Computer Science"
+ },
+ "10.1155/2021/7678931": {
+  "doi": "10.1155/2021/7678931",
+  "title": "Housing Price Prediction Based on Multiple Linear Regression",
+  "year": 2021,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Scientific Programming"
+ },
+ "10.31219/osf.io/w85z2": {
+  "doi": "10.31219/osf.io/w85z2",
+  "title": "Housing-Price Prediction in Colombia using Machine Learning",
+  "year": 2021,
+  "type": "posted-content",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": ""
+ },
+ "10.2478/remav-2025-0001": {
+  "doi": "10.2478/remav-2025-0001",
+  "title": "Housing Price Prediction - Machine Learning and Geostatistical Methods",
+  "year": 2024,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Real Estate Management and Valuation"
+ },
+ "10.1109/bdicn55575.2022.00114": {
+  "doi": "10.1109/bdicn55575.2022.00114",
+  "title": "A housing price prediction method based on neural network",
+  "year": 2022,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "2022 International Conference on Big Data, Information and Computer Network (BDICN)"
+ },
+ "10.37642/jkremr.2021.24.10": {
+  "doi": "10.37642/jkremr.2021.24.10",
+  "title": "A Study on Housing Price Prediction Using Machine Learning",
+  "year": 2021,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Journal of the Korea Real Estate Management Review"
+ },
+ "10.46793/ebm24.417m": {
+  "doi": "10.46793/ebm24.417m",
+  "title": "HOUSING PRICE PREDICTION USING XGBOOST AND RANDOM FOREST METHODS",
+  "year": 2025,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "ZBORNIK RADOVA"
+ },
+ "10.30574/wjarr.2025.26.3.2302": {
+  "doi": "10.30574/wjarr.2025.26.3.2302",
+  "title": "Gradient boosting regression approach for housing unit price prediction",
+  "year": 2025,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "World Journal of Advanced Research and Reviews"
+ },
+ "10.12677/aam.2020.96098": {
+  "doi": "10.12677/aam.2020.96098",
+  "title": "Commodity Housing Price Prediction Based on GM (1,1) Model",
+  "year": 2020,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Advances in Applied Mathematics"
+ },
+ "10.2139/ssrn.6587098": {
+  "doi": "10.2139/ssrn.6587098",
+  "title": "Real-Time Explainable Housing Price Prediction with Temporal Forecasting",
+  "year": 2026,
+  "type": "posted-content",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": ""
+ },
+ "10.48175/ijarsct-22034": {
+  "doi": "10.48175/ijarsct-22034",
+  "title": "A Study on Housing Price Prediction: Determinants and Effects",
+  "year": 2024,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "International Journal of Advanced Research in Science, Communication and Technology"
+ },
+ "10.54097/5811g474": {
+  "doi": "10.54097/5811g474",
+  "title": "Research on Housing Price Prediction Based on Machine Learning",
+  "year": 2024,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Highlights in Science, Engineering and Technology"
+ },
+ "10.1063/5.0222464": {
+  "doi": "10.1063/5.0222464",
+  "title": "Boston housing price prediction with different machine learning methods",
+  "year": 2024,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "AIP Conference Proceedings"
+ },
+ "10.47191/etj/v10i01.21": {
+  "doi": "10.47191/etj/v10i01.21",
+  "title": "Neighbourhood Component Regression Approach for Housing Unit Price Prediction",
+  "year": 2025,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Engineering and Technology Journal"
+ },
+ "10.1007/978-981-96-8516-5_10": {
+  "doi": "10.1007/978-981-96-8516-5_10",
+  "title": "AI-Enhanced Housing Valuation: Linear Regression for Price Prediction",
+  "year": 2026,
+  "type": "book-chapter",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Lecture Notes in Mechanical Engineering"
+ },
+ "10.54097/ztf2nr57": {
+  "doi": "10.54097/ztf2nr57",
+  "title": "Urban Housing Price Prediction Based on Multiple Linear Regression Mode",
+  "year": 2026,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Journal of Innovation and Development"
+ },
+ "10.61784/wjebr3076": {
+  "doi": "10.61784/wjebr3076",
+  "title": "A HOUSING PRICE PREDICTION MODEL BASED ON BACKPROPAGATION NEURAL NETWORK",
+  "year": 2025,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "World Journal of Economics and Business Research"
+ },
+ "10.12962/j20861206.v40i2.22747": {
+  "doi": "10.12962/j20861206.v40i2.22747",
+  "title": "Comparative Study on Artificial Intelligence Methods in Housing Price Prediction",
+  "year": 2025,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Journal of Civil Engineering"
+ },
+ "10.62051/qjs7y352": {
+  "doi": "10.62051/qjs7y352",
+  "title": "A Comparative Study of Regression Models for Housing Price Prediction",
+  "year": 2024,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Transactions on Computer Science and Intelligent Systems Research"
+ },
+ "10.2991/978-94-6463-005-3_64": {
+  "doi": "10.2991/978-94-6463-005-3_64",
+  "title": "Prediction on Housing Price Based on the Data on Kaggle",
+  "year": 2022,
+  "type": "book-chapter",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Proceedings of the 2022 3rd International Conference on E-commerce and Internet Technology (ECIT 2022)"
+ },
+ "10.35940/ijrte.b1084.0982s1119": {
+  "doi": "10.35940/ijrte.b1084.0982s1119",
+  "title": "Machine Learning Housing Price Prediction in Petaling Jaya, Selangor, Malaysia",
+  "year": 2019,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "International Journal of Recent Technology and Engineering"
+ },
+ "10.54097/d82db373": {
+  "doi": "10.54097/d82db373",
+  "title": "Research on the Price Prediction of Commercial Housing in Beijing",
+  "year": 2024,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Highlights in Business, Economics and Management"
+ },
+ "10.31098/ijmesh.v9i1.3567": {
+  "doi": "10.31098/ijmesh.v9i1.3567",
+  "title": "Improving Housing Price Prediction with Machine Learning: Insights from Yogyakarta",
+  "year": 2025,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "International Journal of Management, Entrepreneurship, Social Science and Humanities"
+ },
+ "10.2991/978-94-6463-370-2_9": {
+  "doi": "10.2991/978-94-6463-370-2_9",
+  "title": "Comparing Linear Regression and Decision Trees for Housing Price Prediction",
+  "year": 2024,
+  "type": "book-chapter",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Advances in Intelligent Systems Research"
+ },
+ "10.1051/itmconf/20269304019": {
+  "doi": "10.1051/itmconf/20269304019",
+  "title": "Feature Correlation and Dimensionality Reduction for Interpretable Housing Price Prediction",
+  "year": 2026,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "ITM Web of Conferences"
+ },
+ "10.22313/reik.2019.17.2.37": {
+  "doi": "10.22313/reik.2019.17.2.37",
+  "title": "A Study on Prediction of Housing Price Using Deep Learning",
+  "year": 2019,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Residential Environment Institute Of Korea"
+ },
+ "10.54097/hset.v44i.7355": {
+  "doi": "10.54097/hset.v44i.7355",
+  "title": "Guangzhou Housing Price Prediction Based On Machine Learning Regression Models",
+  "year": 2023,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Highlights in Science, Engineering and Technology"
+ },
+ "10.1109/icesc57686.2023.10193369": {
+  "doi": "10.1109/icesc57686.2023.10193369",
+  "title": "An Innovative Method for Housing Price Prediction using Least Square - SVM",
+  "year": 2023,
+  "type": "proceedings-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "2023 4th International Conference on Electronics and Sustainable Communication Systems (ICESC)"
+ },
+ "10.71222/1s8mmk10": {
+  "doi": "10.71222/1s8mmk10",
+  "title": "Comparative Study of Machine Learning Models for U.S. Housing Price Prediction",
+  "year": 2026,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "Journal of Computer, Signal, and System Research"
+ },
+ "10.70382/mejnsar.v12i9.081": {
+  "doi": "10.70382/mejnsar.v12i9.081",
+  "title": "HYBRID CONSENSUS-BASED FEATURE SELECTION FRAMEWORK FOR ROBUST HOUSING PRICE PREDICTION",
+  "year": 2026,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "International Journal of Nature and Science Advance Research"
+ },
+ "10.1051/matecconf/201926606015": {
+  "doi": "10.1051/matecconf/201926606015",
+  "title": "Price Prediction Model of Demand and Supply in the Housing Market",
+  "year": 2019,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "MATEC Web of Conferences"
+ },
+ "10.54691/bcpbm.v32i.2985": {
+  "doi": "10.54691/bcpbm.v32i.2985",
+  "title": "Prediction of Housing Price in Beijing Based on Linear Regression Model",
+  "year": 2022,
+  "type": "journal-article",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": "BCP Business &amp; Management"
+ },
+ "10.21203/rs.3.rs-5398303/v2": {
+  "doi": "10.21203/rs.3.rs-5398303/v2",
+  "title": "WITHDRAWN: \u00a0Housing price prediction using numeric and textual data in Karachi\u00a0",
+  "year": 2024,
+  "type": "posted-content",
+  "cited": null,
+  "src": [
+   "CR_title"
+  ],
+  "container": ""
+ }
+}
