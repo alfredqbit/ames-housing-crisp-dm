@@ -3,7 +3,7 @@
 **What a documented sequence of engineered features adds to two models of house prices, and how far that estimate
 can be trusted.**
 
-Project 1, *Implement Best Practices for Reproducible Research in Data Science* · DS7255: Advanced Research Design in
+Project 1, *Implement Best Practices for Reproducible Research in Data Science* · DDS7255: Advanced Research Design in
 Data Science · School of Technology and Engineering, National University · Alfredo Sepúlveda-Jiménez · November 2026
 
 One command reruns every number, table, and figure of the project; a second command compares the rerun with the
