@@ -1,0 +1,21 @@
+feature,family,definition
+TotalSF,totals,TotalBsmtSF + 1stFlrSF + 2ndFlrSF
+TotalBath,totals,FullBath + 0.5 x HalfBath + BsmtFullBath + 0.5 x BsmtHalfBath
+TotalPorchSF,totals,OpenPorchSF + EnclosedPorch + 3SsnPorch + ScreenPorch + WoodDeckSF
+HouseAge,ages,"YrSold - YearBuilt, floored at 0"
+RemodAge,ages,"YrSold - YearRemodAdd, floored at 0"
+GarageAge,ages,"YrSold - GarageYrBlt, floored at 0 (garage year = year built when there is no garage)"
+QualxSF,interactions,OverallQual x TotalSF
+QualxAge,interactions,OverallQual x HouseAge
+GrLivArea_sq,interactions,GrLivArea squared
+OverallQual_sq,interactions,OverallQual squared
+HasPool,indicators,1 if PoolArea > 0
+HasGarage,indicators,1 if GarageArea > 0
+HasBsmt,indicators,1 if TotalBsmtSF > 0
+HasFireplace,indicators,1 if Fireplaces > 0
+Has2ndFlr,indicators,1 if 2ndFlrSF > 0
+Remodeled,indicators,1 if YearRemodAdd differs from YearBuilt
+IsNew,indicators,1 if YrSold equals YearBuilt
+MoSold_sin,cyclic,sin(2 pi MoSold / 12)
+MoSold_cos,cyclic,cos(2 pi MoSold / 12)
+RoomsPerArea,cyclic,1000 x TotRmsAbvGrd / GrLivArea

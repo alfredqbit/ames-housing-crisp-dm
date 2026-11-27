@@ -1,0 +1,9 @@
+id,question,criterion,measure
+C1,RQ1,A step or a ladder changes the error only if the corrected 95% interval of the paired fold differences excludes zero.,"RMSLE over 10 shared folds; corrected resampled t interval (Nadeau & Bengio, 2003)"
+C2,RQ1,"Credit for a step is reported in every order of entry, not only in the order of the ladder.",Shapley value over all 32 combinations of the five steps
+C3,RQ2,A selected subset is without loss only if its difference from the full model cannot be told from zero in cross-validation and does not show a consistent sign over repeated partitions.,nested recursive feature elimination; 100 partitions
+C4,RQ3,"Replicable: the archived code, rerun without change, gives the archived numbers.",configurations and scripted statements that change
+C5,RQ3,Reproducible: the direction of a finding holds on new partitions of the data.,share of 100 partitions with the same sign
+C6,RQ3,"Generalizable: the error on later years, on unseen neighborhoods, and on other kinds of sale is compared with the error on random splits of the same size.","ratio of errors, houses at or below 4,000 sq ft"
+C7,all,"No step that learns from data is fitted outside the resampling, and the evaluation can detect such a leak.",one scikit-learn pipeline per configuration; leak controls; shuffled prices
+C8,all,"One command reruns every number, and a rerun gives the same values.",scripts/run_all.py; scripts/check_reproducibility.py

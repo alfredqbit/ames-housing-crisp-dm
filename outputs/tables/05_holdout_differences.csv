@@ -1,0 +1,5 @@
+difference_in_rmsle,estimate,ci_lo,ci_hi
+ridge regression: engineered minus original features,-0.0028015582871187272,-0.009667429300448683,0.004301088716916207
+gradient boosting: engineered minus original features,-0.006282776438906623,-0.013372712108987933,-4.515993505485032e-06
+engineered features: gradient boosting minus ridge regression,0.0030878604681087995,-0.006870887356565168,0.013224967868175268
+ridge regression: selected subset minus all columns,0.004983321811367472,-0.002496376869792423,0.01188054972952313

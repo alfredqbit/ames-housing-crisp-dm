@@ -1,0 +1,7203 @@
+{
+ "n_leaves": 4175,
+ "only_archived": [],
+ "only_rerun": [],
+ "n_numeric": 3935,
+ "n_numeric_identical": 2738,
+ "n_text": 240,
+ "n_text_identical": 239,
+ "different": [
+  {
+   "path": "/all_configs/hgb | LotFrontage knn/fit_s",
+   "archived": 2.517587947845459,
+   "rerun": 2.3597371578216553,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | LotFrontage mean/fit_s",
+   "archived": 2.4442039489746095,
+   "rerun": 2.1739415168762206,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | LotFrontage median/fit_s",
+   "archived": 2.362021827697754,
+   "rerun": 2.2599627017974853,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | LotFrontage nbhd_median/fit_s",
+   "archived": 2.424124240875244,
+   "rerun": 2.3969533920288084,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA 80% variance/fit_s",
+   "archived": 1.0562679290771484,
+   "rerun": 0.794530987739563,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA 90% variance/fit_s",
+   "archived": 1.294162631034851,
+   "rerun": 0.9848542928695678,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA 95% variance/fit_s",
+   "archived": 1.5130532026290893,
+   "rerun": 1.2077695369720458,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/fit_s",
+   "archived": 2.1115301847457886,
+   "rerun": 1.7254924058914185,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/mae_usd",
+   "archived": 16394.153571796953,
+   "rerun": 16371.408526692021,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/r2",
+   "archived": 0.8846181549889159,
+   "rerun": 0.8849422710115281,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_folds[2]",
+   "archived": 0.15832398949479587,
+   "rerun": 0.15700655609153896,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_folds[3]",
+   "archived": 0.1338984724923939,
+   "rerun": 0.13585192246572644,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_folds[7]",
+   "archived": 0.1327156652747699,
+   "rerun": 0.13257209120513083,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_folds[8]",
+   "archived": 0.1520214200885313,
+   "rerun": 0.14949927061519236,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_mean",
+   "archived": 0.13435690916704707,
+   "rerun": 0.13415393846975682,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_regular",
+   "archived": 0.12646966680755242,
+   "rerun": 0.12622422997053315,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_regular_folds[2]",
+   "archived": 0.15832398949479587,
+   "rerun": 0.15700655609153896,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_regular_folds[3]",
+   "archived": 0.11505691339891974,
+   "rerun": 0.11641065339030801,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_regular_folds[7]",
+   "archived": 0.1297092585280023,
+   "rerun": 0.12958080580192283,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_regular_folds[8]",
+   "archived": 0.1354832963760982,
+   "rerun": 0.1331210741438534,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/rmsle_sd",
+   "archived": 0.012853023238292054,
+   "rerun": 0.012223603810103179,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/hgb | PCA numeric-only 95%/fit_s",
+   "archived": 2.49956271648407,
+   "rerun": 2.304709959030151,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S0 original/fit_s",
+   "archived": 2.7296626329422,
+   "rerun": 2.5161550521850584,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S1 +domain imputation/fit_s",
+   "archived": 2.772330665588379,
+   "rerun": 2.5877785205841066,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S2 +ordinal encoding/fit_s",
+   "archived": 2.201389789581299,
+   "rerun": 2.1468100547790527,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S3 +feature creation/fit_s",
+   "archived": 2.404478144645691,
+   "rerun": 2.3107829332351684,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 +log-skew & scaling/fit_s",
+   "archived": 2.4445969581604006,
+   "rerun": 2.2795663356781004,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus ages/fit_s",
+   "archived": 2.399160075187683,
+   "rerun": 2.252011752128601,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus cyclic/fit_s",
+   "archived": 2.4084758281707765,
+   "rerun": 2.219137358665466,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus indicators/fit_s",
+   "archived": 2.4709587335586547,
+   "rerun": 2.324451446533203,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus interactions/fit_s",
+   "archived": 2.4597146987915037,
+   "rerun": 2.1754734754562377,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus totals/fit_s",
+   "archived": 2.390679883956909,
+   "rerun": 2.2348419189453126,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S5 + rare-level grouping (min 10)/fit_s",
+   "archived": 2.2676391124725344,
+   "rerun": 1.9994911670684814,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S5 + target enc (cross-fitted)/fit_s",
+   "archived": 2.1262353658676147,
+   "rerun": 1.7565977334976197,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S5 +outlier removal/fit_s",
+   "archived": 2.4190869331359863,
+   "rerun": 2.3177300930023192,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | scaler=None/fit_s",
+   "archived": 2.547922897338867,
+   "rerun": 2.311820912361145,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | scaler=standard/fit_s",
+   "archived": 2.437684512138367,
+   "rerun": 2.2573957204818726,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select f_test k=10/fit_s",
+   "archived": 0.7552346467971802,
+   "rerun": 0.5572679758071899,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select f_test k=20/fit_s",
+   "archived": 0.765482497215271,
+   "rerun": 0.6392616271972656,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select f_test k=40/fit_s",
+   "archived": 0.8937374114990234,
+   "rerun": 0.7753325939178467,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select f_test k=80/fit_s",
+   "archived": 1.1922996282577514,
+   "rerun": 1.109842562675476,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select lasso k=10/fit_s",
+   "archived": 0.8854418516159057,
+   "rerun": 0.7206816673278809,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select lasso k=20/fit_s",
+   "archived": 0.9957752704620362,
+   "rerun": 0.7862307786941528,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select lasso k=40/fit_s",
+   "archived": 1.1636195421218871,
+   "rerun": 0.9438099384307861,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select lasso k=80/fit_s",
+   "archived": 1.4007464408874513,
+   "rerun": 1.2085732460021972,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select mutual_info k=10/fit_s",
+   "archived": 1.969383215904236,
+   "rerun": 1.5248351097106934,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select mutual_info k=20/fit_s",
+   "archived": 2.0647391080856323,
+   "rerun": 1.590175700187683,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select mutual_info k=40/fit_s",
+   "archived": 2.2864616394042967,
+   "rerun": 1.7109558820724486,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select mutual_info k=80/fit_s",
+   "archived": 2.444378638267517,
+   "rerun": 1.952958083152771,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select permutation k=10/fit_s",
+   "archived": 0.7060672760009765,
+   "rerun": 0.5397548198699951,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select permutation k=20/fit_s",
+   "archived": 0.7779269456863404,
+   "rerun": 0.6554526567459107,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select permutation k=40/fit_s",
+   "archived": 0.905834150314331,
+   "rerun": 0.8171790599822998,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select permutation k=80/fit_s",
+   "archived": 1.2486069679260254,
+   "rerun": 1.0642688274383545,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/fit_s",
+   "archived": 0.19491896629333497,
+   "rerun": 0.198828387260437,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/mae_usd",
+   "archived": 15599.444596306314,
+   "rerun": 15599.444596307096,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/r2",
+   "archived": 0.8729819157259054,
+   "rerun": 0.8729819157259001,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[0]",
+   "archived": 0.14217935556167932,
+   "rerun": 0.14217935556172073,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[1]",
+   "archived": 0.11579554112391682,
+   "rerun": 0.11579554112391229,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[2]",
+   "archived": 0.139594327283615,
+   "rerun": 0.13959432728363264,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[3]",
+   "archived": 0.1799012087156881,
+   "rerun": 0.17990120871567933,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[4]",
+   "archived": 0.10822418833327724,
+   "rerun": 0.10822418833327947,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[5]",
+   "archived": 0.10749515899277194,
+   "rerun": 0.1074951589927742,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[6]",
+   "archived": 0.19507179236597288,
+   "rerun": 0.19507179236596645,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[7]",
+   "archived": 0.11866445520003925,
+   "rerun": 0.11866445520003172,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[8]",
+   "archived": 0.15238378643177525,
+   "rerun": 0.15238378643177614,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_folds[9]",
+   "archived": 0.1151024468784722,
+   "rerun": 0.11510244687847333,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_mean",
+   "archived": 0.13744122608872084,
+   "rerun": 0.1374412260887246,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular",
+   "archived": 0.11344881907073398,
+   "rerun": 0.11344881907073881,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[0]",
+   "archived": 0.10681897215783363,
+   "rerun": 0.10681897215786763,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[1]",
+   "archived": 0.11579554112391682,
+   "rerun": 0.11579554112391229,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[2]",
+   "archived": 0.139594327283615,
+   "rerun": 0.13959432728363264,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[3]",
+   "archived": 0.09394835926091426,
+   "rerun": 0.09394835926091427,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[4]",
+   "archived": 0.10796344825761488,
+   "rerun": 0.10796344825761801,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[5]",
+   "archived": 0.10749515899277194,
+   "rerun": 0.1074951589927742,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[6]",
+   "archived": 0.11086086089264414,
+   "rerun": 0.11086086089264724,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[7]",
+   "archived": 0.11871407635699101,
+   "rerun": 0.11871407635698134,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[8]",
+   "archived": 0.11819499950256593,
+   "rerun": 0.11819499950256697,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_regular_folds[9]",
+   "archived": 0.1151024468784722,
+   "rerun": 0.11510244687847333,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/rmsle_sd",
+   "archived": 0.030632270943323818,
+   "rerun": 0.03063227094332232,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/fit_s",
+   "archived": 0.19102771282196046,
+   "rerun": 0.19063115119934082,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/mae_usd",
+   "archived": 15588.470795249988,
+   "rerun": 15588.47079524991,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/r2",
+   "archived": 0.8727608284377272,
+   "rerun": 0.8727608284377343,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[0]",
+   "archived": 0.14231822538950128,
+   "rerun": 0.14231822538949432,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[1]",
+   "archived": 0.11535093527843462,
+   "rerun": 0.11535093527843465,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[2]",
+   "archived": 0.13916910964849985,
+   "rerun": 0.13916910964849263,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[3]",
+   "archived": 0.18104250151166715,
+   "rerun": 0.1810425015116653,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[4]",
+   "archived": 0.10820096032670277,
+   "rerun": 0.10820096032670096,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[5]",
+   "archived": 0.10769863487543085,
+   "rerun": 0.10769863487542795,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[6]",
+   "archived": 0.1961307321987335,
+   "rerun": 0.19613073219872873,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[7]",
+   "archived": 0.11829775438966265,
+   "rerun": 0.11829775438964468,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[8]",
+   "archived": 0.15151168704121434,
+   "rerun": 0.15151168704121507,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_folds[9]",
+   "archived": 0.11470454307932948,
+   "rerun": 0.11470454307933248,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_mean",
+   "archived": 0.13744250837391764,
+   "rerun": 0.13744250837391367,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular",
+   "archived": 0.1130891020108169,
+   "rerun": 0.11308910201081288,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[0]",
+   "archived": 0.10646800852465119,
+   "rerun": 0.10646800852464294,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[1]",
+   "archived": 0.11535093527843462,
+   "rerun": 0.11535093527843465,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[2]",
+   "archived": 0.13916910964849985,
+   "rerun": 0.13916910964849263,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[3]",
+   "archived": 0.09427331850193009,
+   "rerun": 0.09427331850193116,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[4]",
+   "archived": 0.10800909276785012,
+   "rerun": 0.10800909276784716,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[5]",
+   "archived": 0.10769863487543085,
+   "rerun": 0.10769863487542795,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[6]",
+   "archived": 0.11039032045895725,
+   "rerun": 0.11039032045895593,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[7]",
+   "archived": 0.1183820385667751,
+   "rerun": 0.1183820385667555,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[8]",
+   "archived": 0.1164450184063106,
+   "rerun": 0.11644501840630848,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_regular_folds[9]",
+   "archived": 0.11470454307932948,
+   "rerun": 0.11470454307933248,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/rmsle_sd",
+   "archived": 0.031057836709478044,
+   "rerun": 0.031057836709478107,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/fit_s",
+   "archived": 0.21094753742218017,
+   "rerun": 0.15927069187164306,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/mae_usd",
+   "archived": 15588.843403406552,
+   "rerun": 15588.843403405768,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/r2",
+   "archived": 0.8727583136370756,
+   "rerun": 0.8727583136370847,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[0]",
+   "archived": 0.14231708544879842,
+   "rerun": 0.14231708544876243,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[1]",
+   "archived": 0.11533895882519998,
+   "rerun": 0.11533895882519436,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[2]",
+   "archived": 0.13916906208988267,
+   "rerun": 0.13916906208987284,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[3]",
+   "archived": 0.18104491790046348,
+   "rerun": 0.18104491790045651,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[4]",
+   "archived": 0.10820358381549201,
+   "rerun": 0.10820358381549144,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[5]",
+   "archived": 0.10771227117910141,
+   "rerun": 0.10771227117910272,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[6]",
+   "archived": 0.19613172490402056,
+   "rerun": 0.19613172490402675,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[7]",
+   "archived": 0.11830866573786784,
+   "rerun": 0.11830866573786912,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[8]",
+   "archived": 0.15151328001256867,
+   "rerun": 0.15151328001256942,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_folds[9]",
+   "archived": 0.11470048157765048,
+   "rerun": 0.11470048157764769,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_mean",
+   "archived": 0.13744400314910457,
+   "rerun": 0.13744400314909933,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular",
+   "archived": 0.11309321605277996,
+   "rerun": 0.11309321605277542,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[0]",
+   "archived": 0.10647502070507284,
+   "rerun": 0.10647502070504683,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[1]",
+   "archived": 0.11533895882519998,
+   "rerun": 0.11533895882519436,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[2]",
+   "archived": 0.13916906208988267,
+   "rerun": 0.13916906208987284,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[3]",
+   "archived": 0.09427637833953709,
+   "rerun": 0.09427637833953748,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[4]",
+   "archived": 0.10801168102232683,
+   "rerun": 0.10801168102232564,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[5]",
+   "archived": 0.10771227117910141,
+   "rerun": 0.10771227117910272,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[6]",
+   "archived": 0.11040908499120729,
+   "rerun": 0.1104090849912071,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[7]",
+   "archived": 0.11839275323480683,
+   "rerun": 0.11839275323480707,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[8]",
+   "archived": 0.11644646856301424,
+   "rerun": 0.11644646856301247,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_regular_folds[9]",
+   "archived": 0.11470048157765048,
+   "rerun": 0.11470048157764769,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/rmsle_sd",
+   "archived": 0.031057286973633687,
+   "rerun": 0.031057286973633757,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/fit_s",
+   "archived": 0.17613296508789061,
+   "rerun": 0.18216159343719482,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/mae_usd",
+   "archived": 15603.127691535783,
+   "rerun": 15603.12769153604,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/r2",
+   "archived": 0.872819339851638,
+   "rerun": 0.8728193398516364,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[0]",
+   "archived": 0.14233755219327948,
+   "rerun": 0.1423375521933067,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[1]",
+   "archived": 0.11550846510695846,
+   "rerun": 0.11550846510695684,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[2]",
+   "archived": 0.13939575716724686,
+   "rerun": 0.13939575716723104,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[3]",
+   "archived": 0.18054925626420823,
+   "rerun": 0.18054925626420967,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[4]",
+   "archived": 0.1080260674659011,
+   "rerun": 0.10802606746590135,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[5]",
+   "archived": 0.10771685116485921,
+   "rerun": 0.10771685116485227,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[6]",
+   "archived": 0.1955202935490323,
+   "rerun": 0.19552029354903147,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[7]",
+   "archived": 0.11848980702952587,
+   "rerun": 0.11848980702952637,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[8]",
+   "archived": 0.15216295699715562,
+   "rerun": 0.15216295699715635,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_folds[9]",
+   "archived": 0.11500917842526583,
+   "rerun": 0.11500917842526581,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_mean",
+   "archived": 0.13747161853634332,
+   "rerun": 0.13747161853634376,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular",
+   "archived": 0.11335167343688257,
+   "rerun": 0.11335167343688275,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[0]",
+   "archived": 0.1067015011086236,
+   "rerun": 0.10670150110864697,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[1]",
+   "archived": 0.11550846510695846,
+   "rerun": 0.11550846510695684,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[2]",
+   "archived": 0.13939575716724686,
+   "rerun": 0.13939575716723104,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[3]",
+   "archived": 0.09452464325564397,
+   "rerun": 0.09452464325564446,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[4]",
+   "archived": 0.10778936108847018,
+   "rerun": 0.10778936108847133,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[5]",
+   "archived": 0.10771685116485921,
+   "rerun": 0.10771685116485227,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[6]",
+   "archived": 0.11067821551122246,
+   "rerun": 0.11067821551122359,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[7]",
+   "archived": 0.11855386972500301,
+   "rerun": 0.11855386972500424,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[8]",
+   "archived": 0.11763889181553215,
+   "rerun": 0.11763889181553094,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_regular_folds[9]",
+   "archived": 0.11500917842526583,
+   "rerun": 0.11500917842526581,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/rmsle_sd",
+   "archived": 0.030854828075461672,
+   "rerun": 0.030854828075462942,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/fit_s",
+   "archived": 0.15194895267486572,
+   "rerun": 0.08012452125549316,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/mae_usd",
+   "archived": 17845.344682924988,
+   "rerun": 17845.34468292498,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_folds[0]",
+   "archived": 0.15359435188787618,
+   "rerun": 0.1535943518878763,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_folds[2]",
+   "archived": 0.15680110117240414,
+   "rerun": 0.15680110117240412,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_folds[3]",
+   "archived": 0.18243300926947228,
+   "rerun": 0.18243300926947237,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_folds[4]",
+   "archived": 0.11765619022983209,
+   "rerun": 0.11765619022983202,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_folds[5]",
+   "archived": 0.12933052919048468,
+   "rerun": 0.12933052919048477,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_folds[6]",
+   "archived": 0.19357215314876736,
+   "rerun": 0.1935721531487672,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_folds[7]",
+   "archived": 0.11957946347824804,
+   "rerun": 0.11957946347824802,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_folds[8]",
+   "archived": 0.16173260625238361,
+   "rerun": 0.16173260625238348,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_folds[9]",
+   "archived": 0.1231693975876722,
+   "rerun": 0.12316939758767215,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_mean",
+   "archived": 0.14652291746775714,
+   "rerun": 0.1465229174677571,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_regular_folds[0]",
+   "archived": 0.12332095901358334,
+   "rerun": 0.12332095901358346,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_regular_folds[2]",
+   "archived": 0.15680110117240414,
+   "rerun": 0.15680110117240412,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_regular_folds[3]",
+   "archived": 0.10453690112409537,
+   "rerun": 0.10453690112409536,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_regular_folds[4]",
+   "archived": 0.11654962227849042,
+   "rerun": 0.11654962227849036,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_regular_folds[5]",
+   "archived": 0.12933052919048468,
+   "rerun": 0.12933052919048477,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_regular_folds[6]",
+   "archived": 0.12658207742577146,
+   "rerun": 0.12658207742577132,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_regular_folds[7]",
+   "archived": 0.11824032045777083,
+   "rerun": 0.11824032045777082,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_regular_folds[8]",
+   "archived": 0.13251040913041287,
+   "rerun": 0.13251040913041276,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_regular_folds[9]",
+   "archived": 0.1231693975876722,
+   "rerun": 0.12316939758767215,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/rmsle_sd",
+   "archived": 0.027197941180787,
+   "rerun": 0.027197941180786986,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/fit_s",
+   "archived": 0.22205400466918945,
+   "rerun": 0.10162770748138428,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/mae_usd",
+   "archived": 17517.890065305008,
+   "rerun": 17517.89006530501,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/r2",
+   "archived": 0.860270647059685,
+   "rerun": 0.8602706470596848,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[0]",
+   "archived": 0.1510766927538159,
+   "rerun": 0.15107669275381588,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[1]",
+   "archived": 0.12662942069893068,
+   "rerun": 0.12662942069893054,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[2]",
+   "archived": 0.15148314919572317,
+   "rerun": 0.15148314919572348,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[3]",
+   "archived": 0.1798943840468832,
+   "rerun": 0.1798943840468834,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[4]",
+   "archived": 0.1187534868258999,
+   "rerun": 0.1187534868258998,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[5]",
+   "archived": 0.12618972385896116,
+   "rerun": 0.1261897238589612,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[6]",
+   "archived": 0.19391331236806317,
+   "rerun": 0.19391331236806322,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[7]",
+   "archived": 0.11999017284730465,
+   "rerun": 0.11999017284730458,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[8]",
+   "archived": 0.16198937356169246,
+   "rerun": 0.1619893735616927,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_folds[9]",
+   "archived": 0.12264636525428577,
+   "rerun": 0.12264636525428568,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_mean",
+   "archived": 0.14525660814115599,
+   "rerun": 0.14525660814115607,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular",
+   "archived": 0.12406777070372599,
+   "rerun": 0.12406777070372602,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[0]",
+   "archived": 0.11890994248804017,
+   "rerun": 0.11890994248804022,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[1]",
+   "archived": 0.12662942069893068,
+   "rerun": 0.12662942069893054,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[2]",
+   "archived": 0.15148314919572317,
+   "rerun": 0.15148314919572348,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[3]",
+   "archived": 0.09912014443495545,
+   "rerun": 0.0991201444349554,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[4]",
+   "archived": 0.11817940663214223,
+   "rerun": 0.11817940663214213,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[5]",
+   "archived": 0.12618972385896116,
+   "rerun": 0.1261897238589612,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[6]",
+   "archived": 0.12531216939334144,
+   "rerun": 0.1253121693933415,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[7]",
+   "archived": 0.11899268346824123,
+   "rerun": 0.11899268346824117,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[8]",
+   "archived": 0.1332147016126385,
+   "rerun": 0.13321470161263874,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_regular_folds[9]",
+   "archived": 0.12264636525428577,
+   "rerun": 0.12264636525428568,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/rmsle_sd",
+   "archived": 0.026837843278336087,
+   "rerun": 0.02683784327833618,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/fit_s",
+   "archived": 0.20922610759735108,
+   "rerun": 0.10165600776672364,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/mae_usd",
+   "archived": 17138.760503913833,
+   "rerun": 17138.760503913836,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[0]",
+   "archived": 0.15127719686662253,
+   "rerun": 0.1512771968666226,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[1]",
+   "archived": 0.12527459693241866,
+   "rerun": 0.12527459693241869,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[2]",
+   "archived": 0.1479607731828089,
+   "rerun": 0.147960773182809,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[3]",
+   "archived": 0.1802862262471293,
+   "rerun": 0.18028622624712942,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[4]",
+   "archived": 0.11791061317436591,
+   "rerun": 0.11791061317436582,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[5]",
+   "archived": 0.12225699462878577,
+   "rerun": 0.1222569946287858,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[6]",
+   "archived": 0.19812266313549676,
+   "rerun": 0.19812266313549673,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[7]",
+   "archived": 0.11872022007238953,
+   "rerun": 0.11872022007238955,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[8]",
+   "archived": 0.16274201976978708,
+   "rerun": 0.1627420197697871,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_folds[9]",
+   "archived": 0.11971579603854013,
+   "rerun": 0.11971579603854009,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_mean",
+   "archived": 0.14442671000483445,
+   "rerun": 0.14442671000483448,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_regular_folds[0]",
+   "archived": 0.11653034197745771,
+   "rerun": 0.11653034197745783,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_regular_folds[1]",
+   "archived": 0.12527459693241866,
+   "rerun": 0.12527459693241869,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_regular_folds[2]",
+   "archived": 0.1479607731828089,
+   "rerun": 0.147960773182809,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_regular_folds[4]",
+   "archived": 0.11705224277825324,
+   "rerun": 0.11705224277825312,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_regular_folds[5]",
+   "archived": 0.12225699462878577,
+   "rerun": 0.1222569946287858,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_regular_folds[6]",
+   "archived": 0.12420240616138917,
+   "rerun": 0.12420240616138924,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_regular_folds[7]",
+   "archived": 0.1179727462761114,
+   "rerun": 0.11797274627611141,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_regular_folds[8]",
+   "archived": 0.12975181078123346,
+   "rerun": 0.12975181078123338,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_regular_folds[9]",
+   "archived": 0.11971579603854013,
+   "rerun": 0.11971579603854009,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/rmsle_sd",
+   "archived": 0.028668382956626614,
+   "rerun": 0.02866838295662663,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/fit_s",
+   "archived": 0.20127501487731933,
+   "rerun": 0.11675231456756592,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/mae_usd",
+   "archived": 16242.513757392775,
+   "rerun": 16242.513757392782,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[0]",
+   "archived": 0.14464012627202483,
+   "rerun": 0.14464012627202485,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[1]",
+   "archived": 0.11874632214486751,
+   "rerun": 0.11874632214486733,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[2]",
+   "archived": 0.14383456549984028,
+   "rerun": 0.14383456549984025,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[3]",
+   "archived": 0.1845495790604792,
+   "rerun": 0.18454957906047914,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[4]",
+   "archived": 0.11402423964917885,
+   "rerun": 0.11402423964917892,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[5]",
+   "archived": 0.11377581009544943,
+   "rerun": 0.11377581009544958,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[6]",
+   "archived": 0.1978913611730108,
+   "rerun": 0.19789136117301143,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[7]",
+   "archived": 0.11582703516072658,
+   "rerun": 0.11582703516072652,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[8]",
+   "archived": 0.15650168513775836,
+   "rerun": 0.15650168513775833,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_folds[9]",
+   "archived": 0.11769302513491504,
+   "rerun": 0.117693025134915,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_mean",
+   "archived": 0.14074837493282508,
+   "rerun": 0.14074837493282513,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular",
+   "archived": 0.11659073291411996,
+   "rerun": 0.11659073291412,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[0]",
+   "archived": 0.10835666877361778,
+   "rerun": 0.10835666877361787,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[1]",
+   "archived": 0.11874632214486751,
+   "rerun": 0.11874632214486733,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[2]",
+   "archived": 0.14383456549984028,
+   "rerun": 0.14383456549984025,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[3]",
+   "archived": 0.09492613071672207,
+   "rerun": 0.09492613071672212,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[4]",
+   "archived": 0.11299490037383261,
+   "rerun": 0.11299490037383267,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[5]",
+   "archived": 0.11377581009544943,
+   "rerun": 0.11377581009544958,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[6]",
+   "archived": 0.116830837030462,
+   "rerun": 0.11683083703046226,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[7]",
+   "archived": 0.114976502832175,
+   "rerun": 0.11497650283217496,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[8]",
+   "archived": 0.123772566539318,
+   "rerun": 0.12377256653931797,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_regular_folds[9]",
+   "archived": 0.11769302513491504,
+   "rerun": 0.117693025134915,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/rmsle_sd",
+   "archived": 0.030795228274636835,
+   "rerun": 0.030795228274636956,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/fit_s",
+   "archived": 0.15598323345184326,
+   "rerun": 0.16672108173370362,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/mae_usd",
+   "archived": 16072.274844388478,
+   "rerun": 16072.274844388467,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/r2",
+   "archived": 0.8747911836215669,
+   "rerun": 0.8747911836215667,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_folds[0]",
+   "archived": 0.13836184480300112,
+   "rerun": 0.138361844803001,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_folds[1]",
+   "archived": 0.11489718349572223,
+   "rerun": 0.11489718349572203,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_folds[2]",
+   "archived": 0.14098517814049139,
+   "rerun": 0.14098517814049125,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_folds[3]",
+   "archived": 0.1795978832312387,
+   "rerun": 0.17959788323123974,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_folds[5]",
+   "archived": 0.11264140734031049,
+   "rerun": 0.11264140734031068,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_folds[6]",
+   "archived": 0.1848331938033556,
+   "rerun": 0.1848331938033554,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_folds[7]",
+   "archived": 0.12258546090008429,
+   "rerun": 0.12258546090008282,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_folds[8]",
+   "archived": 0.1486650239136958,
+   "rerun": 0.14866502391369604,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_folds[9]",
+   "archived": 0.11651254277863188,
+   "rerun": 0.11651254277863182,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_mean",
+   "archived": 0.13717645915812166,
+   "rerun": 0.13717645915812157,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular",
+   "archived": 0.11546061138492472,
+   "rerun": 0.11546061138492456,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[0]",
+   "archived": 0.10685913319729186,
+   "rerun": 0.10685913319729143,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[1]",
+   "archived": 0.11489718349572223,
+   "rerun": 0.11489718349572203,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[2]",
+   "archived": 0.14098517814049139,
+   "rerun": 0.14098517814049125,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[3]",
+   "archived": 0.10096183582014713,
+   "rerun": 0.10096183582014744,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[4]",
+   "archived": 0.1114973637899635,
+   "rerun": 0.11149736378996357,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[5]",
+   "archived": 0.11264140734031049,
+   "rerun": 0.11264140734031068,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[6]",
+   "archived": 0.11112035355205055,
+   "rerun": 0.11112035355205108,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[7]",
+   "archived": 0.12094400385373207,
+   "rerun": 0.12094400385373047,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[8]",
+   "archived": 0.11818711188090601,
+   "rerun": 0.1181871118809059,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_regular_folds[9]",
+   "archived": 0.11651254277863188,
+   "rerun": 0.11651254277863182,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/rmsle_sd",
+   "archived": 0.026991166297773903,
+   "rerun": 0.026991166297774136,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/fit_s",
+   "archived": 0.18218538761138917,
+   "rerun": 0.22103707790374755,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/mae_usd",
+   "archived": 18217.838672315753,
+   "rerun": 18217.838761531835,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/r2",
+   "archived": 0.8455244486308319,
+   "rerun": 0.8455244477054062,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[0]",
+   "archived": 0.14665248250763707,
+   "rerun": 0.1466524839791256,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[1]",
+   "archived": 0.130862452315993,
+   "rerun": 0.1308624519125158,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[2]",
+   "archived": 0.15561442358388825,
+   "rerun": 0.1556144241095506,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[3]",
+   "archived": 0.20352510589315415,
+   "rerun": 0.2035251076962993,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[4]",
+   "archived": 0.12391342769753146,
+   "rerun": 0.12391342795261472,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[5]",
+   "archived": 0.12237388374297184,
+   "rerun": 0.12237388354634242,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[6]",
+   "archived": 0.2095731286472551,
+   "rerun": 0.2095731294705451,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[7]",
+   "archived": 0.14772742959925803,
+   "rerun": 0.14772742877162148,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[8]",
+   "archived": 0.1533940768699712,
+   "rerun": 0.15339407643394867,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_folds[9]",
+   "archived": 0.12393486077282931,
+   "rerun": 0.12393486171479642,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_mean",
+   "archived": 0.15175712716304895,
+   "rerun": 0.151757127558736,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular",
+   "archived": 0.12615673501212094,
+   "rerun": 0.12615673508031044,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[0]",
+   "archived": 0.11733663133117193,
+   "rerun": 0.11733663185375685,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[1]",
+   "archived": 0.130862452315993,
+   "rerun": 0.1308624519125158,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[2]",
+   "archived": 0.15561442358388825,
+   "rerun": 0.1556144241095506,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[3]",
+   "archived": 0.10464305385926424,
+   "rerun": 0.10464305359060108,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[4]",
+   "archived": 0.11747010721866145,
+   "rerun": 0.1174701074476456,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[5]",
+   "archived": 0.12237388374297184,
+   "rerun": 0.12237388354634242,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[6]",
+   "archived": 0.12180306669397523,
+   "rerun": 0.12180306651203016,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[7]",
+   "archived": 0.14243631063426593,
+   "rerun": 0.14243631032613763,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[8]",
+   "archived": 0.12509255996818847,
+   "rerun": 0.12509255978972783,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_regular_folds[9]",
+   "archived": 0.12393486077282931,
+   "rerun": 0.12393486171479642,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/rmsle_sd",
+   "archived": 0.031502698979292615,
+   "rerun": 0.03150269939893961,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/fit_s",
+   "archived": 0.24412891864776612,
+   "rerun": 0.21730527877807618,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/mae_usd",
+   "archived": 18019.620273462468,
+   "rerun": 18019.620316090142,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/r2",
+   "archived": 0.8475375014297246,
+   "rerun": 0.847537500868768,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[0]",
+   "archived": 0.1457482715702769,
+   "rerun": 0.1457482710475915,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[1]",
+   "archived": 0.12744408453143516,
+   "rerun": 0.12744408552180062,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[2]",
+   "archived": 0.15373349243460363,
+   "rerun": 0.1537334912915772,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[3]",
+   "archived": 0.2021169004817208,
+   "rerun": 0.20211690111379096,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[4]",
+   "archived": 0.12410702354004588,
+   "rerun": 0.12410702327484019,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[5]",
+   "archived": 0.11943642480117882,
+   "rerun": 0.11943642516886432,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[6]",
+   "archived": 0.20928823604490776,
+   "rerun": 0.2092882360882039,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[7]",
+   "archived": 0.14724415249884287,
+   "rerun": 0.1472441547811332,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[8]",
+   "archived": 0.15243981130554235,
+   "rerun": 0.1524398112156529,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_folds[9]",
+   "archived": 0.12654225966735552,
+   "rerun": 0.12654225984592812,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_mean",
+   "archived": 0.15081006568759098,
+   "rerun": 0.1508100659349383,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular",
+   "archived": 0.12541097980327193,
+   "rerun": 0.12541097994344547,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[0]",
+   "archived": 0.11687709794188667,
+   "rerun": 0.11687709768044591,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[1]",
+   "archived": 0.12744408453143516,
+   "rerun": 0.12744408552180062,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[2]",
+   "archived": 0.15373349243460363,
+   "rerun": 0.1537334912915772,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[3]",
+   "archived": 0.10465848057693987,
+   "rerun": 0.10465848049692578,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[4]",
+   "archived": 0.1176579402435975,
+   "rerun": 0.11765793969000922,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[5]",
+   "archived": 0.11943642480117882,
+   "rerun": 0.11943642516886432,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[6]",
+   "archived": 0.12145583364282772,
+   "rerun": 0.12145583352517085,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[7]",
+   "archived": 0.14180767760952015,
+   "rerun": 0.14180767947526252,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[8]",
+   "archived": 0.12449650658337463,
+   "rerun": 0.12449650673847017,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_regular_folds[9]",
+   "archived": 0.12654225966735552,
+   "rerun": 0.12654225984592812,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/rmsle_sd",
+   "archived": 0.031506403199350455,
+   "rerun": 0.03150640317837542,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/fit_s",
+   "archived": 0.16690363883972167,
+   "rerun": 0.1595221519470215,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/mae_usd",
+   "archived": 18181.53310693769,
+   "rerun": 18181.471374793655,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/r2",
+   "archived": 0.8453540637902813,
+   "rerun": 0.8453555139776217,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[0]",
+   "archived": 0.1538796154450913,
+   "rerun": 0.1538728564405999,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[1]",
+   "archived": 0.12825842094533726,
+   "rerun": 0.12825842135032084,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[2]",
+   "archived": 0.15359284307717694,
+   "rerun": 0.153592841966281,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[3]",
+   "archived": 0.2018356857808752,
+   "rerun": 0.20183568695590667,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[4]",
+   "archived": 0.12641891870345853,
+   "rerun": 0.12641891831708937,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[5]",
+   "archived": 0.11720694650201252,
+   "rerun": 0.11720694638821862,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[6]",
+   "archived": 0.20740556919007203,
+   "rerun": 0.20740556993454323,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[7]",
+   "archived": 0.1514120397748479,
+   "rerun": 0.15141203980408552,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[8]",
+   "archived": 0.15285778008318437,
+   "rerun": 0.15285716934924784,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_folds[9]",
+   "archived": 0.12834362237027966,
+   "rerun": 0.12834362219250436,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_mean",
+   "archived": 0.15212114418723358,
+   "rerun": 0.15212040726987971,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular",
+   "archived": 0.12401444673491077,
+   "rerun": 0.12401448276453246,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[0]",
+   "archived": 0.11712457813129717,
+   "rerun": 0.11712443624889053,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[1]",
+   "archived": 0.12825842094533726,
+   "rerun": 0.12825842135032084,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[2]",
+   "archived": 0.15359284307717694,
+   "rerun": 0.153592841966281,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[3]",
+   "archived": 0.10380939700221913,
+   "rerun": 0.10380939659022419,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[4]",
+   "archived": 0.1162586863863012,
+   "rerun": 0.11625868591598387,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[5]",
+   "archived": 0.11720694650201252,
+   "rerun": 0.11720694638821862,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[6]",
+   "archived": 0.11726081855234016,
+   "rerun": 0.11726081818748874,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[7]",
+   "archived": 0.14123210670764016,
+   "rerun": 0.14123210671653885,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[8]",
+   "archived": 0.1170570476745036,
+   "rerun": 0.11705755208887372,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_regular_folds[9]",
+   "archived": 0.12834362237027966,
+   "rerun": 0.12834362219250436,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/rmsle_sd",
+   "archived": 0.030819569131668424,
+   "rerun": 0.030819525116653125,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/fit_s",
+   "archived": 0.16063520908355713,
+   "rerun": 0.13640198707580567,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/mae_usd",
+   "archived": 17592.53194431207,
+   "rerun": 17592.52057429974,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/r2",
+   "archived": 0.8559787139452087,
+   "rerun": 0.855978853979353,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[0]",
+   "archived": 0.147549504802614,
+   "rerun": 0.14754926030452334,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[1]",
+   "archived": 0.12554878878805026,
+   "rerun": 0.12554878739700726,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[2]",
+   "archived": 0.14918355818787074,
+   "rerun": 0.14918355707077563,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[3]",
+   "archived": 0.1878960695098393,
+   "rerun": 0.18789606714476106,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[4]",
+   "archived": 0.1353731258156886,
+   "rerun": 0.13537312530243817,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[5]",
+   "archived": 0.1138567488677517,
+   "rerun": 0.11385674928393406,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[6]",
+   "archived": 0.19552365499359986,
+   "rerun": 0.19552365442366962,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[7]",
+   "archived": 0.1487710815358177,
+   "rerun": 0.14877107659138444,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[8]",
+   "archived": 0.14526725427810802,
+   "rerun": 0.1452667045326529,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_folds[9]",
+   "archived": 0.1275890529324679,
+   "rerun": 0.12758905369648263,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_mean",
+   "archived": 0.14765588397118082,
+   "rerun": 0.14765580357476288,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular",
+   "archived": 0.12193355055935391,
+   "rerun": 0.12193351149464264,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[0]",
+   "archived": 0.11537087623075289,
+   "rerun": 0.11537071003743397,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[1]",
+   "archived": 0.12554878878805026,
+   "rerun": 0.12554878739700726,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[2]",
+   "archived": 0.14918355818787074,
+   "rerun": 0.14918355707077563,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[3]",
+   "archived": 0.10372800665223914,
+   "rerun": 0.1037280068723225,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[4]",
+   "archived": 0.11470779214668375,
+   "rerun": 0.11470779171516805,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[5]",
+   "archived": 0.1138567488677517,
+   "rerun": 0.11385674928393406,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[6]",
+   "archived": 0.11633896157710508,
+   "rerun": 0.11633896310345364,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[7]",
+   "archived": 0.13460767044802158,
+   "rerun": 0.13460766739730123,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[8]",
+   "archived": 0.1184040497625959,
+   "rerun": 0.11840382837254743,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_regular_folds[9]",
+   "archived": 0.1275890529324679,
+   "rerun": 0.12758905369648263,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/rmsle_sd",
+   "archived": 0.026043850637631778,
+   "rerun": 0.02604385583093037,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/fit_s",
+   "archived": 0.15191123485565186,
+   "rerun": 0.16380009651184083,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/mae_usd",
+   "archived": 18153.14189016492,
+   "rerun": 18153.140516076674,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/r2",
+   "archived": 0.8463757990981131,
+   "rerun": 0.8463758174466032,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[0]",
+   "archived": 0.15265902747996526,
+   "rerun": 0.15265894080896322,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[1]",
+   "archived": 0.12848763759558054,
+   "rerun": 0.12848763761139148,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[2]",
+   "archived": 0.15422935013925712,
+   "rerun": 0.15422935250109232,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[3]",
+   "archived": 0.2013123549055648,
+   "rerun": 0.20131235364632047,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[4]",
+   "archived": 0.12562109597778714,
+   "rerun": 0.1256210950937652,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[5]",
+   "archived": 0.11641462107700562,
+   "rerun": 0.11641462186026685,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[6]",
+   "archived": 0.20721549573538098,
+   "rerun": 0.20721549497566596,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[7]",
+   "archived": 0.15127853386636128,
+   "rerun": 0.15127853420484622,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[8]",
+   "archived": 0.1508670179284973,
+   "rerun": 0.150867011290444,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_folds[9]",
+   "archived": 0.12757092907459677,
+   "rerun": 0.1275709289464006,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_mean",
+   "archived": 0.15156560637799968,
+   "rerun": 0.15156559709391565,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular",
+   "archived": 0.12452070059449075,
+   "rerun": 0.12452069747005065,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[0]",
+   "archived": 0.11654567540230558,
+   "rerun": 0.11654564901773325,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[1]",
+   "archived": 0.12848763759558054,
+   "rerun": 0.12848763761139148,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[2]",
+   "archived": 0.15422935013925712,
+   "rerun": 0.15422935250109232,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[3]",
+   "archived": 0.10427442233205636,
+   "rerun": 0.10427442233771762,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[4]",
+   "archived": 0.11574005863587886,
+   "rerun": 0.11574005781539881,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[5]",
+   "archived": 0.11641462107700562,
+   "rerun": 0.11641462186026685,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[6]",
+   "archived": 0.11759540293944439,
+   "rerun": 0.1175954030567203,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[7]",
+   "archived": 0.14177302656892068,
+   "rerun": 0.14177302693385097,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[8]",
+   "archived": 0.12257588217986146,
+   "rerun": 0.1225758746199343,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_regular_folds[9]",
+   "archived": 0.12757092907459677,
+   "rerun": 0.1275709289464006,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/rmsle_sd",
+   "archived": 0.030907671253964604,
+   "rerun": 0.03090767056826556,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/fit_s",
+   "archived": 0.15574636459350585,
+   "rerun": 0.14343712329864503,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/mae_usd",
+   "archived": 16490.20988787711,
+   "rerun": 16491.868386800554,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/r2",
+   "archived": 0.8787937830812688,
+   "rerun": 0.8787899252289252,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[0]",
+   "archived": 0.12120234075201278,
+   "rerun": 0.12120228647795718,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[1]",
+   "archived": 0.11862701476676213,
+   "rerun": 0.11862909768283149,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[2]",
+   "archived": 0.14445065998795836,
+   "rerun": 0.14442739580722763,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[3]",
+   "archived": 0.1534134864196707,
+   "rerun": 0.15341410524853724,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[4]",
+   "archived": 0.14304714504876956,
+   "rerun": 0.14305858776116756,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[5]",
+   "archived": 0.11489239747564187,
+   "rerun": 0.11475328893050463,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[6]",
+   "archived": 0.16709090906140955,
+   "rerun": 0.1671168175054479,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[7]",
+   "archived": 0.14223791734419589,
+   "rerun": 0.1423184642185552,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[8]",
+   "archived": 0.13578391208067903,
+   "rerun": 0.13581812960983858,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_folds[9]",
+   "archived": 0.12973906038749614,
+   "rerun": 0.129754206130467,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_mean",
+   "archived": 0.13704848433245959,
+   "rerun": 0.13704923793725346,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular",
+   "archived": 0.11952041732853529,
+   "rerun": 0.11951186661742189,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[0]",
+   "archived": 0.11038460982766686,
+   "rerun": 0.11038718687943168,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[1]",
+   "archived": 0.11862701476676213,
+   "rerun": 0.11862909768283149,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[2]",
+   "archived": 0.14445065998795836,
+   "rerun": 0.14442739580722763,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[3]",
+   "archived": 0.10233881317226189,
+   "rerun": 0.10233706556618206,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[4]",
+   "archived": 0.11171017033599512,
+   "rerun": 0.11173386843317917,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[5]",
+   "archived": 0.11489239747564187,
+   "rerun": 0.11475328893050463,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[6]",
+   "archived": 0.11570987994919593,
+   "rerun": 0.1156888240280667,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[7]",
+   "archived": 0.12498425924593978,
+   "rerun": 0.12501125424864504,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[8]",
+   "archived": 0.12236730813643468,
+   "rerun": 0.12239647846768338,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_regular_folds[9]",
+   "archived": 0.12973906038749614,
+   "rerun": 0.129754206130467,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/rmsle_sd",
+   "archived": 0.016412856546834418,
+   "rerun": 0.016439966085741234,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/fit_s",
+   "archived": 0.14520742893218994,
+   "rerun": 0.16736130714416503,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/mae_usd",
+   "archived": 18204.896352398056,
+   "rerun": 18224.127691214715,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/r2",
+   "archived": 0.8455783271785814,
+   "rerun": 0.8450432572945411,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[0]",
+   "archived": 0.15391463051284363,
+   "rerun": 0.1565822517846053,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[1]",
+   "archived": 0.12866715550504607,
+   "rerun": 0.12866715555595387,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[2]",
+   "archived": 0.15348058554109395,
+   "rerun": 0.15348058706695666,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[3]",
+   "archived": 0.20149232793928826,
+   "rerun": 0.20149233026358157,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[4]",
+   "archived": 0.12669134823870323,
+   "rerun": 0.1266913488112004,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[5]",
+   "archived": 0.11758213193073025,
+   "rerun": 0.11758213143556073,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[6]",
+   "archived": 0.20648706255040764,
+   "rerun": 0.20648705687082597,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[7]",
+   "archived": 0.1516702958836015,
+   "rerun": 0.15167029721347955,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[8]",
+   "archived": 0.15252234693515937,
+   "rerun": 0.15252234744393262,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_folds[9]",
+   "archived": 0.12811650291045132,
+   "rerun": 0.12811650235009286,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_mean",
+   "archived": 0.15206243879473252,
+   "rerun": 0.15232920087961896,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular",
+   "archived": 0.12481924064592435,
+   "rerun": 0.12498914048772321,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[0]",
+   "archived": 0.11712586128818457,
+   "rerun": 0.11882485227638541,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[1]",
+   "archived": 0.12866715550504607,
+   "rerun": 0.12866715555595387,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[2]",
+   "archived": 0.15348058554109395,
+   "rerun": 0.15348058706695666,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[3]",
+   "archived": 0.10342625601270855,
+   "rerun": 0.10342625620590691,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[4]",
+   "archived": 0.11658363608371786,
+   "rerun": 0.11658363711477261,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[5]",
+   "archived": 0.11758213193073025,
+   "rerun": 0.11758213143556073,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[6]",
+   "archived": 0.11735472179557058,
+   "rerun": 0.11735472449101456,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[7]",
+   "archived": 0.14152098350344913,
+   "rerun": 0.1415209869047154,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[8]",
+   "archived": 0.1243345718882912,
+   "rerun": 0.124334571475873,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_regular_folds[9]",
+   "archived": 0.12811650291045132,
+   "rerun": 0.12811650235009286,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/rmsle_sd",
+   "archived": 0.030485864813279338,
+   "rerun": 0.03051552919924749,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/fit_s",
+   "archived": 0.13854379653930665,
+   "rerun": 0.15519428253173828,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/mae_usd",
+   "archived": 18172.754240426213,
+   "rerun": 18172.750586887974,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/r2",
+   "archived": 0.8454304846236441,
+   "rerun": 0.8454305501519046,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[0]",
+   "archived": 0.15391479592848104,
+   "rerun": 0.15391445079389932,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[1]",
+   "archived": 0.12832977957326083,
+   "rerun": 0.12832977958489766,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[2]",
+   "archived": 0.15367776712681852,
+   "rerun": 0.1536777661333041,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[3]",
+   "archived": 0.20138272434125024,
+   "rerun": 0.2013827264984394,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[4]",
+   "archived": 0.12649397778828766,
+   "rerun": 0.12649397883630614,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[5]",
+   "archived": 0.11753564573358727,
+   "rerun": 0.1175356468200959,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[6]",
+   "archived": 0.20707539939422437,
+   "rerun": 0.20707539923660692,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[7]",
+   "archived": 0.15151060969240931,
+   "rerun": 0.15151060946753714,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[8]",
+   "archived": 0.15288680642758304,
+   "rerun": 0.15288682167738024,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_folds[9]",
+   "archived": 0.12845928171835547,
+   "rerun": 0.1284592799722938,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_mean",
+   "archived": 0.15212667877242575,
+   "rerun": 0.15212664590207609,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular",
+   "archived": 0.12411513857259064,
+   "rerun": 0.12411513404526178,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[0]",
+   "archived": 0.1171247845994373,
+   "rerun": 0.11712462584707276,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[1]",
+   "archived": 0.12832977957326083,
+   "rerun": 0.12832977958489766,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[2]",
+   "archived": 0.15367776712681852,
+   "rerun": 0.1536777661333041,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[3]",
+   "archived": 0.1039441941921543,
+   "rerun": 0.10394419370248756,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[4]",
+   "archived": 0.1163289632385472,
+   "rerun": 0.11632896417145346,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[5]",
+   "archived": 0.11753564573358727,
+   "rerun": 0.1175356468200959,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[6]",
+   "archived": 0.11733659058569693,
+   "rerun": 0.11733658970564194,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[7]",
+   "archived": 0.14135727591610417,
+   "rerun": 0.1413572759236752,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[8]",
+   "archived": 0.11705710304194461,
+   "rerun": 0.11705721859169524,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_regular_folds[9]",
+   "archived": 0.12845928171835547,
+   "rerun": 0.1284592799722938,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/rmsle_sd",
+   "archived": 0.030608810491802068,
+   "rerun": 0.030608808558070674,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/fit_s",
+   "archived": 0.1597506046295166,
+   "rerun": 0.18008861541748047,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/mae_usd",
+   "archived": 16236.958211674588,
+   "rerun": 16252.901553761078,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/r2",
+   "archived": 0.8836700900186486,
+   "rerun": 0.8835166314977769,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[0]",
+   "archived": 0.1254090504430467,
+   "rerun": 0.12513661599470574,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[1]",
+   "archived": 0.11793342605978546,
+   "rerun": 0.11789903609036526,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[2]",
+   "archived": 0.14307304964583584,
+   "rerun": 0.14304639106031308,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[3]",
+   "archived": 0.1499086494239248,
+   "rerun": 0.14991126114903647,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[4]",
+   "archived": 0.13777771776781128,
+   "rerun": 0.13777058672893833,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[5]",
+   "archived": 0.1109935920283989,
+   "rerun": 0.11230873004160444,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[6]",
+   "archived": 0.164416737485706,
+   "rerun": 0.16441647253814085,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[7]",
+   "archived": 0.1358566394534705,
+   "rerun": 0.13571220463517797,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[8]",
+   "archived": 0.13286498193316248,
+   "rerun": 0.13298123400973588,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_folds[9]",
+   "archived": 0.12429363624899047,
+   "rerun": 0.12431405103762606,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_mean",
+   "archived": 0.13425274804901324,
+   "rerun": 0.1343496583285644,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular",
+   "archived": 0.11799904608507066,
+   "rerun": 0.11807484168701476,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[0]",
+   "archived": 0.11462948843098,
+   "rerun": 0.11430717625274141,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[1]",
+   "archived": 0.11793342605978546,
+   "rerun": 0.11789903609036526,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[2]",
+   "archived": 0.14307304964583584,
+   "rerun": 0.14304639106031308,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[3]",
+   "archived": 0.10167320212834374,
+   "rerun": 0.10168927913783303,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[4]",
+   "archived": 0.1093451417560718,
+   "rerun": 0.10935184241547387,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[5]",
+   "archived": 0.1109935920283989,
+   "rerun": 0.11230873004160444,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[6]",
+   "archived": 0.11576941227901572,
+   "rerun": 0.11576147611862861,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[7]",
+   "archived": 0.12233626737042087,
+   "rerun": 0.12193742102797714,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[8]",
+   "archived": 0.119943244902864,
+   "rerun": 0.12013301368758475,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_regular_folds[9]",
+   "archived": 0.12429363624899047,
+   "rerun": 0.12431405103762606,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/rmsle_sd",
+   "archived": 0.01575647487710414,
+   "rerun": 0.015560851456479365,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/fit_s",
+   "archived": 0.2155207395553589,
+   "rerun": 0.21543819904327394,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/mae_usd",
+   "archived": 16112.435133817553,
+   "rerun": 16112.43513373092,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/r2",
+   "archived": 0.878862597280962,
+   "rerun": 0.878862597281846,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[0]",
+   "archived": 0.13799943615565546,
+   "rerun": 0.13799943615066804,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[1]",
+   "archived": 0.12158374119229001,
+   "rerun": 0.12158374119228742,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[2]",
+   "archived": 0.14622658135979266,
+   "rerun": 0.14622658135978828,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[3]",
+   "archived": 0.15245701007708645,
+   "rerun": 0.1524570100771036,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[4]",
+   "archived": 0.12385963901420204,
+   "rerun": 0.12385963901420292,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[5]",
+   "archived": 0.10883207030878399,
+   "rerun": 0.10883207030878268,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[6]",
+   "archived": 0.16585410383315458,
+   "rerun": 0.1658541038331671,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[7]",
+   "archived": 0.14488910987425907,
+   "rerun": 0.1448891098742604,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[8]",
+   "archived": 0.14379926029194673,
+   "rerun": 0.14379926029194687,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_folds[9]",
+   "archived": 0.12218411557472988,
+   "rerun": 0.12218411557472873,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_mean",
+   "archived": 0.13676850676819008,
+   "rerun": 0.13676850676769362,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular",
+   "archived": 0.11866923975057561,
+   "rerun": 0.1186692397502992,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[0]",
+   "archived": 0.11607049008115146,
+   "rerun": 0.11607049007841769,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[1]",
+   "archived": 0.12158374119229001,
+   "rerun": 0.12158374119228742,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[2]",
+   "archived": 0.14622658135979266,
+   "rerun": 0.14622658135978828,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[3]",
+   "archived": 0.09968035600146337,
+   "rerun": 0.09968035600145193,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[4]",
+   "archived": 0.11077562544048009,
+   "rerun": 0.11077562544048061,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[5]",
+   "archived": 0.10883207030878399,
+   "rerun": 0.10883207030878268,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[6]",
+   "archived": 0.11079072030213905,
+   "rerun": 0.11079072030212661,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[7]",
+   "archived": 0.1307448518211658,
+   "rerun": 0.13074485182116832,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[8]",
+   "archived": 0.11980384542375981,
+   "rerun": 0.11980384542375971,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_regular_folds[9]",
+   "archived": 0.12218411557472988,
+   "rerun": 0.12218411557472873,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/rmsle_sd",
+   "archived": 0.01728458550775288,
+   "rerun": 0.017284585507717817,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/fit_s",
+   "archived": 0.18192074298858643,
+   "rerun": 0.1762927532196045,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/mae_usd",
+   "archived": 16119.541279025821,
+   "rerun": 16119.54127899654,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/r2",
+   "archived": 0.8788476889279023,
+   "rerun": 0.8788476889282378,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[0]",
+   "archived": 0.13801333743984093,
+   "rerun": 0.13801333743797553,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[1]",
+   "archived": 0.1215246976400973,
+   "rerun": 0.12152469764009695,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[2]",
+   "archived": 0.1461333392399113,
+   "rerun": 0.1461333392399109,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[3]",
+   "archived": 0.1524629972503072,
+   "rerun": 0.152462997250301,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[4]",
+   "archived": 0.12404460832271752,
+   "rerun": 0.12404460832271945,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[5]",
+   "archived": 0.10882188479253779,
+   "rerun": 0.10882188479253724,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[6]",
+   "archived": 0.1658485229121816,
+   "rerun": 0.1658485229121754,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[7]",
+   "archived": 0.14488210654544134,
+   "rerun": 0.14488210654544006,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[8]",
+   "archived": 0.14377300318560163,
+   "rerun": 0.1437730031856028,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_folds[9]",
+   "archived": 0.12232424969799875,
+   "rerun": 0.12232424969799732,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_mean",
+   "archived": 0.13678287470266354,
+   "rerun": 0.13678287470247566,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular",
+   "archived": 0.11869448707712671,
+   "rerun": 0.11869448707697214,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[0]",
+   "archived": 0.11607057913464786,
+   "rerun": 0.11607057913309439,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[1]",
+   "archived": 0.1215246976400973,
+   "rerun": 0.12152469764009695,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[2]",
+   "archived": 0.1461333392399113,
+   "rerun": 0.1461333392399109,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[3]",
+   "archived": 0.09970486209225861,
+   "rerun": 0.09970486209226896,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[4]",
+   "archived": 0.11102541263885153,
+   "rerun": 0.11102541263885204,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[5]",
+   "archived": 0.10882188479253779,
+   "rerun": 0.10882188479253724,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[6]",
+   "archived": 0.11079482338779448,
+   "rerun": 0.11079482338779086,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[7]",
+   "archived": 0.13076386421436542,
+   "rerun": 0.13076386421436748,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[8]",
+   "archived": 0.11978115793280397,
+   "rerun": 0.11978115793280542,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_regular_folds[9]",
+   "archived": 0.12232424969799875,
+   "rerun": 0.12232424969799732,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/rmsle_sd",
+   "archived": 0.01725632579223019,
+   "rerun": 0.01725632579221369,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/fit_s",
+   "archived": 0.1957550287246704,
+   "rerun": 0.1902747392654419,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/mae_usd",
+   "archived": 16130.877485291883,
+   "rerun": 16130.877485195015,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/r2",
+   "archived": 0.8784544246463508,
+   "rerun": 0.8784544246475736,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[0]",
+   "archived": 0.13849461460938267,
+   "rerun": 0.13849461460254267,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[1]",
+   "archived": 0.1217681773747821,
+   "rerun": 0.12176817737478522,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[2]",
+   "archived": 0.14606165301956417,
+   "rerun": 0.14606165301955748,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[3]",
+   "archived": 0.1529649839216519,
+   "rerun": 0.15296498392166044,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[4]",
+   "archived": 0.12374196560621609,
+   "rerun": 0.12374196560621878,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[5]",
+   "archived": 0.10915931414709829,
+   "rerun": 0.1091593141470973,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[6]",
+   "archived": 0.1662302746758951,
+   "rerun": 0.16623027467589457,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[7]",
+   "archived": 0.14557807710942852,
+   "rerun": 0.14557807710942816,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[8]",
+   "archived": 0.1433801210160256,
+   "rerun": 0.14338012101602507,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_folds[9]",
+   "archived": 0.12235521607975432,
+   "rerun": 0.12235521607975233,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_mean",
+   "archived": 0.13697343975597986,
+   "rerun": 0.1369734397552962,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular",
+   "archived": 0.1187395507404176,
+   "rerun": 0.11873955073990425,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[0]",
+   "archived": 0.11636669658843263,
+   "rerun": 0.11636669658330082,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[1]",
+   "archived": 0.1217681773747821,
+   "rerun": 0.12176817737478522,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[2]",
+   "archived": 0.14606165301956417,
+   "rerun": 0.14606165301955748,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[3]",
+   "archived": 0.09982664594466863,
+   "rerun": 0.0998266459446652,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[4]",
+   "archived": 0.11084235610130233,
+   "rerun": 0.11084235610129999,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[5]",
+   "archived": 0.10915931414709829,
+   "rerun": 0.1091593141470973,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[6]",
+   "archived": 0.11066439762614538,
+   "rerun": 0.11066439762615718,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[7]",
+   "archived": 0.13112750354075578,
+   "rerun": 0.131127503540756,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[8]",
+   "archived": 0.11922354698167241,
+   "rerun": 0.11922354698167116,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_regular_folds[9]",
+   "archived": 0.12235521607975432,
+   "rerun": 0.12235521607975233,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/rmsle_sd",
+   "archived": 0.017337425079343844,
+   "rerun": 0.017337425079277338,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/fit_s",
+   "archived": 0.18270721435546874,
+   "rerun": 0.1997380256652832,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/mae_usd",
+   "archived": 16201.1006202321,
+   "rerun": 16201.100620234633,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/r2",
+   "archived": 0.8774651487813332,
+   "rerun": 0.8774651487812987,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[0]",
+   "archived": 0.13214427309112176,
+   "rerun": 0.1321442730913234,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[1]",
+   "archived": 0.12155649886320502,
+   "rerun": 0.12155649886320422,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[2]",
+   "archived": 0.146930882797989,
+   "rerun": 0.14693088279799488,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[3]",
+   "archived": 0.15372734407876018,
+   "rerun": 0.15372734407875815,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[4]",
+   "archived": 0.12477398257620126,
+   "rerun": 0.12477398257619929,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[5]",
+   "archived": 0.11296263213537783,
+   "rerun": 0.11296263213537794,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[6]",
+   "archived": 0.1686691584191054,
+   "rerun": 0.1686691584191007,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[7]",
+   "archived": 0.1469288459643957,
+   "rerun": 0.1469288459644014,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[8]",
+   "archived": 0.1446764981488158,
+   "rerun": 0.1446764981488154,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_folds[9]",
+   "archived": 0.12268256773086818,
+   "rerun": 0.12268256773086675,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_mean",
+   "archived": 0.13750526838058402,
+   "rerun": 0.13750526838060423,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular",
+   "archived": 0.11913864234917164,
+   "rerun": 0.11913864234918929,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[0]",
+   "archived": 0.11143396524602309,
+   "rerun": 0.11143396524619335,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[1]",
+   "archived": 0.12155649886320502,
+   "rerun": 0.12155649886320422,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[2]",
+   "archived": 0.146930882797989,
+   "rerun": 0.14693088279799488,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[3]",
+   "archived": 0.09972761703208133,
+   "rerun": 0.09972761703208217,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[4]",
+   "archived": 0.11154008978759568,
+   "rerun": 0.11154008978759619,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[5]",
+   "archived": 0.11296263213537783,
+   "rerun": 0.11296263213537794,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[6]",
+   "archived": 0.11154748692445025,
+   "rerun": 0.11154748692444552,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[7]",
+   "archived": 0.13262438369858778,
+   "rerun": 0.13262438369859508,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[8]",
+   "archived": 0.12038029927553807,
+   "rerun": 0.120380299275537,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_regular_folds[9]",
+   "archived": 0.12268256773086818,
+   "rerun": 0.12268256773086675,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/rmsle_sd",
+   "archived": 0.01741856910363663,
+   "rerun": 0.017418569103629628,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/fit_s",
+   "archived": 0.1800020456314087,
+   "rerun": 0.19753007888793944,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/mae_usd",
+   "archived": 16124.043583674564,
+   "rerun": 16124.043583674673,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/r2",
+   "archived": 0.8788405797777227,
+   "rerun": 0.8788405797777218,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[0]",
+   "archived": 0.13224314423674233,
+   "rerun": 0.13224314423675312,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[1]",
+   "archived": 0.12165788675919954,
+   "rerun": 0.12165788675919903,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[2]",
+   "archived": 0.14660558202139917,
+   "rerun": 0.14660558202139795,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[3]",
+   "archived": 0.15494060163723064,
+   "rerun": 0.15494060163723,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[4]",
+   "archived": 0.12250471691164803,
+   "rerun": 0.1225047169116476,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[5]",
+   "archived": 0.1096113597864179,
+   "rerun": 0.10961135978641832,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[6]",
+   "archived": 0.16840558645007384,
+   "rerun": 0.16840558645007273,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[7]",
+   "archived": 0.14500601868012236,
+   "rerun": 0.14500601868012122,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[8]",
+   "archived": 0.14397978114849624,
+   "rerun": 0.1439797811484959,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_folds[9]",
+   "archived": 0.12114324945412053,
+   "rerun": 0.12114324945412012,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_mean",
+   "archived": 0.13660979270854506,
+   "rerun": 0.13660979270854562,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular",
+   "archived": 0.1179867068041974,
+   "rerun": 0.11798670680419798,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[0]",
+   "archived": 0.10970693565571277,
+   "rerun": 0.10970693565572062,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[1]",
+   "archived": 0.12165788675919954,
+   "rerun": 0.12165788675919903,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[2]",
+   "archived": 0.14660558202139917,
+   "rerun": 0.14660558202139795,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[3]",
+   "archived": 0.09887250208372407,
+   "rerun": 0.09887250208372428,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[4]",
+   "archived": 0.10957978350081507,
+   "rerun": 0.10957978350081457,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[5]",
+   "archived": 0.1096113597864179,
+   "rerun": 0.10961135978641832,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[6]",
+   "archived": 0.11189396125619797,
+   "rerun": 0.11189396125620123,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[7]",
+   "archived": 0.13076097881030435,
+   "rerun": 0.1307609788103025,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[8]",
+   "archived": 0.12003482871408289,
+   "rerun": 0.12003482871408122,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_regular_folds[9]",
+   "archived": 0.12114324945412053,
+   "rerun": 0.12114324945412012,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/rmsle_sd",
+   "archived": 0.01820082358916076,
+   "rerun": 0.01820082358916009,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/fit_s",
+   "archived": 0.17784926891326905,
+   "rerun": 0.18914265632629396,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/mae_usd",
+   "archived": 16257.509768684884,
+   "rerun": 16257.509768683653,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/r2",
+   "archived": 0.8762994718293452,
+   "rerun": 0.8762994718293534,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[0]",
+   "archived": 0.1324835415447386,
+   "rerun": 0.13248354154468456,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[1]",
+   "archived": 0.12137089497705214,
+   "rerun": 0.12137089497705117,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[2]",
+   "archived": 0.1467992743413094,
+   "rerun": 0.1467992743413118,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[3]",
+   "archived": 0.1590960238375887,
+   "rerun": 0.15909602383758978,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[4]",
+   "archived": 0.1245037659146762,
+   "rerun": 0.12450376591467742,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[5]",
+   "archived": 0.10921554040847756,
+   "rerun": 0.10921554040847838,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[6]",
+   "archived": 0.1724332587384479,
+   "rerun": 0.17243325873844834,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[7]",
+   "archived": 0.14633181692570746,
+   "rerun": 0.14633181692570918,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[8]",
+   "archived": 0.14402369633818976,
+   "rerun": 0.14402369633819007,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_folds[9]",
+   "archived": 0.12263866780665551,
+   "rerun": 0.12263866780665512,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_mean",
+   "archived": 0.13788964808328433,
+   "rerun": 0.13788964808327958,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular",
+   "archived": 0.11873898774030542,
+   "rerun": 0.11873898774029712,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[0]",
+   "archived": 0.11163724336091041,
+   "rerun": 0.11163724336083604,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[1]",
+   "archived": 0.12137089497705214,
+   "rerun": 0.12137089497705117,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[2]",
+   "archived": 0.1467992743413094,
+   "rerun": 0.1467992743413118,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[3]",
+   "archived": 0.09995336917176224,
+   "rerun": 0.0999533691717604,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[4]",
+   "archived": 0.11124535805039341,
+   "rerun": 0.11124535805039318,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[5]",
+   "archived": 0.10921554040847756,
+   "rerun": 0.10921554040847838,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[6]",
+   "archived": 0.11208268693103488,
+   "rerun": 0.11208268693102517,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[7]",
+   "archived": 0.1320606339474067,
+   "rerun": 0.1320606339474077,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[8]",
+   "archived": 0.12038620840805198,
+   "rerun": 0.12038620840805225,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_regular_folds[9]",
+   "archived": 0.12263866780665551,
+   "rerun": 0.12263866780665512,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/rmsle_sd",
+   "archived": 0.01934288125271762,
+   "rerun": 0.019342881252719633,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/fit_s",
+   "archived": 0.20586352348327636,
+   "rerun": 0.18863260746002197,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/mae_usd",
+   "archived": 15123.920645602077,
+   "rerun": 15123.920645602444,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/r2",
+   "archived": 0.8825218827280124,
+   "rerun": 0.8825218827280062,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[0]",
+   "archived": 0.1341592674367748,
+   "rerun": 0.13415926743677975,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[1]",
+   "archived": 0.11040132445881304,
+   "rerun": 0.11040132445881476,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[2]",
+   "archived": 0.1383912511732241,
+   "rerun": 0.13839125117323423,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[3]",
+   "archived": 0.17311251000845565,
+   "rerun": 0.17311251000846564,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[4]",
+   "archived": 0.10707567375111979,
+   "rerun": 0.10707567375111901,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[5]",
+   "archived": 0.10847810453477356,
+   "rerun": 0.10847810453477372,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[6]",
+   "archived": 0.18437993258818453,
+   "rerun": 0.18437993258818705,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[7]",
+   "archived": 0.1145446764760285,
+   "rerun": 0.11454467647602969,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[8]",
+   "archived": 0.14272093342809275,
+   "rerun": 0.14272093342809242,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_folds[9]",
+   "archived": 0.11235235245526604,
+   "rerun": 0.11235235245526805,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_mean",
+   "archived": 0.1325616026310733,
+   "rerun": 0.13256160263107644,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular",
+   "archived": 0.11061110602781163,
+   "rerun": 0.11061110602781317,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[0]",
+   "archived": 0.10191059197269933,
+   "rerun": 0.10191059197270372,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[1]",
+   "archived": 0.11040132445881304,
+   "rerun": 0.11040132445881476,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[2]",
+   "archived": 0.1383912511732241,
+   "rerun": 0.13839125117323423,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[3]",
+   "archived": 0.09217279079779825,
+   "rerun": 0.09217279079779818,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[4]",
+   "archived": 0.10605448271874655,
+   "rerun": 0.10605448271874514,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[5]",
+   "archived": 0.10847810453477356,
+   "rerun": 0.10847810453477372,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[6]",
+   "archived": 0.11054426046286418,
+   "rerun": 0.11054426046286173,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[7]",
+   "archived": 0.11445195985199055,
+   "rerun": 0.11445195985199147,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[8]",
+   "archived": 0.11135394185194078,
+   "rerun": 0.11135394185194057,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_regular_folds[9]",
+   "archived": 0.11235235245526604,
+   "rerun": 0.11235235245526805,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/rmsle_sd",
+   "archived": 0.027734682552753166,
+   "rerun": 0.02773468255275523,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/fit_s",
+   "archived": 0.2189805030822754,
+   "rerun": 0.19508306980133056,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/mae_usd",
+   "archived": 15476.83266314868,
+   "rerun": 15476.832663148898,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/r2",
+   "archived": 0.8771189193066785,
+   "rerun": 0.8771189193066761,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[0]",
+   "archived": 0.1347443018651357,
+   "rerun": 0.1347443018651416,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[1]",
+   "archived": 0.1131841474349875,
+   "rerun": 0.1131841474349879,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[2]",
+   "archived": 0.14288322958303207,
+   "rerun": 0.14288322958304017,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[3]",
+   "archived": 0.17458641067824673,
+   "rerun": 0.174586410678248,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[4]",
+   "archived": 0.10945201322506098,
+   "rerun": 0.1094520132250614,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[5]",
+   "archived": 0.11381862064581019,
+   "rerun": 0.11381862064581186,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[6]",
+   "archived": 0.18701906953676645,
+   "rerun": 0.18701906953676142,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[7]",
+   "archived": 0.11651647583511422,
+   "rerun": 0.11651647583511804,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[8]",
+   "archived": 0.14944271444657295,
+   "rerun": 0.14944271444657203,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_folds[9]",
+   "archived": 0.11663069075880875,
+   "rerun": 0.11663069075881097,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_mean",
+   "archived": 0.13582776740095354,
+   "rerun": 0.13582776740095534,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular",
+   "archived": 0.11450859053184867,
+   "rerun": 0.1145085905318505,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[0]",
+   "archived": 0.10317590197508307,
+   "rerun": 0.1031759019750878,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[1]",
+   "archived": 0.1131841474349875,
+   "rerun": 0.1131841474349879,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[2]",
+   "archived": 0.14288322958303207,
+   "rerun": 0.14288322958304017,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[3]",
+   "archived": 0.09493765937506926,
+   "rerun": 0.09493765937507016,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[4]",
+   "archived": 0.10829962108868915,
+   "rerun": 0.10829962108868942,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[5]",
+   "archived": 0.11381862064581019,
+   "rerun": 0.11381862064581186,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[6]",
+   "archived": 0.11548325223665246,
+   "rerun": 0.11548325223664799,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[7]",
+   "archived": 0.11636364685074815,
+   "rerun": 0.11636364685075136,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[8]",
+   "archived": 0.12030913536960601,
+   "rerun": 0.12030913536960737,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_regular_folds[9]",
+   "archived": 0.11663069075880875,
+   "rerun": 0.11663069075881097,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/rmsle_sd",
+   "archived": 0.02747397208314019,
+   "rerun": 0.027473972083138804,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/fit_s",
+   "archived": 0.20065505504608155,
+   "rerun": 0.16812453269958497,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/mae_usd",
+   "archived": 15644.061146534728,
+   "rerun": 15644.061146534845,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/r2",
+   "archived": 0.8716713484494862,
+   "rerun": 0.8716713484494859,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[0]",
+   "archived": 0.1437388660854206,
+   "rerun": 0.1437388660854187,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[1]",
+   "archived": 0.11535791003519756,
+   "rerun": 0.11535791003519667,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[2]",
+   "archived": 0.1386028758754104,
+   "rerun": 0.13860287587540712,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[3]",
+   "archived": 0.18124119141527836,
+   "rerun": 0.1812411914152829,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[4]",
+   "archived": 0.10838043917438736,
+   "rerun": 0.10838043917438765,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[5]",
+   "archived": 0.1079674184869953,
+   "rerun": 0.107967418486997,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[6]",
+   "archived": 0.19704898064938486,
+   "rerun": 0.19704898064938337,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[7]",
+   "archived": 0.11812534234751046,
+   "rerun": 0.11812534234751149,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[8]",
+   "archived": 0.1531979987509486,
+   "rerun": 0.15319799875094747,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_folds[9]",
+   "archived": 0.11693234656383036,
+   "rerun": 0.11693234656383267,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_mean",
+   "archived": 0.13805933693843636,
+   "rerun": 0.1380593369384365,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular",
+   "archived": 0.11371555799873141,
+   "rerun": 0.11371555799873159,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[0]",
+   "archived": 0.10745855602501264,
+   "rerun": 0.10745855602501228,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[1]",
+   "archived": 0.11535791003519756,
+   "rerun": 0.11535791003519667,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[2]",
+   "archived": 0.1386028758754104,
+   "rerun": 0.13860287587540712,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[3]",
+   "archived": 0.09355786272987966,
+   "rerun": 0.09355786272988034,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[4]",
+   "archived": 0.10810250936718284,
+   "rerun": 0.10810250936718276,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[5]",
+   "archived": 0.1079674184869953,
+   "rerun": 0.107967418486997,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[6]",
+   "archived": 0.11266487888985699,
+   "rerun": 0.11266487888985724,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[7]",
+   "archived": 0.11822270482062362,
+   "rerun": 0.11822270482062426,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[8]",
+   "archived": 0.11828851719332474,
+   "rerun": 0.11828851719332543,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_regular_folds[9]",
+   "archived": 0.11693234656383036,
+   "rerun": 0.11693234656383267,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/rmsle_sd",
+   "archived": 0.03118334912389548,
+   "rerun": 0.031183349123895362,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/fit_s",
+   "archived": 0.17496466636657715,
+   "rerun": 0.14506094455718993,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/mae_usd",
+   "archived": 15971.729691966855,
+   "rerun": 15971.729691967033,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/r2",
+   "archived": 0.869941213705838,
+   "rerun": 0.8699412137058393,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[0]",
+   "archived": 0.14338591363240677,
+   "rerun": 0.14338591363238287,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[1]",
+   "archived": 0.11719152002891807,
+   "rerun": 0.11719152002891703,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[2]",
+   "archived": 0.1396482274870142,
+   "rerun": 0.1396482274870125,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[3]",
+   "archived": 0.1822770673111125,
+   "rerun": 0.18227706731113502,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[4]",
+   "archived": 0.1113745458517091,
+   "rerun": 0.1113745458517093,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[5]",
+   "archived": 0.1123424864603688,
+   "rerun": 0.1123424864603689,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[6]",
+   "archived": 0.19660732945656034,
+   "rerun": 0.19660732945656129,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[7]",
+   "archived": 0.11867796260549708,
+   "rerun": 0.11867796260548169,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[8]",
+   "archived": 0.15454058090616837,
+   "rerun": 0.15454058090616712,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_folds[9]",
+   "archived": 0.11516466086339981,
+   "rerun": 0.11516466086340049,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_mean",
+   "archived": 0.13912102946031552,
+   "rerun": 0.13912102946031363,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular",
+   "archived": 0.11533940362490198,
+   "rerun": 0.1153394036248974,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[0]",
+   "archived": 0.10658236848850075,
+   "rerun": 0.10658236848848666,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[1]",
+   "archived": 0.11719152002891807,
+   "rerun": 0.11719152002891703,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[2]",
+   "archived": 0.1396482274870142,
+   "rerun": 0.1396482274870125,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[3]",
+   "archived": 0.098257597768585,
+   "rerun": 0.09825759776858037,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[4]",
+   "archived": 0.11139744264279045,
+   "rerun": 0.11139744264279046,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[5]",
+   "archived": 0.1123424864603688,
+   "rerun": 0.1123424864603689,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[6]",
+   "archived": 0.11372669327697707,
+   "rerun": 0.1137266932769685,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[7]",
+   "archived": 0.11875513146293483,
+   "rerun": 0.11875513146291829,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[8]",
+   "archived": 0.12032790776953076,
+   "rerun": 0.12032790776953106,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_regular_folds[9]",
+   "archived": 0.11516466086339981,
+   "rerun": 0.11516466086340049,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/rmsle_sd",
+   "archived": 0.030519639782925878,
+   "rerun": 0.03051963978293031,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/fit_s",
+   "archived": 0.18942456245422362,
+   "rerun": 0.19673454761505127,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/mae_usd",
+   "archived": 15588.843403406552,
+   "rerun": 15588.843403405768,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/r2",
+   "archived": 0.8727583136370756,
+   "rerun": 0.8727583136370847,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[0]",
+   "archived": 0.14231708544879842,
+   "rerun": 0.14231708544876243,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[1]",
+   "archived": 0.11533895882519998,
+   "rerun": 0.11533895882519436,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[2]",
+   "archived": 0.13916906208988267,
+   "rerun": 0.13916906208987284,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[3]",
+   "archived": 0.18104491790046348,
+   "rerun": 0.18104491790045651,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[4]",
+   "archived": 0.10820358381549201,
+   "rerun": 0.10820358381549144,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[5]",
+   "archived": 0.10771227117910141,
+   "rerun": 0.10771227117910272,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[6]",
+   "archived": 0.19613172490402056,
+   "rerun": 0.19613172490402675,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[7]",
+   "archived": 0.11830866573786784,
+   "rerun": 0.11830866573786912,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[8]",
+   "archived": 0.15151328001256867,
+   "rerun": 0.15151328001256942,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_folds[9]",
+   "archived": 0.11470048157765048,
+   "rerun": 0.11470048157764769,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_mean",
+   "archived": 0.13744400314910457,
+   "rerun": 0.13744400314909933,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular",
+   "archived": 0.11309321605277996,
+   "rerun": 0.11309321605277542,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[0]",
+   "archived": 0.10647502070507284,
+   "rerun": 0.10647502070504683,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[1]",
+   "archived": 0.11533895882519998,
+   "rerun": 0.11533895882519436,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[2]",
+   "archived": 0.13916906208988267,
+   "rerun": 0.13916906208987284,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[3]",
+   "archived": 0.09427637833953709,
+   "rerun": 0.09427637833953748,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[4]",
+   "archived": 0.10801168102232683,
+   "rerun": 0.10801168102232564,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[5]",
+   "archived": 0.10771227117910141,
+   "rerun": 0.10771227117910272,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[6]",
+   "archived": 0.11040908499120729,
+   "rerun": 0.1104090849912071,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[7]",
+   "archived": 0.11839275323480683,
+   "rerun": 0.11839275323480707,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[8]",
+   "archived": 0.11644646856301424,
+   "rerun": 0.11644646856301247,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_regular_folds[9]",
+   "archived": 0.11470048157765048,
+   "rerun": 0.11470048157764769,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/rmsle_sd",
+   "archived": 0.031057286973633687,
+   "rerun": 0.031057286973633757,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/fit_s",
+   "archived": 0.1919187068939209,
+   "rerun": 0.1909494638442993,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/mae_usd",
+   "archived": 15754.467173314799,
+   "rerun": 15754.467175336124,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/r2",
+   "archived": 0.8699666223205202,
+   "rerun": 0.8699666222765423,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[0]",
+   "archived": 0.1441739638799158,
+   "rerun": 0.14417396429857182,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[1]",
+   "archived": 0.11629341902852772,
+   "rerun": 0.11629341904910741,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[2]",
+   "archived": 0.1406220701062125,
+   "rerun": 0.14062207008197153,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[3]",
+   "archived": 0.18527205193155166,
+   "rerun": 0.18527205180249293,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[4]",
+   "archived": 0.10651718393765396,
+   "rerun": 0.10651718392663725,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[5]",
+   "archived": 0.10959072742730971,
+   "rerun": 0.1095907274335573,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[6]",
+   "archived": 0.19649200934643427,
+   "rerun": 0.19649200935699854,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[7]",
+   "archived": 0.12272815035170431,
+   "rerun": 0.12272815035487979,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[8]",
+   "archived": 0.1530894627905723,
+   "rerun": 0.1530894627676407,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_folds[9]",
+   "archived": 0.1133818966095209,
+   "rerun": 0.11338189661121768,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_mean",
+   "archived": 0.13881609354094032,
+   "rerun": 0.13881609356830749,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular",
+   "archived": 0.11347873311083456,
+   "rerun": 0.1134787331082564,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[0]",
+   "archived": 0.10561654715911048,
+   "rerun": 0.10561654715840897,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[1]",
+   "archived": 0.11629341902852772,
+   "rerun": 0.11629341904910741,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[2]",
+   "archived": 0.1406220701062125,
+   "rerun": 0.14062207008197153,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[3]",
+   "archived": 0.09745924347965336,
+   "rerun": 0.09745924346945008,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[4]",
+   "archived": 0.10683130251187548,
+   "rerun": 0.10683130250007287,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[5]",
+   "archived": 0.10959072742730971,
+   "rerun": 0.1095907274335573,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[6]",
+   "archived": 0.10918923977247542,
+   "rerun": 0.10918923976145002,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[7]",
+   "archived": 0.12256281547716676,
+   "rerun": 0.12256281548046824,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[8]",
+   "archived": 0.11324006953649333,
+   "rerun": 0.11324006953685985,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_regular_folds[9]",
+   "archived": 0.1133818966095209,
+   "rerun": 0.11338189661121768,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/rmsle_sd",
+   "archived": 0.03167666065538539,
+   "rerun": 0.03167666064170991,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/fit_s",
+   "archived": 0.24566807746887206,
+   "rerun": 0.19910840988159179,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/mae_usd",
+   "archived": 15616.594421784506,
+   "rerun": 15616.594421784588,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/r2",
+   "archived": 0.8808798856958344,
+   "rerun": 0.8808798856958339,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[0]",
+   "archived": 0.13467278715029674,
+   "rerun": 0.13467278715030048,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[1]",
+   "archived": 0.11537069194479584,
+   "rerun": 0.1153706919447989,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[2]",
+   "archived": 0.14168533318919385,
+   "rerun": 0.14168533318919255,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[3]",
+   "archived": 0.16903823693043224,
+   "rerun": 0.16903823693043077,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[4]",
+   "archived": 0.10778825990664626,
+   "rerun": 0.1077882599066467,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[5]",
+   "archived": 0.1094339218450179,
+   "rerun": 0.10943392184501716,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[6]",
+   "archived": 0.1807992278995669,
+   "rerun": 0.18079922789956845,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[7]",
+   "archived": 0.1250950094041412,
+   "rerun": 0.12509500940413748,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[8]",
+   "archived": 0.14182126636621337,
+   "rerun": 0.14182126636621503,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_folds[9]",
+   "archived": 0.11487366644983273,
+   "rerun": 0.11487366644983249,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_mean",
+   "archived": 0.13405784010861369,
+   "rerun": 0.13405784010861402,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_regular",
+   "archived": 0.11368707640352413,
+   "rerun": 0.113687076403524,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_regular_folds[0]",
+   "archived": 0.1056508233692855,
+   "rerun": 0.105650823369289,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_regular_folds[1]",
+   "archived": 0.11537069194479584,
+   "rerun": 0.1153706919447989,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_regular_folds[2]",
+   "archived": 0.14168533318919385,
+   "rerun": 0.14168533318919255,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_regular_folds[5]",
+   "archived": 0.1094339218450179,
+   "rerun": 0.10943392184501716,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_regular_folds[6]",
+   "archived": 0.11022574025176306,
+   "rerun": 0.11022574025176252,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_regular_folds[7]",
+   "archived": 0.12325288520258122,
+   "rerun": 0.12325288520257784,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_regular_folds[8]",
+   "archived": 0.11075343203088121,
+   "rerun": 0.1107534320308796,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_regular_folds[9]",
+   "archived": 0.11487366644983273,
+   "rerun": 0.11487366644983249,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/rmsle_sd",
+   "archived": 0.024991588910839028,
+   "rerun": 0.02499158891083909,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/fit_s",
+   "archived": 0.20968782901763916,
+   "rerun": 0.19338562488555908,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/mae_usd",
+   "archived": 15618.843437819305,
+   "rerun": 15618.843437819422,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/r2",
+   "archived": 0.8743192112486231,
+   "rerun": 0.8743192112486196,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[0]",
+   "archived": 0.14199664412597082,
+   "rerun": 0.1419966441259738,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[1]",
+   "archived": 0.1157191696709248,
+   "rerun": 0.11571916967092574,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[2]",
+   "archived": 0.1391677021647267,
+   "rerun": 0.13916770216473734,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[3]",
+   "archived": 0.17961614871696813,
+   "rerun": 0.1796161487169762,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[4]",
+   "archived": 0.10685147868737475,
+   "rerun": 0.10685147868737249,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[5]",
+   "archived": 0.11067857583677264,
+   "rerun": 0.1106785758367711,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[6]",
+   "archived": 0.19053847209708213,
+   "rerun": 0.19053847209708188,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[7]",
+   "archived": 0.12144126520604628,
+   "rerun": 0.12144126520604172,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[8]",
+   "archived": 0.14856466780806538,
+   "rerun": 0.14856466780806804,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_folds[9]",
+   "archived": 0.11450119859736688,
+   "rerun": 0.11450119859736775,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_mean",
+   "archived": 0.13690753229112987,
+   "rerun": 0.13690753229113165,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular",
+   "archived": 0.11336774996636372,
+   "rerun": 0.11336774996636272,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[0]",
+   "archived": 0.10692656169936084,
+   "rerun": 0.10692656169935909,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[1]",
+   "archived": 0.1157191696709248,
+   "rerun": 0.11571916967092574,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[2]",
+   "archived": 0.1391677021647267,
+   "rerun": 0.13916770216473734,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[3]",
+   "archived": 0.09669904080559753,
+   "rerun": 0.09669904080559652,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[4]",
+   "archived": 0.10624309881543696,
+   "rerun": 0.10624309881543391,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[5]",
+   "archived": 0.11067857583677264,
+   "rerun": 0.1106785758367711,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[6]",
+   "archived": 0.11030646950013963,
+   "rerun": 0.11030646950013365,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[7]",
+   "archived": 0.1207297804038403,
+   "rerun": 0.12072978040383361,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[8]",
+   "archived": 0.11270590216947064,
+   "rerun": 0.1127059021694684,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_regular_folds[9]",
+   "archived": 0.11450119859736688,
+   "rerun": 0.11450119859736775,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/rmsle_sd",
+   "archived": 0.02915232083318651,
+   "rerun": 0.029152320833188566,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/fit_s",
+   "archived": 0.217903208732605,
+   "rerun": 0.18770139217376708,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/mae_usd",
+   "archived": 15588.843403406552,
+   "rerun": 15588.843403405768,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/r2",
+   "archived": 0.8727583136370756,
+   "rerun": 0.8727583136370847,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[0]",
+   "archived": 0.14231708544879842,
+   "rerun": 0.14231708544876243,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[1]",
+   "archived": 0.11533895882519998,
+   "rerun": 0.11533895882519436,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[2]",
+   "archived": 0.13916906208988267,
+   "rerun": 0.13916906208987284,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[3]",
+   "archived": 0.18104491790046348,
+   "rerun": 0.18104491790045651,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[4]",
+   "archived": 0.10820358381549201,
+   "rerun": 0.10820358381549144,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[5]",
+   "archived": 0.10771227117910141,
+   "rerun": 0.10771227117910272,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[6]",
+   "archived": 0.19613172490402056,
+   "rerun": 0.19613172490402675,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[7]",
+   "archived": 0.11830866573786784,
+   "rerun": 0.11830866573786912,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[8]",
+   "archived": 0.15151328001256867,
+   "rerun": 0.15151328001256942,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_folds[9]",
+   "archived": 0.11470048157765048,
+   "rerun": 0.11470048157764769,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_mean",
+   "archived": 0.13744400314910457,
+   "rerun": 0.13744400314909933,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular",
+   "archived": 0.11309321605277996,
+   "rerun": 0.11309321605277542,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[0]",
+   "archived": 0.10647502070507284,
+   "rerun": 0.10647502070504683,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[1]",
+   "archived": 0.11533895882519998,
+   "rerun": 0.11533895882519436,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[2]",
+   "archived": 0.13916906208988267,
+   "rerun": 0.13916906208987284,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[3]",
+   "archived": 0.09427637833953709,
+   "rerun": 0.09427637833953748,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[4]",
+   "archived": 0.10801168102232683,
+   "rerun": 0.10801168102232564,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[5]",
+   "archived": 0.10771227117910141,
+   "rerun": 0.10771227117910272,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[6]",
+   "archived": 0.11040908499120729,
+   "rerun": 0.1104090849912071,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[7]",
+   "archived": 0.11839275323480683,
+   "rerun": 0.11839275323480707,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[8]",
+   "archived": 0.11644646856301424,
+   "rerun": 0.11644646856301247,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_regular_folds[9]",
+   "archived": 0.11470048157765048,
+   "rerun": 0.11470048157764769,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/rmsle_sd",
+   "archived": 0.031057286973633687,
+   "rerun": 0.031057286973633757,
+   "timing": false
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=10/fit_s",
+   "archived": 0.12023887634277344,
+   "rerun": 0.08050320148468018,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=20 OUTSIDE CV/fit_s",
+   "archived": 0.09776070117950439,
+   "rerun": 0.058388590812683105,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=20/fit_s",
+   "archived": 0.1114999771118164,
+   "rerun": 0.06653380393981934,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=40/fit_s",
+   "archived": 0.12672781944274902,
+   "rerun": 0.08567099571228028,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=80/fit_s",
+   "archived": 0.11539943218231201,
+   "rerun": 0.09682896137237548,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select lasso k=10/fit_s",
+   "archived": 0.2817561626434326,
+   "rerun": 0.24706828594207764,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select lasso k=20/fit_s",
+   "archived": 0.3031870603561401,
+   "rerun": 0.2355748176574707,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select lasso k=40/fit_s",
+   "archived": 0.313535475730896,
+   "rerun": 0.24389855861663817,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select lasso k=80/fit_s",
+   "archived": 0.3061408281326294,
+   "rerun": 0.24304547309875488,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select mutual_info k=10/fit_s",
+   "archived": 1.408092474937439,
+   "rerun": 0.9938700199127197,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select mutual_info k=20/fit_s",
+   "archived": 1.3310410737991334,
+   "rerun": 0.9341238737106323,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select mutual_info k=40/fit_s",
+   "archived": 1.358615255355835,
+   "rerun": 0.9886255264282227,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select mutual_info k=80/fit_s",
+   "archived": 1.4479427099227906,
+   "rerun": 1.057911205291748,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select permutation k=10/fit_s",
+   "archived": 11.672386240959167,
+   "rerun": 8.937067699432372,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select permutation k=20/fit_s",
+   "archived": 0.10649964809417725,
+   "rerun": 0.0743293285369873,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select permutation k=40/fit_s",
+   "archived": 0.10824487209320069,
+   "rerun": 0.080780291557312,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select permutation k=80/fit_s",
+   "archived": 0.11850934028625489,
+   "rerun": 0.08297193050384521,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | LEAKY SMOTE/fit_s",
+   "archived": 0.32355287075042727,
+   "rerun": 0.32760446071624755,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | SMOTE/fit_s",
+   "archived": 0.5209043264389038,
+   "rerun": 0.43733217716217043,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | class_weight/fit_s",
+   "archived": 0.42889258861541746,
+   "rerun": 0.25285067558288576,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | none/fit_s",
+   "archived": 0.33623170852661133,
+   "rerun": 0.2539388656616211,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | undersample/fit_s",
+   "archived": 0.31484436988830566,
+   "rerun": 0.19826312065124513,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | original | none/fit_s",
+   "archived": 16.647001338005065,
+   "rerun": 14.489320516586304,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | LEAKY SMOTE/fit_s",
+   "archived": 0.8283610343933105,
+   "rerun": 0.5582042694091797,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | SMOTE/fit_s",
+   "archived": 0.96266770362854,
+   "rerun": 0.7468819379806518,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | class_weight/fit_s",
+   "archived": 0.8609272480010987,
+   "rerun": 0.6053189039230347,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | none/fit_s",
+   "archived": 0.9077905416488647,
+   "rerun": 0.623969578742981,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | undersample/fit_s",
+   "archived": 0.820322322845459,
+   "rerun": 0.549599575996399,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | original | none/fit_s",
+   "archived": 0.7771428108215332,
+   "rerun": 0.5545998811721802,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | LEAKY SMOTE/fit_s",
+   "archived": 0.051742932688651266,
+   "rerun": 0.02638537324585285,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | SMOTE/fit_s",
+   "archived": 0.06947528176169586,
+   "rerun": 0.017504340508433504,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | class_weight/fit_s",
+   "archived": 0.07862951302344728,
+   "rerun": 0.024036460461537755,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | none/fit_s",
+   "archived": 0.027007794825111935,
+   "rerun": 0.03252636760205212,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | undersample/fit_s",
+   "archived": 0.03511932194110298,
+   "rerun": 0.02136587986513362,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | original | none/fit_s",
+   "archived": 1.00035932705716,
+   "rerun": 0.4356764341589007,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | LEAKY SMOTE/fit_s",
+   "archived": 0.02307721309008534,
+   "rerun": 0.03381089060132278,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | LEAKY SMOTE/roc_auc",
+   "archived": 0.0018455473714888962,
+   "rerun": 0.0018455473714888975,
+   "timing": false
+  },
+  {
+   "path": "/classification_sd/rf | engineered | SMOTE/brier",
+   "archived": 0.0071417218087707676,
+   "rerun": 0.007141721808770767,
+   "timing": false
+  },
+  {
+   "path": "/classification_sd/rf | engineered | SMOTE/fit_s",
+   "archived": 0.06054472221867244,
+   "rerun": 0.04007186398568793,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | class_weight/fit_s",
+   "archived": 0.06652327053021727,
+   "rerun": 0.05021174581458933,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | none/fit_s",
+   "archived": 0.08271414836892906,
+   "rerun": 0.040031532521275996,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | undersample/fit_s",
+   "archived": 0.11604877483505677,
+   "rerun": 0.06766952243945175,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | original | none/brier",
+   "archived": 0.004037842882242775,
+   "rerun": 0.004037842882242776,
+   "timing": false
+  },
+  {
+   "path": "/classification_sd/rf | original | none/fit_s",
+   "archived": 0.0359588608772128,
+   "rerun": 0.051750006136607386,
+   "timing": true
+  },
+  {
+   "path": "/cls_contrasts/rf_eng_vs_orig_brier/ci_hi",
+   "archived": 0.0012069239354339672,
+   "rerun": 0.0012069239354339668,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_eng_vs_orig_brier/ci_lo",
+   "archived": -0.0054977965457407504,
+   "rerun": -0.00549779654574075,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_eng_vs_orig_brier/diff",
+   "archived": -0.002145436305153392,
+   "rerun": -0.0021454363051533914,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_eng_vs_orig_brier/se",
+   "archived": 0.0014819307410280076,
+   "rerun": 0.0014819307410280072,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_smote_vs_none_brier/ci_hi",
+   "archived": 0.006098712310160619,
+   "rerun": 0.006098712310160618,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_smote_vs_none_brier/ci_lo",
+   "archived": -0.0036012988610005935,
+   "rerun": -0.003601298861000594,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_smote_vs_none_brier/diff",
+   "archived": 0.0012487067245800123,
+   "rerun": 0.0012487067245800117,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_smote_vs_none_brier/p",
+   "archived": 0.574578653557902,
+   "rerun": 0.5745786535579025,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_smote_vs_none_brier/t",
+   "archived": 0.5824263109389388,
+   "rerun": 0.5824263109389385,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_thr_vs_smote_brier/ci_hi",
+   "archived": 0.0036012988610005935,
+   "rerun": 0.003601298861000594,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_thr_vs_smote_brier/ci_lo",
+   "archived": -0.006098712310160619,
+   "rerun": -0.006098712310160618,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_thr_vs_smote_brier/diff",
+   "archived": -0.0012487067245800123,
+   "rerun": -0.0012487067245800117,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_thr_vs_smote_brier/p",
+   "archived": 0.574578653557902,
+   "rerun": 0.5745786535579025,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_thr_vs_smote_brier/t",
+   "archived": -0.5824263109389388,
+   "rerun": -0.5824263109389385,
+   "timing": false
+  },
+  {
+   "path": "/creation_ablation[0]/forward_ci_hi",
+   "archived": 0.00033,
+   "rerun": 0.00143,
+   "timing": false
+  },
+  {
+   "path": "/creation_ablation[0]/forward_ci_lo",
+   "archived": -0.00046,
+   "rerun": -0.00102,
+   "timing": false
+  },
+  {
+   "path": "/creation_ablation[0]/forward_delta",
+   "archived": -6e-05,
+   "rerun": 0.0002,
+   "timing": false
+  },
+  {
+   "path": "/creation_ablation[0]/forward_delta_regular",
+   "archived": 0.0007,
+   "rerun": 0.00087,
+   "timing": false
+  },
+  {
+   "path": "/creation_ablation[4]/forward_ci_hi",
+   "archived": 0.01145,
+   "rerun": 0.01144,
+   "timing": false
+  },
+  {
+   "path": "/creation_ablation[4]/forward_ci_lo",
+   "archived": -0.04161,
+   "rerun": -0.0416,
+   "timing": false
+  },
+  {
+   "path": "/creation_ablation[4]/forward_delta_regular",
+   "archived": -0.00459,
+   "rerun": -0.0046,
+   "timing": false
+  },
+  {
+   "path": "/encoding[0]/rmsle_mean",
+   "archived": 0.15081006568759098,
+   "rerun": 0.1508100659349383,
+   "timing": false
+  },
+  {
+   "path": "/encoding[0]/rmsle_sd",
+   "archived": 0.031506403199350455,
+   "rerun": 0.03150640317837542,
+   "timing": false
+  },
+  {
+   "path": "/encoding[1]/rmsle_mean",
+   "archived": 0.15212667877242575,
+   "rerun": 0.15212664590207609,
+   "timing": false
+  },
+  {
+   "path": "/encoding[1]/rmsle_sd",
+   "archived": 0.030608810491802068,
+   "rerun": 0.030608808558070674,
+   "timing": false
+  },
+  {
+   "path": "/encoding[2]/rmsle_mean",
+   "archived": 0.13744400314910457,
+   "rerun": 0.13744400314909933,
+   "timing": false
+  },
+  {
+   "path": "/encoding[2]/rmsle_sd",
+   "archived": 0.031057286973633687,
+   "rerun": 0.031057286973633757,
+   "timing": false
+  },
+  {
+   "path": "/encoding[3]/rmsle_mean",
+   "archived": 0.13912102946031552,
+   "rerun": 0.13912102946031363,
+   "timing": false
+  },
+  {
+   "path": "/encoding[3]/rmsle_sd",
+   "archived": 0.030519639782925878,
+   "rerun": 0.03051963978293031,
+   "timing": false
+  },
+  {
+   "path": "/encoding[4]/rmsle_mean",
+   "archived": 0.13805933693843636,
+   "rerun": 0.1380593369384365,
+   "timing": false
+  },
+  {
+   "path": "/encoding[4]/rmsle_sd",
+   "archived": 0.03118334912389548,
+   "rerun": 0.031183349123895362,
+   "timing": false
+  },
+  {
+   "path": "/encoding[5]/rmsle_mean",
+   "archived": 0.13582776740095354,
+   "rerun": 0.13582776740095534,
+   "timing": false
+  },
+  {
+   "path": "/encoding[5]/rmsle_sd",
+   "archived": 0.02747397208314019,
+   "rerun": 0.027473972083138804,
+   "timing": false
+  },
+  {
+   "path": "/encoding[6]/rmsle_mean",
+   "archived": 0.1325616026310733,
+   "rerun": 0.13256160263107644,
+   "timing": false
+  },
+  {
+   "path": "/encoding[6]/rmsle_sd",
+   "archived": 0.027734682552753166,
+   "rerun": 0.02773468255275523,
+   "timing": false
+  },
+  {
+   "path": "/full_rmsle/ridge",
+   "archived": 0.13744400314910457,
+   "rerun": 0.13744400314909933,
+   "timing": false
+  },
+  {
+   "path": "/holdout/ridge | original/mae_usd",
+   "archived": 15235.96597,
+   "rerun": 15235.96586,
+   "timing": false
+  },
+  {
+   "path": "/holdout_ridge_worst_pred",
+   "archived": 280388.61142226646,
+   "rerun": 280388.6114222799,
+   "timing": false
+  },
+  {
+   "path": "/imputation/knn/ridge_rmsle",
+   "archived": 0.13744122608872084,
+   "rerun": 0.1374412260887246,
+   "timing": false
+  },
+  {
+   "path": "/imputation/mean/ridge_rmsle",
+   "archived": 0.13744250837391764,
+   "rerun": 0.13744250837391367,
+   "timing": false
+  },
+  {
+   "path": "/imputation/median/ridge_rmsle",
+   "archived": 0.13744400314910457,
+   "rerun": 0.13744400314909933,
+   "timing": false
+  },
+  {
+   "path": "/imputation/nbhd_median/ridge_rmsle",
+   "archived": 0.13747161853634332,
+   "rerun": 0.13747161853634376,
+   "timing": false
+  },
+  {
+   "path": "/imputation_spread_ridge",
+   "archived": 3.039244762248483e-05,
+   "rerun": 3.039244761915416e-05,
+   "timing": false
+  },
+  {
+   "path": "/ladder[0]/mae_usd",
+   "archived": 18217.838672315753,
+   "rerun": 18217.838761531835,
+   "timing": false
+  },
+  {
+   "path": "/ladder[0]/r2_mean",
+   "archived": 0.8455244486308319,
+   "rerun": 0.8455244477054062,
+   "timing": false
+  },
+  {
+   "path": "/ladder[0]/rmsle_mean",
+   "archived": 0.15175712716304895,
+   "rerun": 0.151757127558736,
+   "timing": false
+  },
+  {
+   "path": "/ladder[0]/rmsle_regular",
+   "archived": 0.12615673501212094,
+   "rerun": 0.12615673508031044,
+   "timing": false
+  },
+  {
+   "path": "/ladder[0]/rmsle_regular_sd",
+   "archived": 0.014182726454279156,
+   "rerun": 0.01418272651213091,
+   "timing": false
+  },
+  {
+   "path": "/ladder[0]/rmsle_sd",
+   "archived": 0.031502698979292615,
+   "rerun": 0.03150269939893961,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/ci_hi",
+   "archived": 0.0013164261834499027,
+   "rerun": 0.0013164256009150393,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/ci_lo",
+   "archived": -0.0032105491343658466,
+   "rerun": -0.003210548848510475,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/diff_vs_S0",
+   "archived": -0.0009470614754579721,
+   "rerun": -0.000947061623797718,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/diff_vs_prev",
+   "archived": -0.0009470614754579721,
+   "rerun": -0.000947061623797718,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/mae_usd",
+   "archived": 18019.620273462468,
+   "rerun": 18019.620316090142,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/p",
+   "archived": 0.36860893584551196,
+   "rerun": 0.3686087765822748,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/prev_ci_hi",
+   "archived": 0.0013164261834499027,
+   "rerun": 0.0013164256009150393,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/prev_ci_lo",
+   "archived": -0.0032105491343658466,
+   "rerun": -0.003210548848510475,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/r2_mean",
+   "archived": 0.8475375014297246,
+   "rerun": 0.847537500868768,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/reg_ci_hi",
+   "archived": 0.0015379520633632476,
+   "rerun": 0.0015379516030122953,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/reg_ci_lo",
+   "archived": -0.003029462481061242,
+   "rerun": -0.0030294618767422324,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/reg_diff_vs_S0",
+   "archived": -0.0007457552088489972,
+   "rerun": -0.0007457551368649686,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/reg_diff_vs_prev",
+   "archived": -0.0007457552088489972,
+   "rerun": -0.0007457551368649686,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/reg_prev_ci_hi",
+   "archived": 0.0015379520633632476,
+   "rerun": 0.0015379516030122953,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/reg_prev_ci_lo",
+   "archived": -0.003029462481061242,
+   "rerun": -0.0030294618767422324,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/rmsle_mean",
+   "archived": 0.15081006568759098,
+   "rerun": 0.1508100659349383,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/rmsle_regular",
+   "archived": 0.12541097980327193,
+   "rerun": 0.12541097994344547,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/rmsle_regular_sd",
+   "archived": 0.013712149785817366,
+   "rerun": 0.013712149840468977,
+   "timing": false
+  },
+  {
+   "path": "/ladder[1]/rmsle_sd",
+   "archived": 0.031506403199350455,
+   "rerun": 0.03150640317837542,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/ci_hi",
+   "archived": 0.005600139804378141,
+   "rerun": 0.005600014745694184,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/ci_lo",
+   "archived": -0.004861036585624472,
+   "rerun": -0.004860978059014073,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/diff_vs_S0",
+   "archived": 0.000369551609376835,
+   "rerun": 0.0003695183433400556,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/diff_vs_prev",
+   "archived": 0.001316613084834807,
+   "rerun": 0.0013165799671377737,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/mae_usd",
+   "archived": 18172.754240426213,
+   "rerun": 18172.750586887974,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/p",
+   "archived": 0.8765476514005919,
+   "rerun": 0.876556513743979,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/prev_ci_hi",
+   "archived": 0.005476837440012403,
+   "rerun": 0.005476690207774885,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/prev_ci_lo",
+   "archived": -0.002843611270342789,
+   "rerun": -0.002843530273499338,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/r2_mean",
+   "archived": 0.8454304846236441,
+   "rerun": 0.8454305501519046,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/reg_ci_hi",
+   "archived": 0.0024167742244463756,
+   "rerun": 0.002416724797971545,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/reg_ci_lo",
+   "archived": -0.006499967103506986,
+   "rerun": -0.006499926868068898,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/reg_diff_vs_S0",
+   "archived": -0.002041596439530305,
+   "rerun": -0.0020416010350486763,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/reg_diff_vs_prev",
+   "archived": -0.0012958412306813077,
+   "rerun": -0.0012958458981837076,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/reg_prev_ci_hi",
+   "archived": 0.002332077683154981,
+   "rerun": 0.002332020254722806,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/reg_prev_ci_lo",
+   "archived": -0.004923760144517597,
+   "rerun": -0.004923712051090222,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/rmsle_mean",
+   "archived": 0.15212667877242575,
+   "rerun": 0.15212664590207609,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/rmsle_regular",
+   "archived": 0.12411513857259064,
+   "rerun": 0.12411513404526178,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/rmsle_regular_sd",
+   "archived": 0.014388598735825306,
+   "rerun": 0.014388600734736436,
+   "timing": false
+  },
+  {
+   "path": "/ladder[2]/rmsle_sd",
+   "archived": 0.030608810491802068,
+   "rerun": 0.030608808558070674,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/ci_hi",
+   "archived": 0.008924144014741602,
+   "rerun": 0.009085320705651954,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/ci_lo",
+   "archived": -0.04393290224281299,
+   "rerun": -0.04390025916599516,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/diff_vs_S0",
+   "archived": -0.017504379114035695,
+   "rerun": -0.017407469230171602,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/diff_vs_prev",
+   "archived": -0.017873930723412527,
+   "rerun": -0.01777698757351166,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/mae_usd",
+   "archived": 16236.958211674588,
+   "rerun": 16252.901553761078,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/p",
+   "archived": 0.16828538569689855,
+   "rerun": 0.17134507616478692,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/prev_ci_hi",
+   "archived": 0.007128100476724943,
+   "rerun": 0.007365048718072618,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/prev_ci_lo",
+   "archived": -0.04287596192355,
+   "rerun": -0.04291902386509594,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/r2_mean",
+   "archived": 0.8836700900186486,
+   "rerun": 0.8835166314977769,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/reg_ci_hi",
+   "archived": 4.02126207449411e-05,
+   "rerun": 0.0001365577497516486,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/reg_ci_lo",
+   "archived": -0.016355590474845513,
+   "rerun": -0.016300344536343,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/reg_diff_vs_S0",
+   "archived": -0.008157688927050285,
+   "rerun": -0.008081893393295675,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/reg_diff_vs_prev",
+   "archived": -0.006116092487519981,
+   "rerun": -0.006040292358246999,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/reg_prev_ci_hi",
+   "archived": 0.0021020440003795653,
+   "rerun": 0.00233236821073249,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/reg_prev_ci_lo",
+   "archived": -0.014334228975419527,
+   "rerun": -0.014412952927226488,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/rmsle_mean",
+   "archived": 0.13425274804901324,
+   "rerun": 0.1343496583285644,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/rmsle_regular",
+   "archived": 0.11799904608507066,
+   "rerun": 0.11807484168701476,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/rmsle_regular_sd",
+   "archived": 0.011044093628492855,
+   "rerun": 0.010949707723700531,
+   "timing": false
+  },
+  {
+   "path": "/ladder[3]/rmsle_sd",
+   "archived": 0.01575647487710414,
+   "rerun": 0.015560851456479365,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/ci_hi",
+   "archived": 0.008652262100943756,
+   "rerun": 0.008652262337180697,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/ci_lo",
+   "archived": -0.038629502890661464,
+   "rerun": -0.038629503919265507,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/diff_vs_S0",
+   "archived": -0.014988620394858853,
+   "rerun": -0.014988620791042406,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/diff_vs_prev",
+   "archived": 0.002515758719176843,
+   "rerun": 0.002418848439129197,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/mae_usd",
+   "archived": 16112.435133817553,
+   "rerun": 16112.43513373092,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/p",
+   "archived": 0.1853226451483166,
+   "rerun": 0.1853226452751179,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/prev_ci_hi",
+   "archived": 0.012795865546064725,
+   "rerun": 0.012886279549640948,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/prev_ci_lo",
+   "archived": -0.007764348107711039,
+   "rerun": -0.008048582671382556,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/r2_mean",
+   "archived": 0.878862597280962,
+   "rerun": 0.878862597281846,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/reg_ci_hi",
+   "archived": -0.0018973712879405396,
+   "rerun": -0.001897371734969261,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/reg_ci_lo",
+   "archived": -0.013077619235150167,
+   "rerun": -0.013077618925053219,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/reg_diff_vs_S0",
+   "archived": -0.007487495261545353,
+   "rerun": -0.00748749533001124,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/reg_diff_vs_prev",
+   "archived": 0.0006701936655049325,
+   "rerun": 0.0005943980632844348,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/reg_prev_ci_hi",
+   "archived": 0.005785922786259993,
+   "rerun": 0.006027731878388213,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/reg_prev_ci_lo",
+   "archived": -0.004445535455250127,
+   "rerun": -0.004838935751819344,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/rmsle_mean",
+   "archived": 0.13676850676819008,
+   "rerun": 0.13676850676769362,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/rmsle_regular",
+   "archived": 0.11866923975057561,
+   "rerun": 0.1186692397502992,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/rmsle_regular_sd",
+   "archived": 0.012977950567007268,
+   "rerun": 0.01297795056706999,
+   "timing": false
+  },
+  {
+   "path": "/ladder[4]/rmsle_sd",
+   "archived": 0.01728458550775288,
+   "rerun": 0.017284585507717817,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/ci_hi",
+   "archived": -0.0035359052040563506,
+   "rerun": -0.003535905814294563,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/ci_lo",
+   "archived": -0.025090342823832424,
+   "rerun": -0.02509034300497881,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/diff_vs_S0",
+   "archived": -0.014313124013944387,
+   "rerun": -0.014313124409636686,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/diff_vs_prev",
+   "archived": 0.0006754963809144657,
+   "rerun": 0.0006754963814057241,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/mae_usd",
+   "archived": 15588.843403406552,
+   "rerun": 15588.843403405768,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/p",
+   "archived": 0.014851251375486534,
+   "rerun": 0.014851247935723084,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/prev_ci_hi",
+   "archived": 0.02472077939899863,
+   "rerun": 0.024720779399632867,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/prev_ci_lo",
+   "archived": -0.023369786637169702,
+   "rerun": -0.02336978663682142,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/r2_mean",
+   "archived": 0.8727583136370756,
+   "rerun": 0.8727583136370847,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/reg_ci_hi",
+   "archived": -0.006712459058202121,
+   "rerun": -0.006712459335675232,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/reg_ci_lo",
+   "archived": -0.019414578860479873,
+   "rerun": -0.01941457871939481,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/reg_diff_vs_S0",
+   "archived": -0.013063518959340997,
+   "rerun": -0.01306351902753502,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/reg_diff_vs_prev",
+   "archived": -0.005576023697795645,
+   "rerun": -0.005576023697523781,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/reg_prev_ci_hi",
+   "archived": -0.0005279231556856792,
+   "rerun": -0.0005279231558390383,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/reg_prev_ci_lo",
+   "archived": -0.010624124239905611,
+   "rerun": -0.010624124239208523,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/rmsle_mean",
+   "archived": 0.13744400314910457,
+   "rerun": 0.13744400314909933,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/rmsle_regular",
+   "archived": 0.11309321605277996,
+   "rerun": 0.11309321605277542,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/rmsle_regular_sd",
+   "archived": 0.011483131701669567,
+   "rerun": 0.011483131701668467,
+   "timing": false
+  },
+  {
+   "path": "/ladder[5]/rmsle_sd",
+   "archived": 0.031057286973633687,
+   "rerun": 0.031057286973633757,
+   "timing": false
+  },
+  {
+   "path": "/logit_fit_s_scaled",
+   "archived": 0.41535186767578125,
+   "rerun": 0.35945749282836914,
+   "timing": true
+  },
+  {
+   "path": "/logit_fit_s_unscaled",
+   "archived": 17.21066451072693,
+   "rerun": 16.52457308769226,
+   "timing": true
+  },
+  {
+   "path": "/pca[0]/mae_usd",
+   "archived": 17845.344682924988,
+   "rerun": 17845.34468292498,
+   "timing": false
+  },
+  {
+   "path": "/pca[0]/rmsle_mean",
+   "archived": 0.14652291746775714,
+   "rerun": 0.1465229174677571,
+   "timing": false
+  },
+  {
+   "path": "/pca[0]/rmsle_sd",
+   "archived": 0.027197941180787,
+   "rerun": 0.027197941180786986,
+   "timing": false
+  },
+  {
+   "path": "/pca[2]/mae_usd",
+   "archived": 17517.890065305008,
+   "rerun": 17517.89006530501,
+   "timing": false
+  },
+  {
+   "path": "/pca[2]/rmsle_mean",
+   "archived": 0.14525660814115599,
+   "rerun": 0.14525660814115607,
+   "timing": false
+  },
+  {
+   "path": "/pca[2]/rmsle_sd",
+   "archived": 0.026837843278336087,
+   "rerun": 0.02683784327833618,
+   "timing": false
+  },
+  {
+   "path": "/pca[4]/mae_usd",
+   "archived": 17138.760503913833,
+   "rerun": 17138.760503913836,
+   "timing": false
+  },
+  {
+   "path": "/pca[4]/rmsle_mean",
+   "archived": 0.14442671000483445,
+   "rerun": 0.14442671000483448,
+   "timing": false
+  },
+  {
+   "path": "/pca[4]/rmsle_sd",
+   "archived": 0.028668382956626614,
+   "rerun": 0.02866838295662663,
+   "timing": false
+  },
+  {
+   "path": "/pca[6]/mae_usd",
+   "archived": 16242.513757392775,
+   "rerun": 16242.513757392782,
+   "timing": false
+  },
+  {
+   "path": "/pca[6]/rmsle_mean",
+   "archived": 0.14074837493282508,
+   "rerun": 0.14074837493282513,
+   "timing": false
+  },
+  {
+   "path": "/pca[6]/rmsle_sd",
+   "archived": 0.030795228274636835,
+   "rerun": 0.030795228274636956,
+   "timing": false
+  },
+  {
+   "path": "/pca[7]/mae_usd",
+   "archived": 16394.153571796953,
+   "rerun": 16371.408526692021,
+   "timing": false
+  },
+  {
+   "path": "/pca[7]/rmsle_mean",
+   "archived": 0.13435690916704707,
+   "rerun": 0.13415393846975682,
+   "timing": false
+  },
+  {
+   "path": "/pca[7]/rmsle_sd",
+   "archived": 0.012853023238292054,
+   "rerun": 0.012223603810103179,
+   "timing": false
+  },
+  {
+   "path": "/pca[8]/mae_usd",
+   "archived": 16072.274844388478,
+   "rerun": 16072.274844388467,
+   "timing": false
+  },
+  {
+   "path": "/pca[8]/rmsle_mean",
+   "archived": 0.13717645915812166,
+   "rerun": 0.13717645915812157,
+   "timing": false
+  },
+  {
+   "path": "/pca[8]/rmsle_sd",
+   "archived": 0.026991166297773903,
+   "rerun": 0.026991166297774136,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_hgb_0.99/ci_hi",
+   "archived": 0.010677902417911354,
+   "rerun": 0.010365064723155584,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_hgb_0.99/ci_lo",
+   "archived": -0.007334761352190009,
+   "rerun": -0.007427865052014718,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_hgb_0.99/diff",
+   "archived": 0.0016715705328606723,
+   "rerun": 0.0014685998355704333,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_hgb_0.99/p",
+   "archived": 0.6844365982117555,
+   "rerun": 0.7174730592042071,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_hgb_0.99/se",
+   "archived": 0.0039813024634902825,
+   "rerun": 0.003932735105186305,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_hgb_0.99/t",
+   "archived": 0.41985519768705515,
+   "rerun": 0.37342963517520245,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.8/ci_hi",
+   "archived": 0.01906669264957325,
+   "rerun": 0.019066692649582273,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.8/ci_lo",
+   "archived": -0.0009088640122680743,
+   "rerun": -0.00090886401226669,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.8/diff",
+   "archived": 0.009078914318652587,
+   "rerun": 0.009078914318657792,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.8/p",
+   "archived": 0.06989682082777159,
+   "rerun": 0.06989682082772725,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.8/se",
+   "archived": 0.004415156689894237,
+   "rerun": 0.004415156689895926,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.8/t",
+   "archived": 2.056306255094668,
+   "rerun": 2.05630625509506,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.9/ci_hi",
+   "archived": 0.016510464785894307,
+   "rerun": 0.016510464785901666,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.9/ci_lo",
+   "archived": -0.0008852548017913991,
+   "rerun": -0.0008852548017882194,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.9/diff",
+   "archived": 0.007812604992051454,
+   "rerun": 0.007812604992056724,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.9/p",
+   "archived": 0.07270871730692438,
+   "rerun": 0.07270871730682062,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.9/se",
+   "archived": 0.0038449405447515067,
+   "rerun": 0.003844940544752431,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.9/t",
+   "archived": 2.031918283552125,
+   "rerun": 2.0319182835530074,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.95/ci_hi",
+   "archived": 0.013754593842670085,
+   "rerun": 0.013754593842677501,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.95/ci_lo",
+   "archived": 0.00021081986878972257,
+   "rerun": 0.00021081986879280777,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.95/diff",
+   "archived": 0.006982706855729904,
+   "rerun": 0.006982706855735155,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.95/p",
+   "archived": 0.04455834249660563,
+   "rerun": 0.044558342496532045,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.95/se",
+   "archived": 0.0029935528345712316,
+   "rerun": 0.0029935528345721887,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.95/t",
+   "archived": 2.3325817988210122,
+   "rerun": 2.3325817988220208,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.99/ci_hi",
+   "archived": 0.0066310094337687624,
+   "rerun": 0.006631009433773588,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.99/ci_lo",
+   "archived": -2.2265866327695824e-05,
+   "rerun": -2.2265866321971237e-05,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.99/diff",
+   "archived": 0.0033043717837205333,
+   "rerun": 0.003304371783725808,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.99/p",
+   "archived": 0.05125250460298178,
+   "rerun": 0.05125250460265606,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.99/se",
+   "archived": 0.0014705599172134005,
+   "rerun": 0.0014705599172132016,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_0.99/t",
+   "archived": 2.2470160821342575,
+   "rerun": 2.247016082138148,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_numeric/ci_hi",
+   "archived": 0.006382805037488116,
+   "rerun": 0.006382805037491462,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_numeric/ci_lo",
+   "archived": -0.0069178930194539025,
+   "rerun": -0.0069178930194469445,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_numeric/diff",
+   "archived": -0.0002675439909828936,
+   "rerun": -0.0002675439909777408,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_numeric/p",
+   "archived": 0.9294805648808419,
+   "rerun": 0.9294805648821769,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_numeric/se",
+   "archived": 0.002939826258686984,
+   "rerun": 0.0029398262586861857,
+   "timing": false
+  },
+  {
+   "path": "/pca_ci_ridge_numeric/t",
+   "archived": -0.09100673558252619,
+   "rerun": -0.09100673558079815,
+   "timing": false
+  },
+  {
+   "path": "/s3_gain_full_ridge",
+   "archived": -0.017873930723412507,
+   "rerun": -0.017776987573511677,
+   "timing": false
+  },
+  {
+   "path": "/s3_gain_regular_ridge",
+   "archived": -0.006116092487519986,
+   "rerun": -0.006040292358247018,
+   "timing": false
+  },
+  {
+   "path": "/scaling/hgb | None/fit_s",
+   "archived": 2.547922897338867,
+   "rerun": 2.311820912361145,
+   "timing": true
+  },
+  {
+   "path": "/scaling/hgb | standard/fit_s",
+   "archived": 2.437684512138367,
+   "rerun": 2.2573957204818726,
+   "timing": true
+  },
+  {
+   "path": "/scaling/ridge | None/fit_s",
+   "archived": 0.1919187068939209,
+   "rerun": 0.1909494638442993,
+   "timing": true
+  },
+  {
+   "path": "/scaling/ridge | None/rmsle",
+   "archived": 0.13881609354094032,
+   "rerun": 0.13881609356830749,
+   "timing": false
+  },
+  {
+   "path": "/scaling/ridge | None/sd",
+   "archived": 0.03167666065538539,
+   "rerun": 0.03167666064170991,
+   "timing": false
+  },
+  {
+   "path": "/scaling/ridge | minmax/fit_s",
+   "archived": 0.24566807746887206,
+   "rerun": 0.19910840988159179,
+   "timing": true
+  },
+  {
+   "path": "/scaling/ridge | minmax/rmsle",
+   "archived": 0.13405784010861369,
+   "rerun": 0.13405784010861402,
+   "timing": false
+  },
+  {
+   "path": "/scaling/ridge | minmax/sd",
+   "archived": 0.024991588910839028,
+   "rerun": 0.02499158891083909,
+   "timing": false
+  },
+  {
+   "path": "/scaling/ridge | robust/fit_s",
+   "archived": 0.20968782901763916,
+   "rerun": 0.19338562488555908,
+   "timing": true
+  },
+  {
+   "path": "/scaling/ridge | robust/rmsle",
+   "archived": 0.13690753229112987,
+   "rerun": 0.13690753229113165,
+   "timing": false
+  },
+  {
+   "path": "/scaling/ridge | robust/sd",
+   "archived": 0.02915232083318651,
+   "rerun": 0.029152320833188566,
+   "timing": false
+  },
+  {
+   "path": "/scaling/ridge | standard/fit_s",
+   "archived": 0.217903208732605,
+   "rerun": 0.18770139217376708,
+   "timing": true
+  },
+  {
+   "path": "/scaling/ridge | standard/rmsle",
+   "archived": 0.13744400314910457,
+   "rerun": 0.13744400314909933,
+   "timing": false
+  },
+  {
+   "path": "/scaling/ridge | standard/sd",
+   "archived": 0.031057286973633687,
+   "rerun": 0.031057286973633757,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/None/ci_hi",
+   "archived": 0.004040138465515732,
+   "rerun": 0.004040138481741744,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/None/ci_lo",
+   "archived": -0.0012959576818442114,
+   "rerun": -0.001295957643325409,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/None/diff",
+   "archived": 0.0013720903918357605,
+   "rerun": 0.0013720904192081676,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/None/p",
+   "archived": 0.2746008631944216,
+   "rerun": 0.27460085238212545,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/None/se",
+   "archived": 0.0011794264861684919,
+   "rerun": 0.0011794264812411616,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/None/t",
+   "archived": 1.1633538910027028,
+   "rerun": 1.1633539190711213,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/minmax/ci_hi",
+   "archived": 0.006310907450267262,
+   "rerun": 0.0063109074502699924,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/minmax/ci_lo",
+   "archived": -0.013083233531248965,
+   "rerun": -0.013083233531240645,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/minmax/diff",
+   "archived": -0.0033861630404908513,
+   "rerun": -0.0033861630404853267,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/minmax/p",
+   "archived": 0.449877809745973,
+   "rerun": 0.449877809746562,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/minmax/se",
+   "archived": 0.004286647563763075,
+   "rerun": 0.004286647563761839,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/minmax/t",
+   "archived": -0.7899326898519914,
+   "rerun": -0.7899326898509303,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/robust/ci_hi",
+   "archived": 0.002915269997501284,
+   "rerun": 0.0029152699975089043,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/robust/ci_lo",
+   "archived": -0.003988211713450686,
+   "rerun": -0.003988211713444348,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/robust/diff",
+   "archived": -0.000536470857974701,
+   "rerun": -0.0005364708579677219,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/robust/p",
+   "archived": 0.7332402546265365,
+   "rerun": 0.7332402546298994,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/robust/se",
+   "archived": 0.0015258625316758759,
+   "rerun": 0.001525862531676159,
+   "timing": false
+  },
+  {
+   "path": "/scaling_ci/robust/t",
+   "archived": -0.35158531442900537,
+   "rerun": -0.35158531442436625,
+   "timing": false
+  },
+  {
+   "path": "/sel_best_vs_full/ridge/ci_hi",
+   "archived": 0.0015978458407335592,
+   "rerun": 0.0015978458407353764,
+   "timing": false
+  },
+  {
+   "path": "/sel_best_vs_full/ridge/ci_lo",
+   "archived": -0.0035646063369293387,
+   "rerun": -0.003564606336920706,
+   "timing": false
+  },
+  {
+   "path": "/sel_best_vs_full/ridge/diff",
+   "archived": -0.0009833802480978897,
+   "rerun": -0.0009833802480926647,
+   "timing": false
+  },
+  {
+   "path": "/sel_best_vs_full/ridge/p",
+   "archived": 0.4111584462775109,
+   "rerun": 0.41115844627930753,
+   "timing": false
+  },
+  {
+   "path": "/sel_best_vs_full/ridge/se",
+   "archived": 0.0011410463124668878,
+   "rerun": 0.0011410463124653814,
+   "timing": false
+  },
+  {
+   "path": "/sel_best_vs_full/ridge/t",
+   "archived": -0.8618232558605518,
+   "rerun": -0.8618232558571104,
+   "timing": false
+  },
+  {
+   "path": "/te_ci/ridge/ci_hi",
+   "archived": 0.003643653474392198,
+   "rerun": 0.003643653474394465,
+   "timing": false
+  },
+  {
+   "path": "/te_ci/ridge/ci_lo",
+   "archived": -0.00028960085197029346,
+   "rerun": -0.0002896008519658764,
+   "timing": false
+  },
+  {
+   "path": "/te_ci/ridge/diff",
+   "archived": 0.0016770263112109523,
+   "rerun": 0.0016770263112142942,
+   "timing": false
+  },
+  {
+   "path": "/te_ci/ridge/p",
+   "archived": 0.08580482533551384,
+   "rerun": 0.0858048253348401,
+   "timing": false
+  },
+  {
+   "path": "/te_ci/ridge/se",
+   "archived": 0.0008693592096618966,
+   "rerun": 0.0008693592096614214,
+   "timing": false
+  },
+  {
+   "path": "/te_ci/ridge/t",
+   "archived": 1.929037263967292,
+   "rerun": 1.9290372639721904,
+   "timing": false
+  },
+  {
+   "path": "/te_leak_ci/ci_hi",
+   "archived": -0.0007321577681253921,
+   "rerun": -0.0007321577681230233,
+   "timing": false
+  },
+  {
+   "path": "/te_leak_ci/ci_lo",
+   "archived": -0.005800171771635164,
+   "rerun": -0.005800171771634799,
+   "timing": false
+  },
+  {
+   "path": "/te_leak_ci/diff",
+   "archived": -0.0032661647698802782,
+   "rerun": -0.0032661647698789113,
+   "timing": false
+  },
+  {
+   "path": "/te_leak_ci/p",
+   "archived": 0.01714949041941981,
+   "rerun": 0.01714949041948607,
+   "timing": false
+  },
+  {
+   "path": "/te_leak_ci/se",
+   "archived": 0.001120172834773519,
+   "rerun": 0.001120172834773962,
+   "timing": false
+  },
+  {
+   "path": "/te_leak_ci/t",
+   "archived": -2.9157685925678107,
+   "rerun": -2.915768592565437,
+   "timing": false
+  },
+  {
+   "path": "/te_leak_gain",
+   "archived": 0.003266164769880231,
+   "rerun": 0.0032661647698788987,
+   "timing": false
+  },
+  {
+   "path": "/versions/python",
+   "archived": "3.13.16",
+   "rerun": "3.13.18",
+   "timing": false
+  }
+ ],
+ "max_abs_diff_non_timing": 22.745045104931705,
+ "n_different": 1198,
+ "n_different_timing": 122,
+ "n_different_non_timing": 1076
+}

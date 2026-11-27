@@ -1,0 +1,61 @@
+learner,scope,step,credit,change_in_rmsle,ci_lo,ci_hi,share_of_total_change
+ridge regression,all test houses,S1 domain imputation,added first,-0.000947061623797718,-0.003210548848510475,0.0013164256009150393,
+ridge regression,all test houses,S1 domain imputation,average over all 120 orders,-0.00018256941528811726,-0.001335168790324493,0.0009700299597482584,0.0127553852019338
+ridge regression,all test houses,S1 domain imputation,added last,0.00011424254108086396,-0.0006691007736557994,0.0008975858558175274,
+ridge regression,all test houses,S2 ordinal coding,added first,0.001446293387370541,-0.0032246156443908104,0.006117202419131893,
+ridge regression,all test houses,S2 ordinal coding,average over all 120 orders,0.000408083291755004,-0.002086051258740174,0.002902217842250182,-0.028511125878305874
+ridge regression,all test houses,S2 ordinal coding,added last,-0.0004831338170867033,-0.003946574804682569,0.0029803071705091625,
+ridge regression,all test houses,S3 feature creation,added first,-0.017097153502820626,-0.045727108492364166,0.011532801486722914,
+ridge regression,all test houses,S3 feature creation,average over all 120 orders,-0.008588391865999984,-0.02317146111780586,0.005994677385805891,0.6000361360806467
+ridge regression,all test houses,S3 feature creation,added last,-0.001176623139464776,-0.00704897391834239,0.004695727639412837,
+ridge regression,all test houses,S4 log and scaling,added first,-0.0136601664430432,-0.028929454838273402,0.001609121952187001,
+ridge regression,all test houses,S4 log and scaling,average over all 120 orders,-0.007197264217168373,-0.016479659955925336,0.0020851315215885914,0.5028436846620732
+ridge regression,all test houses,S4 log and scaling,added last,-0.0031217785131788466,-0.00894782655540958,0.0027042695290518874,
+ridge regression,all test houses,S5 outlier rule,added first,0.00010960238887509216,-0.024934427945172703,0.025153632722922887,
+ridge regression,all test houses,S5 outlier rule,average over all 120 orders,0.0012470177970647857,-0.022990163681785296,0.025484199275914866,-0.08712408006634795
+ridge regression,all test houses,S5 outlier rule,added last,0.0006754963814057241,-0.02336978663682142,0.024720779399632867,
+ridge regression,"test houses at or below 4,000 sq ft",S1 domain imputation,added first,-0.0007457551368649686,-0.0030294618767422324,0.0015379516030122953,
+ridge regression,"test houses at or below 4,000 sq ft",S1 domain imputation,average over all 120 orders,-0.0001723870549573796,-0.001300909990929833,0.0009561358810150739,0.013196065669137518
+ridge regression,"test houses at or below 4,000 sq ft",S1 domain imputation,added last,0.00016736618507963706,-0.0005873971247287904,0.0009221294948880646,
+ridge regression,"test houses at or below 4,000 sq ft",S2 ordinal coding,added first,-0.0011541944087795158,-0.0038146247557536727,0.0015062359381946412,
+ridge regression,"test houses at or below 4,000 sq ft",S2 ordinal coding,average over all 120 orders,-0.000780115654024218,-0.0028645587362125303,0.0013043274281640941,0.05971711392465583
+ridge regression,"test houses at or below 4,000 sq ft",S2 ordinal coding,added last,-0.0012500519051763582,-0.003932253007910351,0.001432149197557635,
+ridge regression,"test houses at or below 4,000 sq ft",S3 feature creation,added first,-0.006507540038117046,-0.014465348813887214,0.001450268737653121,
+ridge regression,"test houses at or below 4,000 sq ft",S3 feature creation,average over all 120 orders,-0.002530378817231266,-0.005105996966300574,4.523933183804216e-05,0.19369810017482922
+ridge regression,"test houses at or below 4,000 sq ft",S3 feature creation,added last,-0.0002952914976179236,-0.001485814203173948,0.0008952312079381009,
+ridge regression,"test houses at or below 4,000 sq ft",S4 log and scaling,added first,-0.00796045365101778,-0.011770212796938373,-0.004150694505097188,
+ridge regression,"test houses at or below 4,000 sq ft",S4 log and scaling,average over all 120 orders,-0.0036358207537639923,-0.0049792259579271485,-0.002292415549600836,0.2783186326823946
+ridge regression,"test houses at or below 4,000 sq ft",S4 log and scaling,added last,-0.0019848724017971844,-0.004977129100399745,0.0010073842968053763,
+ridge regression,"test houses at or below 4,000 sq ft",S5 outlier rule,added first,-0.008819310898471013,-0.0167508658561133,-0.0008877559408287279,
+ridge regression,"test houses at or below 4,000 sq ft",S5 outlier rule,average over all 120 orders,-0.005944816747558165,-0.011101977309657646,-0.0007876561854586852,0.45507008754898287
+ridge regression,"test houses at or below 4,000 sq ft",S5 outlier rule,added last,-0.005576023697523781,-0.010624124239208523,-0.0005279231558390383,
+gradient boosting,all test houses,S1 domain imputation,added first,0.00039333426395162516,-0.0015457286950780148,0.0023323972229812653,
+gradient boosting,all test houses,S1 domain imputation,average over all 120 orders,-9.527665278301052e-05,-0.0007694101458002871,0.000578856840234266,0.0574612242951151
+gradient boosting,all test houses,S1 domain imputation,added last,-0.0007659908508072507,-0.00191692317741549,0.00038494147580098853,
+gradient boosting,all test houses,S2 ordinal coding,added first,-0.00024035058708776758,-0.0014597342615068278,0.0009790330873312926,
+gradient boosting,all test houses,S2 ordinal coding,average over all 120 orders,-0.000675234914598407,-0.0018685990315245383,0.0005181292023277242,0.40723329111904566
+gradient boosting,all test houses,S2 ordinal coding,added last,-0.0007984425377188353,-0.0031848401914509952,0.0015879551160133249,
+gradient boosting,all test houses,S3 feature creation,added first,-0.0013871727774274352,-0.005910428202975618,0.0031360826481207477,
+gradient boosting,all test houses,S3 feature creation,average over all 120 orders,-0.0014801007311120746,-0.005704815034914306,0.0027446135726901574,0.8926468091137681
+gradient boosting,all test houses,S3 feature creation,added last,-0.001546693278823849,-0.006763486819000356,0.0036701002613526578,
+gradient boosting,all test houses,S4 log and scaling,added first,-4.9989635067240744e-05,-0.0002692648372581217,0.00016928556712364018,
+gradient boosting,all test houses,S4 log and scaling,average over all 120 orders,-2.4464883820833864e-06,-0.00010170204382544869,9.680906706128192e-05,0.001475473933561132
+gradient boosting,all test houses,S4 log and scaling,added last,-4.014547536006219e-06,-6.715049769052275e-05,5.9121402618510314e-05,
+gradient boosting,all test houses,S5 outlier rule,added first,9.835447191416797e-05,-0.009804041294543174,0.01000075023837151,
+gradient boosting,all test houses,S5 outlier rule,average over all 120 orders,0.0005949553623178396,-0.010557013364327737,0.011746924088963417,-0.35881679846149
+gradient boosting,all test houses,S5 outlier rule,added last,0.0011332852985014407,-0.011366879519332046,0.013633450116334926,
+gradient boosting,"test houses at or below 4,000 sq ft",S1 domain imputation,added first,0.000286432784029228,-0.0020938172033343303,0.002666682771392786,
+gradient boosting,"test houses at or below 4,000 sq ft",S1 domain imputation,average over all 120 orders,-5.778126154349717e-06,-0.0007065548510575512,0.0006949985987488519,0.0012325174879455085
+gradient boosting,"test houses at or below 4,000 sq ft",S1 domain imputation,added last,-0.0005477131981941663,-0.0018318690326583208,0.0007364426362699883,
+gradient boosting,"test houses at or below 4,000 sq ft",S2 ordinal coding,added first,-0.0006897619598636773,-0.00252895751280244,0.0011494335930750856,
+gradient boosting,"test houses at or below 4,000 sq ft",S2 ordinal coding,average over all 120 orders,-0.0007726319081546191,-0.002109389623100092,0.0005641258067908538,0.16480815979215116
+gradient boosting,"test houses at or below 4,000 sq ft",S2 ordinal coding,added last,-0.0008188369816984009,-0.003467273777438778,0.0018295998140419765,
+gradient boosting,"test houses at or below 4,000 sq ft",S3 feature creation,added first,-0.0018525803806526352,-0.007340586262339842,0.003635425501034572,
+gradient boosting,"test houses at or below 4,000 sq ft",S3 feature creation,average over all 120 orders,-0.0020507715044129223,-0.006984959364469582,0.0028834163556437377,0.43744488705330276
+gradient boosting,"test houses at or below 4,000 sq ft",S3 feature creation,added last,-0.0023657113476952055,-0.008353816317278048,0.0036223936218876375,
+gradient boosting,"test houses at or below 4,000 sq ft",S4 log and scaling,added first,-5.589752594256925e-05,-0.00029993120523122863,0.0001881361533460901,
+gradient boosting,"test houses at or below 4,000 sq ft",S4 log and scaling,average over all 120 orders,-3.9165377646904046e-06,-0.0001101466262372934,0.00010231355070791258,0.0008354267730111889
+gradient boosting,"test houses at or below 4,000 sq ft",S4 log and scaling,added last,-4.684776063564045e-06,-7.130207832541545e-05,6.193252619828735e-05,
+gradient boosting,"test houses at or below 4,000 sq ft",S5 outlier rule,added first,-0.0020523216855669866,-0.006883771861502217,0.0027791284903682443,
+gradient boosting,"test houses at or below 4,000 sq ft",S5 outlier rule,average over all 120 orders,-0.0018549702153323959,-0.006374182935633892,0.0026642425049691,0.3956790088935895
+gradient boosting,"test houses at or below 4,000 sq ft",S5 outlier rule,added last,-0.0016509309704128214,-0.0065909553092839655,0.0032890933684583228,

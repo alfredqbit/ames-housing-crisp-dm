@@ -1,0 +1,20 @@
+column,missing,share,meaning
+PoolQC,1453,0.9952054794520548,the house lacks the feature
+MiscFeature,1406,0.963013698630137,the house lacks the feature
+Alley,1369,0.9376712328767123,the house lacks the feature
+Fence,1179,0.8075342465753425,the house lacks the feature
+FireplaceQu,690,0.4726027397260274,the house lacks the feature
+LotFrontage,259,0.1773972602739726,unknown value
+GarageType,81,0.05547945205479452,the house lacks the feature
+GarageYrBlt,81,0.05547945205479452,the house lacks the feature
+GarageFinish,81,0.05547945205479452,the house lacks the feature
+GarageQual,81,0.05547945205479452,the house lacks the feature
+GarageCond,81,0.05547945205479452,the house lacks the feature
+BsmtExposure,38,0.026027397260273973,the house lacks the feature
+BsmtFinType2,38,0.026027397260273973,the house lacks the feature
+BsmtQual,37,0.025342465753424658,the house lacks the feature
+BsmtCond,37,0.025342465753424658,the house lacks the feature
+BsmtFinType1,37,0.025342465753424658,the house lacks the feature
+MasVnrType,8,0.005479452054794521,unknown value
+MasVnrArea,8,0.005479452054794521,unknown value
+Electrical,1,0.0006849315068493151,unknown value

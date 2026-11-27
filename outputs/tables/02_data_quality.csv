@@ -1,0 +1,20 @@
+check,rows_failing,handling
+Id is unique,0,none needed
+No two houses have identical predictors and price,0,none needed
+Sale price is positive,0,none needed
+Month of sale is 1 to 12 and year of sale is 2006 to 2010,0,none needed
+Year built is not after the year of sale,0,ages are floored at zero
+Year of remodeling is not before the year built,0,none needed
+Year of remodeling is not after the year of sale,1,ages are floored at zero
+Garage year is not after the year of sale,0,ages are floored at zero
+Living area equals first floor + second floor + low-quality finished area,0,none needed
+Basement area equals finished type 1 + finished type 2 + unfinished,0,none needed
+A house with a basement has all five basement descriptors,2,a missing descriptor is coded as absent (level None)
+A house without a basement has no basement descriptor,0,none needed
+A house with a garage has all five garage descriptors,0,none needed
+A house without a garage has no garage descriptor,0,none needed
+Fireplace quality is recorded exactly when there is a fireplace,0,none needed
+Pool quality is recorded exactly when there is a pool,0,none needed
+Veneer type and veneer area are missing together,0,type becomes None and area 0
+Veneer area is zero when the veneer type is None,5,left as recorded
+"Living area is at or below 4,000 sq ft",4,"removed from training rows at the last rung (S5), never from test rows"

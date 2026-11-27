@@ -1,0 +1,4 @@
+question,text
+RQ1,"How much does each feature-engineering step change the cross-validated error of ridge regression and of gradient boosting, and which changes exceed resampling variation?"
+RQ2,"Can recursive feature elimination reduce the engineered feature set without loss of accuracy, and how stable is the selected set across resamples?"
+RQ3,"Do the answers replicate when the archived code is rerun, reproduce in a rebuild from the written report and on 100 new partitions, and generalize to later sales, unseen neighborhoods, and other kinds of sale?"

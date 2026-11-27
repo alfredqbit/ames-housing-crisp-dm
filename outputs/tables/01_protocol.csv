@@ -1,0 +1,14 @@
+setting,value
+seed,7255
+fast,False
+n_splits,5
+n_repeats,2
+n_partitions,100
+n_boot,2000
+n_time_reference,100
+n_group_repeats,20
+outlier_sqft,4000
+data_file,train.csv
+data_sha256,1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41
+n_jobs,2
+blas_threads,1

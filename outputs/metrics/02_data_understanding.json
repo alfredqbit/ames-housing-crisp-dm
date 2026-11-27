@@ -1,0 +1,312 @@
+{
+ "data_facts": {
+  "columns_with_missing": [
+   "LotFrontage",
+   "Alley",
+   "MasVnrType",
+   "MasVnrArea",
+   "BsmtQual",
+   "BsmtCond",
+   "BsmtExposure",
+   "BsmtFinType1",
+   "BsmtFinType2",
+   "Electrical",
+   "FireplaceQu",
+   "GarageType",
+   "GarageYrBlt",
+   "GarageFinish",
+   "GarageQual",
+   "GarageCond",
+   "PoolQC",
+   "Fence",
+   "MiscFeature"
+  ],
+  "n_columns_with_missing": 19,
+  "n_rows": 1460,
+  "n_sale_years": {
+   "2006": 314,
+   "2007": 329,
+   "2008": 304,
+   "2009": 338,
+   "2010": 175
+  },
+  "n_structural_missing": 15,
+  "other_missing": {
+   "Electrical": 1,
+   "LotFrontage": 259,
+   "MasVnrArea": 8,
+   "MasVnrType": 8
+  },
+  "structural_missing": [
+   "Alley",
+   "BsmtQual",
+   "BsmtCond",
+   "BsmtExposure",
+   "BsmtFinType1",
+   "BsmtFinType2",
+   "FireplaceQu",
+   "GarageType",
+   "GarageYrBlt",
+   "GarageFinish",
+   "GarageQual",
+   "GarageCond",
+   "PoolQC",
+   "Fence",
+   "MiscFeature"
+  ]
+ },
+ "eda": {
+  "corr_1st_bsmt": 0.8195299750050338,
+  "corr_grliv_logprice": 0.7009269871427152,
+  "corr_quality_logprice": 0.8171846144867666,
+  "corr_totalsf_grliv": 0.8743728652580669,
+  "giant": [
+   {
+    "GrLivArea": 4676,
+    "Id": 524,
+    "SaleCondition": "Partial",
+    "SalePrice": 184750
+   },
+   {
+    "GrLivArea": 4316,
+    "Id": 692,
+    "SaleCondition": "Normal",
+    "SalePrice": 755000
+   },
+   {
+    "GrLivArea": 4476,
+    "Id": 1183,
+    "SaleCondition": "Abnorml",
+    "SalePrice": 745000
+   },
+   {
+    "GrLivArea": 5642,
+    "Id": 1299,
+    "SaleCondition": "Partial",
+    "SalePrice": 160000
+   }
+  ],
+  "logprice_skew": 0.12122191311528359,
+  "mean_logprice_by_year": {
+   "2006": 12.034991373575012,
+   "2007": 12.050674164963427,
+   "2008": 12.014211808384482,
+   "2009": 12.008744145455275,
+   "2010": 12.001078823386194
+  },
+  "median_price_by_year": {
+   "2006": 163995.0,
+   "2007": 167000.0,
+   "2008": 164000.0,
+   "2009": 162000.0,
+   "2010": 155000.0
+  },
+  "n": 1460,
+  "n_categorical": 43,
+  "n_cols_with_na": 19,
+  "n_giant": 4,
+  "n_giant_partial": 2,
+  "n_neighborhoods": 25,
+  "n_not_normal": 262,
+  "n_numeric": 36,
+  "n_pre1940": 239,
+  "na_cell_share": 0.06038668285070227,
+  "p": 79,
+  "price_max": 755000.0,
+  "price_mean": 180921.19589041095,
+  "price_median": 163000.0,
+  "price_min": 34900.0,
+  "price_skew": 1.880940746034036,
+  "sales_by_year": {
+   "2006": 314,
+   "2007": 329,
+   "2008": 304,
+   "2009": 338,
+   "2010": 175
+  },
+  "share_not_normal": 0.17945205479452056,
+  "share_pre1940": 0.1636986301369863,
+  "size_corr": [
+   [
+    1.0,
+    0.566,
+    0.6875,
+    0.4549,
+    0.469,
+    0.8255,
+    0.8744
+   ],
+   [
+    0.566,
+    1.0,
+    -0.2026,
+    0.8195,
+    0.4898,
+    0.4095,
+    0.8003
+   ],
+   [
+    0.6875,
+    -0.2026,
+    1.0,
+    -0.1745,
+    0.1383,
+    0.6164,
+    0.3427
+   ],
+   [
+    0.4549,
+    0.8195,
+    -0.1745,
+    1.0,
+    0.4867,
+    0.2856,
+    0.8267
+   ],
+   [
+    0.469,
+    0.4898,
+    0.1383,
+    0.4867,
+    1.0,
+    0.3378,
+    0.5637
+   ],
+   [
+    0.8255,
+    0.4095,
+    0.6164,
+    0.2856,
+    0.3378,
+    1.0,
+    0.6726
+   ],
+   [
+    0.8744,
+    0.8003,
+    0.3427,
+    0.8267,
+    0.5637,
+    0.6726,
+    1.0
+   ]
+  ],
+  "size_corr_names": [
+   "GrLivArea",
+   "1stFlrSF",
+   "2ndFlrSF",
+   "TotalBsmtSF",
+   "GarageArea",
+   "TotRmsAbvGrd",
+   "TotalSF"
+  ]
+ },
+ "quality": {
+  "checks": [
+   {
+    "check": "Id is unique",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "No two houses have identical predictors and price",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "Sale price is positive",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "Month of sale is 1 to 12 and year of sale is 2006 to 2010",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "Year built is not after the year of sale",
+    "handling": "ages are floored at zero",
+    "rows_failing": 0
+   },
+   {
+    "check": "Year of remodeling is not before the year built",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "Year of remodeling is not after the year of sale",
+    "handling": "ages are floored at zero",
+    "rows_failing": 1
+   },
+   {
+    "check": "Garage year is not after the year of sale",
+    "handling": "ages are floored at zero",
+    "rows_failing": 0
+   },
+   {
+    "check": "Living area equals first floor + second floor + low-quality finished area",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "Basement area equals finished type 1 + finished type 2 + unfinished",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "A house with a basement has all five basement descriptors",
+    "handling": "a missing descriptor is coded as absent (level None)",
+    "rows_failing": 2
+   },
+   {
+    "check": "A house without a basement has no basement descriptor",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "A house with a garage has all five garage descriptors",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "A house without a garage has no garage descriptor",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "Fireplace quality is recorded exactly when there is a fireplace",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "Pool quality is recorded exactly when there is a pool",
+    "handling": "none needed",
+    "rows_failing": 0
+   },
+   {
+    "check": "Veneer type and veneer area are missing together",
+    "handling": "type becomes None and area 0",
+    "rows_failing": 0
+   },
+   {
+    "check": "Veneer area is zero when the veneer type is None",
+    "handling": "left as recorded",
+    "rows_failing": 5
+   },
+   {
+    "check": "Living area is at or below 4,000 sq ft",
+    "handling": "removed from training rows at the last rung (S5), never from test rows",
+    "rows_failing": 4
+   }
+  ],
+  "n_checks": 19,
+  "n_checks_with_failures": 4,
+  "n_numeric_abs_skew_above_0.75": 21,
+  "near_constant_columns": {
+   "PoolArea": 0.9952054794520548,
+   "PoolQC": 0.9952054794520548,
+   "Street": 0.9958904109589041,
+   "Utilities": 0.9993150684931507
+  }
+ }
+}

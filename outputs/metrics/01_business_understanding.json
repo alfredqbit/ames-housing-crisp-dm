@@ -1,0 +1,210 @@
+{
+ "brief": {
+  "background": "Models of sale price are used by property tax assessors, mortgage underwriters, and valuation firms (Mayer et al., 2019); an error of a few percent is thousands of dollars on one house. Studies of the Ames data report gains from feature engineering, most often from one random split scored once, which cannot show whether a gain is larger than the variation between one split and the next.",
+  "business_objective": "Decide, with evidence that others can rerun, whether a documented sequence of engineered features is worth building into a model of sale price, and state where the resulting model can and cannot be trusted.",
+  "constraints": [
+   "One city and five years of sales: nothing here tests another market.",
+   "The 1,459 houses of the Kaggle test file have no public prices and are not used.",
+   "The repeated partitions resample the same 1,460 houses; they show sensitivity to the split, not performance on an independent sample."
+  ],
+  "data_mining_goal": "Estimate how much each step of the feature-engineering sequence changes the out-of-sample error of two models of sale price, ridge regression and gradient boosting, with every step fitted inside the resampling, and test whether the conclusions replicate, reproduce, and generalize.",
+  "plan": {
+   "1 Business Understanding": "this brief; how published studies evaluate (literature audit)",
+   "2 Data Understanding": "size, types, missing values, price, anomalies, relationships that shaped the design",
+   "3 Data Preparation": "development and hold-out sets; the feature ladder S0 to S5 as pipeline transformers; processed files",
+   "4 Modeling": "ridge regression and gradient boosting on every rung; credit by order; nested feature selection",
+   "5 Evaluation": "hold-out set; leak and negative controls; replication, new partitions, later years, neighborhoods, kinds of sale",
+   "6 Deployment": "the fitted model with input checks, a model card, and a command-line scorer"
+  },
+  "protocol_fixed_in_advance": {
+   "cv": "5-fold, 2 repetition(s), shared by all configurations",
+   "holdout_share": 0.2,
+   "main_metric": "RMSLE (root mean squared error of log price); MAE in dollars reported with it",
+   "outlier_rule_sqft": 4000,
+   "partitions": 100,
+   "seed": 7255,
+   "target": "log(1 + sale price)"
+  },
+  "research_questions": {
+   "RQ1": "How much does each feature-engineering step change the cross-validated error of ridge regression and of gradient boosting, and which changes exceed resampling variation?",
+   "RQ2": "Can recursive feature elimination reduce the engineered feature set without loss of accuracy, and how stable is the selected set across resamples?",
+   "RQ3": "Do the answers replicate when the archived code is rerun, reproduce in a rebuild from the written report and on 100 new partitions, and generalize to later sales, unseen neighborhoods, and other kinds of sale?"
+  },
+  "resources": {
+   "computing": "two processor cores; a complete run takes about 35 minutes",
+   "data": "1,460 sales of residential property in Ames, Iowa, 2006 to 2010 (Kaggle training file; De Cock, 2011)",
+   "software": "Python 3.13 and scikit-learn (requirements.txt)"
+  },
+  "risks": [
+   {
+    "control": "Every step is a transformer inside one pipeline, refitted on the training rows of every split; phase 5 measures what a leak would have reported.",
+    "risk": "Information leaks from evaluation rows into preprocessing or selection."
+   },
+   {
+    "control": "Repeated cross-validation with corrected intervals is the basis for comparisons; the hold-out set is a final check; 100 new partitions show the variation between splits.",
+    "risk": "One hold-out set of 292 houses is a noisy judge."
+   },
+   {
+    "control": "Every error is reported for all test houses and for those at or below 4,000 sq ft; the outlier rule removes such houses from training rows only, never from test rows.",
+    "risk": "Four houses above 4,000 sq ft carry about a third of the squared error."
+   },
+   {
+    "control": "All 32 combinations of the five steps are scored on the same folds.",
+    "risk": "Credit for a step depends on the order in which the steps are added."
+   },
+   {
+    "control": "One seed; all linear algebra on one thread; pinned versions; a script that compares a rerun with the stored values.",
+    "risk": "Results change between runs or machines."
+   },
+   {
+    "control": "Stability of the selection across folds is reported, and coefficients and importance are examined under correlation.",
+    "risk": "A selected feature list is read as the list of features that matter."
+   }
+  ],
+  "success_criteria": [
+   {
+    "criterion": "A step or a ladder changes the error only if the corrected 95% interval of the paired fold differences excludes zero.",
+    "id": "C1",
+    "measure": "RMSLE over 10 shared folds; corrected resampled t interval (Nadeau & Bengio, 2003)",
+    "question": "RQ1"
+   },
+   {
+    "criterion": "Credit for a step is reported in every order of entry, not only in the order of the ladder.",
+    "id": "C2",
+    "measure": "Shapley value over all 32 combinations of the five steps",
+    "question": "RQ1"
+   },
+   {
+    "criterion": "A selected subset is without loss only if its difference from the full model cannot be told from zero in cross-validation and does not show a consistent sign over repeated partitions.",
+    "id": "C3",
+    "measure": "nested recursive feature elimination; 100 partitions",
+    "question": "RQ2"
+   },
+   {
+    "criterion": "Replicable: the archived code, rerun without change, gives the archived numbers.",
+    "id": "C4",
+    "measure": "configurations and scripted statements that change",
+    "question": "RQ3"
+   },
+   {
+    "criterion": "Reproducible: the direction of a finding holds on new partitions of the data.",
+    "id": "C5",
+    "measure": "share of 100 partitions with the same sign",
+    "question": "RQ3"
+   },
+   {
+    "criterion": "Generalizable: the error on later years, on unseen neighborhoods, and on other kinds of sale is compared with the error on random splits of the same size.",
+    "id": "C6",
+    "measure": "ratio of errors, houses at or below 4,000 sq ft",
+    "question": "RQ3"
+   },
+   {
+    "criterion": "No step that learns from data is fitted outside the resampling, and the evaluation can detect such a leak.",
+    "id": "C7",
+    "measure": "one scikit-learn pipeline per configuration; leak controls; shuffled prices",
+    "question": "all"
+   },
+   {
+    "criterion": "One command reruns every number, and a rerun gives the same values.",
+    "id": "C8",
+    "measure": "scripts/run_all.py; scripts/check_reproducibility.py",
+    "question": "all"
+   }
+  ],
+  "title": "What feature engineering adds to house-price models on the Ames data, and how far the estimate can be trusted"
+ },
+ "environment": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "cpu_count": 2,
+  "machine": "x86_64",
+  "numpy": "2.5.3",
+  "package": "1.1.0",
+  "pandas": "3.0.5",
+  "platform": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+  "python": "3.13.18",
+  "scikit_learn": "1.9.1",
+  "scipy": "1.18.1",
+  "thread_pools_inside_limit": [
+   {
+    "architecture": "SkylakeX",
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "threading_layer": "pthreads",
+    "user_api": "blas",
+    "version": "0.3.31.dev"
+   },
+   {
+    "architecture": "SkylakeX",
+    "internal_api": "openblas",
+    "num_threads": 1,
+    "threading_layer": "pthreads",
+    "user_api": "blas",
+    "version": "0.3.34.106.0"
+   },
+   {
+    "architecture": null,
+    "internal_api": "openmp",
+    "num_threads": 1,
+    "threading_layer": null,
+    "user_api": "openmp",
+    "version": null
+   }
+  ]
+ },
+ "literature_audit": {
+  "beyond_random_split": {
+   "Kaggle leaderboard": 1,
+   "no": 16
+  },
+  "code_link": {
+   "no": 16,
+   "yes": 1
+  },
+  "n_studies": 17,
+  "preprocessing": {
+   "inside pipeline": 1,
+   "no split": 1,
+   "not reported": 10,
+   "whole data before split": 5
+  },
+  "resampling_repeated": {
+   "no": 17
+  },
+  "search": {
+   "full_text_read": 18,
+   "included": 17,
+   "kept_for_retrieval": 45,
+   "records_identified": 192,
+   "search_date": "2026-11-27",
+   "unique_records": 149,
+   "window": "2019-01-01 to 2026-11-27"
+  },
+  "uncertainty": {
+   "coefficients only": 1,
+   "none": 12,
+   "spread only": 2,
+   "test or interval": 2
+  },
+  "validation": {
+   "k-fold CV": 4,
+   "none (in-sample)": 1,
+   "not reported": 3,
+   "single split": 9
+  }
+ },
+ "meta": {
+  "blas_threads": 1,
+  "data_file": "train.csv",
+  "data_sha256": "1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41",
+  "fast": false,
+  "n_boot": 2000,
+  "n_group_repeats": 20,
+  "n_jobs": 2,
+  "n_partitions": 100,
+  "n_repeats": 2,
+  "n_splits": 5,
+  "n_time_reference": 100,
+  "outlier_sqft": 4000,
+  "seed": 7255
+ }
+}

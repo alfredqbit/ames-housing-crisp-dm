@@ -1,0 +1,7 @@
+rung,adds,training_rows,model_columns,numeric_columns,one_hot_columns,domain,ordinal,create,skew,scaler
+S0 original,"the 79 original predictors; numeric NA becomes the median, categorical NA its own level; one-hot encoding",1168,299,36,263,False,False,False,False,None
+S1 +domain imputation,rules from the data dictionary: NA becomes None or 0 where it means the feature is absent; garage year becomes year built; veneer area 0; electrical system the mode; lot frontage the median; building class categorical,1168,311,35,276,True,False,False,False,None
+S2 +ordinal encoding,"ordered categorical columns as integers (excellent = 5 to poor = 1, absent = 0, and similar scales)",1168,235,55,180,True,True,False,False,None
+S3 +feature creation,"20 created columns: totals, ages, indicators, products and squares, month as sine and cosine",1168,255,75,180,True,True,True,False,None
+S4 +log-skew & scaling,"log(1 + x) for nonnegative numeric columns with absolute skewness above 0.75 in the training rows, then z scores",1168,255,75,180,True,True,True,True,standard
+S5 +outlier removal,"houses above 4,000 sq ft removed from the training rows; test rows are never removed",1164,254,75,179,True,True,True,True,standard

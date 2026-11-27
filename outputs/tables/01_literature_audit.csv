@@ -1,0 +1,18 @@
+aspect,category,studies,of
+validation,single split,9,17
+validation,k-fold CV,4,17
+validation,not reported,3,17
+validation,none (in-sample),1,17
+resampling_repeated,no,17,17
+preprocessing,not reported,10,17
+preprocessing,whole data before split,5,17
+preprocessing,inside pipeline,1,17
+preprocessing,no split,1,17
+uncertainty,none,12,17
+uncertainty,test or interval,2,17
+uncertainty,spread only,2,17
+uncertainty,coefficients only,1,17
+beyond_random_split,no,16,17
+beyond_random_split,Kaggle leaderboard,1,17
+code_link,no,16,17
+code_link,yes,1,17

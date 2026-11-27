@@ -1,0 +1,7 @@
+risk,control
+Information leaks from evaluation rows into preprocessing or selection.,"Every step is a transformer inside one pipeline, refitted on the training rows of every split; phase 5 measures what a leak would have reported."
+One hold-out set of 292 houses is a noisy judge.,Repeated cross-validation with corrected intervals is the basis for comparisons; the hold-out set is a final check; 100 new partitions show the variation between splits.
+"Four houses above 4,000 sq ft carry about a third of the squared error.","Every error is reported for all test houses and for those at or below 4,000 sq ft; the outlier rule removes such houses from training rows only, never from test rows."
+Credit for a step depends on the order in which the steps are added.,All 32 combinations of the five steps are scored on the same folds.
+Results change between runs or machines.,One seed; all linear algebra on one thread; pinned versions; a script that compares a rerun with the stored values.
+A selected feature list is read as the list of features that matter.,"Stability of the selection across folds is reported, and coefficients and importance are examined under correlation."

@@ -1,0 +1,70 @@
+run_all: 6 phase(s); full settings; 2 worker processes; Python 3.13.18
+
+=== 01_business_understanding ===
+[    0.0 s] wrote outputs/metrics/01_business_understanding.json
+[    0.0 s] literature audit: 17 studies; validation designs {'single split': 9, 'k-fold CV': 4, 'not reported': 3, 'none (in-sample)': 1}
+[    0.0 s] objective: Estimate how much each step of the feature-engineering sequence changes the out-of-sample error of two models of sale price, ridge regression and gradient boosting, with every step fitted inside the resampling, and test whether the conclusions replicate, reproduce, and generalize.
+[    0.0 s] wrote outputs/tables/01_research_questions, 01_success_criteria, 01_risks_and_controls, 01_protocol, 01_literature_audit
+
+=== 02_data_understanding ===
+[    0.1 s] data file verified (SHA-256): 1460 houses, 79 predictors
+[    0.1 s] wrote outputs/metrics/02_data_understanding.json
+[    1.0 s] price: median $163,000, skewness 1.88 (log price 0.12)
+[    1.0 s] missing: 19 columns have NA; in 15 of them NA means that the house lacks the feature
+[    1.0 s] quality: 19 checks, 4 with rows that fail (see outputs/tables/02_data_quality.csv)
+[    1.0 s] wrote outputs/tables/02_*.csv, outputs/figures/fig1_data, and data/data_dictionary.csv
+
+=== 03_data_preparation ===
+[    0.1 s] split: development 1168, hold-out 292; 10 folds; houses above 4,000 sq ft: 4 in development, 0 in hold-out
+[    0.7 s] wrote outputs/metrics/03_data_preparation.json
+[    0.7 s] final model: 1164 training rows, 254 columns (75 numeric, of which 38 log-transformed; 179 one-hot)
+[    1.4 s] wrote data/processed/*.csv, outputs/tables/03_*.csv, and outputs/figures/fig2_flow
+
+=== 04_modeling ===
+[    0.0 s] development set: 1168 houses, 10 folds
+[   99.0 s] RQ1 ladder (6 rungs, 2 learners) done
+[  458.6 s] RQ1 credit of each step in every order (32 combinations of the five steps, both learners) done
+[  620.2 s] RQ1 sensitivity of boosting to its settings (12 settings) done
+[  631.6 s] RQ2 selection nested in the folds done
+[  631.6 s] wrote outputs/metrics/04_modeling.json
+[  631.6 s] wrote outputs/tables/04_ladder_cv, 04_credit_by_order, 04_boosting_settings, 04_rfe_folds
+
+=== 05_evaluation ===
+[    6.0 s] hold-out evaluation done
+[    7.2 s] selection on the development set, scored on the hold-out set, done
+[   32.4 s] controls (steps fitted outside the folds; shuffled prices) done
+[   32.9 s] related-feature diagnostics done
+[   32.9 s] power and errors by segment done
+[  415.7 s] RQ3 replication over 100 partitions done
+[  712.6 s] RQ3 split by year of sale done
+[ 1350.7 s] RQ3 folds by neighborhood done
+[ 1350.8 s] wrote outputs/metrics/05_evaluation.json
+[ 1350.8 s] wrote outputs/metrics/results.json
+[ 1351.8 s] wrote outputs/figures/fig3_ladder and fig4_replication, outputs/tables/05_*.csv, and outputs/tables/results_summary.md
+
+=== 06_deployment ===
+[    0.2 s] fitted ridge regression on 1164 houses and 254 columns; penalty alpha = 8.532
+[    1.4 s] self-test: hold-out RMSLE of the saved model 0.113081; phase 5 reported 0.113081: identical
+[    1.4 s] wrote outputs/metrics/06_deployment.json
+[    1.4 s] bands on the hold-out set: the 90% band held 91.8% of the prices, the 80% band 82.9%
+[    1.4 s] hold-out houses with at least one flag: 58 of 292 {'above_4000_sqft': 0, 'sale_not_normal': 46, 'outside_2006_2010': 0, 'unseen_category': 7, 'outside_training_range': 11, 'unexpected_missing': 0}
+[    1.4 s] wrote outputs/models/ (model, metadata, model card), outputs/tables/06_*.csv, and data/processed/example_new_houses.csv
+
+=== time ===
+01_business_understanding         0.9 s
+02_data_understanding             2.0 s
+03_data_preparation               2.4 s
+04_modeling                     632.8 s
+05_evaluation                  1353.3 s
+06_deployment                     2.3 s
+total                          1993.7 s
+
+=== comparison with the reference values ===
+results.json: 12,972 values compared
+  identical                                   12,972
+predictions.npz: 13,432 of 13,432 per-house values identical in 16 arrays
+headline values: 134 of 134 agree as printed
+success criteria: 8 of 8 verdicts unchanged
+package versions: as in the reference
+linear algebra kernel: SkylakeX (as in the reference)
+RESULT: IDENTICAL. Every value of the run equals the reference value.

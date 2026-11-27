@@ -1,0 +1,41 @@
+A complete run of this repository with another kernel of the linear algebra library, compared with the reference values.
+
+Purpose   To show what a rerun reports on a processor for which OpenBLAS does not select the kernel of the reference
+          run (SkylakeX, for processors with AVX-512). OpenBLAS selects the Haswell kernel on Intel processors with
+          AVX2 and without AVX-512; in the kernel experiment (kernel_sensitivity.json) the Zen kernel of AMD processors
+          gave the same values as the Haswell kernel.
+Command   OPENBLAS_CORETYPE=Haswell python scripts/run_all.py
+          (phases 1 to 4 in one call; phases 5 and 6 continued with --from 5)
+Run       2026-11-27, on the machine of the reference run, with the same data file and package versions.
+Below     The output of: python scripts/check_reproducibility.py --list 12
+
+results.json: 12,972 values compared
+  identical                                    6,262
+  relative difference up to 1e-9               3,471
+  relative difference 1e-9 to 1e-6             2,443
+  relative difference 1e-6 to 1e-3               378
+  relative difference above 1e-3                 417
+  text or logical values that differ               1
+    /ladder_steps[2]/rmsle_regular/vs_S0/hi: reference 0.0001365577497516486, run 2.8128265672342292e-05
+    /ladder[3]/reg_ci_hi: reference 0.0001365577497516486, run 2.8128265672342292e-05
+    /attribution/ridge/mae_usd/steps/imputation/shapley/hi: reference 16.18801351558838, run 33.84258257753042
+    /attribution/ridge/mae_usd/steps/imputation/shapley/p: reference 0.0970445145039413, run 0.16731798956074564
+    /attribution/ridge/rmsle/steps/imputation/shapley/t: reference -0.3583211300013592, run -0.2594907204625919
+    /ladder_steps[2]/mae_regular/vs_S0/hi: reference 95.51518961056524, run 70.26199206463502
+    /attribution/ridge/rmsle/steps/imputation/shapley/diff: reference -0.00018256941528811726, run -0.00013810912269500878
+    /attribution/ridge/rmsle/steps/imputation/share_of_total: reference 0.0127553852019338, run 0.009649124748555482
+    /attribution/ridge/rmsle_regular/steps/logscale/shapley/p: reference 0.0001744544665907218, run 0.00022312814202163077
+    /attribution/ridge/rmsle_regular/steps/imputation/shapley/t: reference -0.3455548830378782, run -0.2796061408717665
+    /attribution/ridge/mae_usd/steps/imputation/shapley/t: reference -1.8519812300918257, run -1.5020975483645367
+    /ladder_steps[3]/rmsle_regular/vs_prev/t: reference 0.24747638966603458, run 0.30123090938630814
+    /rfe_cv_folds[9]/selected[40]: reference 'CentralAir_N', run 'CentralAir_Y'
+predictions.npz: 8,225 of 13,432 per-house values identical in 16 arrays (largest difference 4.5e-08 in log price)
+headline values: 130 of 134 agree as printed; 4 within one unit of the last printed digit
+    creation_first: reference -0.0065, run -0.0066
+    shapley_imputation: reference -0.0002, run -0.0001
+    shapley_logscale_ci: reference [-0.0050, -0.0023], run [-0.0050, -0.0022]
+    shapley_rule_share: reference 46%, run 45%
+success criteria: 8 of 8 verdicts unchanged
+package versions: as in the reference
+linear algebra kernel: Haswell; the reference used SkylakeX
+RESULT: REPRODUCED. Digits differ (another kernel of the linear algebra library); every headline value agrees as printed or within one unit of its last printed digit, and every verdict is unchanged.

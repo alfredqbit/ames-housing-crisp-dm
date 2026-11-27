@@ -1,0 +1,4 @@
+control,nested_rmsle,leaky_rmsle,leaky_minus_nested,ci_lo,ci_hi,reading
+"selection made once on all development rows, then scored by the folds",0.13755543151714458,0.1307272136608898,-0.006828217856254752,-0.010117312728009106,-0.0035391229845003983,a leak in selection flatters the subset
+"preprocessing fitted once on all development rows, then scored by the folds",0.13744400314909933,0.13805427065491366,0.0006102675058143423,-0.0016264196812897723,0.0028469546929184566,no detectable effect
+prices shuffled among the houses (negative control),,,,,,0 of 10 intervals put a pipeline below the mean predictor

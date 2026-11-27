@@ -1,0 +1,7 @@
+test,model,rmsle,reference,reference_rmsle,ratio,reference_runs_at_or_above,reference_runs
+"later years (train 2006 to 2008, test 2009 and 2010)","ridge regression, engineered features",0.1267228807472112,mean of matched random splits,0.11346848009172905,1.1168112998849298,2.0,100.0
+neighborhoods held out whole,"ridge regression, engineered features",0.12552964272521566,random folds of the same size,0.11286554032353839,1.112205216626568,,20.0
+sales that are not normal,"ridge regression, engineered features",0.16504741787914398,normal sales,0.09729335424263569,1.6963894313638255,,
+"later years (train 2006 to 2008, test 2009 and 2010)","gradient boosting, engineered features",0.13125498479425218,mean of matched random splits,0.12354426731189404,1.062412588217404,10.0,100.0
+neighborhoods held out whole,"gradient boosting, engineered features",0.13461126568653692,random folds of the same size,0.12174362614457637,1.105694564466805,,20.0
+sales that are not normal,"gradient boosting, engineered features",0.1786338865276169,normal sales,0.10366592754090846,1.7231687475822246,,

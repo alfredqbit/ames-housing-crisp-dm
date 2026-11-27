@@ -1,0 +1,111 @@
+ok   FE helps ridge far more than HGB (ridge 0.094 vs hgb 0.012)
+ok   ridge S5 < S0
+ok   hgb S5 < S0
+ok   ridge MAE improves S0->S5
+ok   S3 is the largest ridge improvement rung: {'S1': -0.0009470614754579776, 'S2': 0.0013166130848347724, 'S3': -0.017873930723412507, 'S4': 0.002515758719176836, 'S5': 0.000675496380914492}
+ok   ridge S2 vs S1 not an improvement (dummies preferred): +0.0013
+ok   hgb S2 vs S1 indifferent or helped: -0.0003
+ok   ridge S1 vs S0 improves (structural imputation): -0.0009
+ok   hgb S1 vs S0 ~ 0: +0.0004
+ok   ridge S5 regular-sales RMSLE < S4
+ok   hgb S5 regular-sales RMSLE < S4
+ok   ridge S5 MAE < S4
+ok   hgb S5 MAE < S4
+ok   learners converge: gap S0 0.0174 > gap S5 0.0048
+ok   ridge fold SD large on early rungs vs S3
+ok   regular-sales RMSLE much lower than full for ridge S0
+ok   every selector worse than full at k<=40
+ok   curves still falling at k=80
+ok   best multivariate selector beats best univariate at every k, both models
+ok   model-based selectors beat univariate at every k except the ridge k=10 tie: [('ridge', 10)]
+ok   permutation best at small k (hgb<=20, ridge 10), lasso best at k>=40
+ok   selection outside CV optimistic: +0.0003
+ok   hgb: no subset beats full
+ok   ridge: lasso k=80 matches full (within 0.002)
+ok   PCA worse than full at every level, both models
+ok   PC1 is the price axis (r=0.912), and the only PC with |r|>0.3
+ok   ridge suffers more from PCA than boosting (loss sums 0.0272 vs 0.0138)
+ok   PCA loss shrinks as more components kept (monotone)
+ok   numeric-only PCA better than full-matrix PCA 95%
+ok   numeric-only PCA indistinguishable from no PCA: [('ridge', -0.0003), ('hgb', -0.0007)]
+ok   interactions & squares are the largest stand-alone gain for ridge: {'totals': -6e-05, 'ages': -1e-05, 'interactions': -0.01508, 'indicators': -0.00056, 'cyclic': -0.00447}
+ok   interactions alone deliver most of the S3 gain (-0.0151 of -0.0179)
+ok   stand-alone contributions do not add up to the joint effect (redundancy)
+ok   no single family matters much backward for ridge: [('totals', 0.0011), ('ages', 0.0), ('interactions', -0.0002), ('indicators', 0.0007), ('cyclic', 0.0002)]
+ok   hgb backward deltas small: [('totals', 0.0021), ('ages', -0.0006), ('interactions', 0.002), ('indicators', 0.0001), ('cyclic', -0.0011)]
+ok   created features among top-10 importances, QualxSF first: ['QualxSF', 'TotalBath', 'TotalPorchSF', 'QualxAge'] rank 1
+ok   cyclic/density: forward CI includes zero, backward negligible
+ok   TE helps HGB
+ok   TE does not help ridge
+ok   leaky TE optimistic by +0.0033
+ok   rare grouping neutral ridge
+ok   rare grouping neutral hgb
+ok   KNN best recovery of LotFrontage
+ok   imputation spreads small (0.0000, 0.0005)
+ok   HGB invariance up to a threshold tie: 1 differing predictions; GarageYrBlt = 1927 for house Id 414 lies exactly midway between the training values 1926 and 1928
+ok   ridge scaling differences small: 0.0048
+ok   logit fit much slower unscaled: 16.0s vs 0.3s
+ok   logit: SMOTE recall up, precision down
+ok   logit: SMOTE changes AUPRC little (0.877 vs 0.890)
+ok   logit: leaky SMOTE F1 inflated
+ok   logit: class weights and undersampling push recall further than SMOTE
+ok   logit: no balancing method improves AUPRC by more than 0.01
+ok   logit: SMOTE mean prob > prevalence
+ok   rf: SMOTE recall up, precision down
+ok   rf: SMOTE changes AUPRC little (0.924 vs 0.917)
+ok   rf: leaky SMOTE F1 inflated
+ok   rf: class weights and undersampling push recall further than SMOTE
+ok   rf: no balancing method improves AUPRC by more than 0.01
+ok   rf: SMOTE mean prob > prevalence
+ok   SMOTE worsens Brier (logit)
+ok   threshold-tuned F1 comparable to or above SMOTE
+ok   SMOTE F1 not better than none (logit)
+ok   FE improves logit F1 (CV)
+ok   FE improves logit AUPRC (CV)
+ok   RF barely needs FE (AUPRC within 0.02)
+ok   hold-out ridge engineered better
+ok   hold-out hgb engineered better
+ok   hold-out within-10% share up (ridge)
+ok   hold-out RMSLE lower than CV (text explanation)
+ok   hold-out contains no >4000 sqft houses: 0
+ok   hold-out SMOTE trades precision for recall (logit)
+ok   hold-out SMOTE trades precision for recall (rf)
+ok   our boosting RMSLE below Truong's 0.1635
+ok   PC1 share about a fifth: 0.2047
+ok   hold-out residuals non-normal (heavy tails)
+ok   worst hold-out residual is an over-prediction
+ok   tuned threshold F1 >= SMOTE F1 - 0.01
+ok   regular-sales CV gain larger for ridge (0.0131) than hgb (0.0047)
+ok   hold-out within-10% up (hgb)
+ok   ridge PCA worse at all levels (all_configs)
+ok   four houses above 4000 sqft in total
+ok   premium share ~15%
+ok   MasVnrType parsing numbers
+ok   rf: tuned threshold F1 comparable to SMOTE (0.824 vs 0.835)
+ok   rf: tuned threshold keeps Brier at least as good as SMOTE
+ok   class weights also miscalibrate (logit)
+ok   logit: SMOTE recall up / precision down are reliable (paired CIs exclude 0)
+ok   rf: SMOTE recall gain reliable
+ok   F1 changes from SMOTE within noise (CIs include 0)
+ok   ridge S3-S2 all-houses CI includes zero (as stated)
+ok   ridge S3-S2 regular-sales CI includes zero (as stated), point estimate negative
+ok   ridge S5-S4 regular-sales CI excludes zero (as stated)
+ok   S3 is the largest rung for ridge
+ok   ridge S5-S0 CIs exclude zero (all houses and regular sales)
+ok   hgb S5-S0 CI includes zero (as stated)
+ok   ridge PCA losses (informational)
+ok   hgb PCA losses within paired uncertainty (as stated)
+ok   numeric-only PCA indistinguishable (CIs include 0)
+ok   scaling differences: all CIs include zero (as stated)
+ok   leaky TE bias reliable (CI excludes 0)
+ok   ridge lasso80 vs full: CI includes zero
+ok   cumulative variance at 30 components 0.82
+ok   worst hold-out residual is a partial sale
+ok   exactly one differing prediction between scaled/unscaled boosting
+ok   logistic regression much slower without scaling on the same matrix (16.3s vs 0.4s)
+ok   tuned threshold has reliably higher precision than SMOTE (logit)
+ok   logit Brier improves reliably with engineered features
+ok   ridge PCA: only the 95% level individually reliable (as stated)
+ok   ridge PCA other levels: intervals end near zero (as stated)
+
+109 checks, 0 failures

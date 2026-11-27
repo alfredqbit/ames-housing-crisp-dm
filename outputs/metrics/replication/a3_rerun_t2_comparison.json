@@ -1,0 +1,813 @@
+{
+ "n_leaves": 4175,
+ "only_archived": [],
+ "only_rerun": [],
+ "n_numeric": 3935,
+ "n_numeric_identical": 3803,
+ "n_text": 240,
+ "n_text_identical": 239,
+ "different": [
+  {
+   "path": "/all_configs/hgb | LotFrontage knn/fit_s",
+   "archived": 2.517587947845459,
+   "rerun": 2.3688341856002806,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | LotFrontage mean/fit_s",
+   "archived": 2.4442039489746095,
+   "rerun": 2.2364261865615847,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | LotFrontage median/fit_s",
+   "archived": 2.362021827697754,
+   "rerun": 2.2639883041381834,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | LotFrontage nbhd_median/fit_s",
+   "archived": 2.424124240875244,
+   "rerun": 18.84794602394104,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA 80% variance/fit_s",
+   "archived": 1.0562679290771484,
+   "rerun": 0.9186268329620362,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA 90% variance/fit_s",
+   "archived": 1.294162631034851,
+   "rerun": 1.099502396583557,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA 95% variance/fit_s",
+   "archived": 1.5130532026290893,
+   "rerun": 1.2588888168334962,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA 99% variance/fit_s",
+   "archived": 2.1115301847457886,
+   "rerun": 1.7443334102630614,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | PCA numeric-only 95%/fit_s",
+   "archived": 2.49956271648407,
+   "rerun": 2.228879976272583,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S0 original/fit_s",
+   "archived": 2.7296626329422,
+   "rerun": 2.3987594842910767,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S1 +domain imputation/fit_s",
+   "archived": 2.772330665588379,
+   "rerun": 2.4798357248306275,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S2 +ordinal encoding/fit_s",
+   "archived": 2.201389789581299,
+   "rerun": 1.9579529762268066,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S3 +feature creation/fit_s",
+   "archived": 2.404478144645691,
+   "rerun": 2.164172101020813,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 +log-skew & scaling/fit_s",
+   "archived": 2.4445969581604006,
+   "rerun": 2.202893543243408,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus ages/fit_s",
+   "archived": 2.399160075187683,
+   "rerun": 2.2854928970336914,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus cyclic/fit_s",
+   "archived": 2.4084758281707765,
+   "rerun": 2.3628014802932737,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus indicators/fit_s",
+   "archived": 2.4709587335586547,
+   "rerun": 2.2558682203292846,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus interactions/fit_s",
+   "archived": 2.4597146987915037,
+   "rerun": 2.3008881330490114,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S4 minus totals/fit_s",
+   "archived": 2.390679883956909,
+   "rerun": 18.442121720314027,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S5 + rare-level grouping (min 10)/fit_s",
+   "archived": 2.2676391124725344,
+   "rerun": 1.9600910425186158,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S5 + target enc (cross-fitted)/fit_s",
+   "archived": 2.1262353658676147,
+   "rerun": 1.8147491216659546,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | S5 +outlier removal/fit_s",
+   "archived": 2.4190869331359863,
+   "rerun": 2.2037275552749636,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | scaler=None/fit_s",
+   "archived": 2.547922897338867,
+   "rerun": 2.3481634855270386,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | scaler=standard/fit_s",
+   "archived": 2.437684512138367,
+   "rerun": 2.2894629716873167,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select f_test k=10/fit_s",
+   "archived": 0.7552346467971802,
+   "rerun": 0.4951623439788818,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select f_test k=20/fit_s",
+   "archived": 0.765482497215271,
+   "rerun": 0.582244086265564,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select f_test k=40/fit_s",
+   "archived": 0.8937374114990234,
+   "rerun": 0.7488774299621582,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select f_test k=80/fit_s",
+   "archived": 1.1922996282577514,
+   "rerun": 1.026545763015747,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select lasso k=10/fit_s",
+   "archived": 0.8854418516159057,
+   "rerun": 0.7372304677963257,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select lasso k=20/fit_s",
+   "archived": 0.9957752704620362,
+   "rerun": 0.8050367116928101,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select lasso k=40/fit_s",
+   "archived": 1.1636195421218871,
+   "rerun": 0.9802968025207519,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select lasso k=80/fit_s",
+   "archived": 1.4007464408874513,
+   "rerun": 1.2149219751358031,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select mutual_info k=10/fit_s",
+   "archived": 1.969383215904236,
+   "rerun": 1.3604185819625854,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select mutual_info k=20/fit_s",
+   "archived": 2.0647391080856323,
+   "rerun": 1.4687819480895996,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select mutual_info k=40/fit_s",
+   "archived": 2.2864616394042967,
+   "rerun": 1.6313992023468018,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select mutual_info k=80/fit_s",
+   "archived": 2.444378638267517,
+   "rerun": 1.9281004190444946,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select permutation k=10/fit_s",
+   "archived": 0.7060672760009765,
+   "rerun": 0.5338108539581299,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select permutation k=20/fit_s",
+   "archived": 0.7779269456863404,
+   "rerun": 0.5718751668930053,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select permutation k=40/fit_s",
+   "archived": 0.905834150314331,
+   "rerun": 0.7616323471069336,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/hgb | select permutation k=80/fit_s",
+   "archived": 1.2486069679260254,
+   "rerun": 0.9979694604873657,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage knn/fit_s",
+   "archived": 0.19491896629333497,
+   "rerun": 0.17193076610565186,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage mean/fit_s",
+   "archived": 0.19102771282196046,
+   "rerun": 0.16201245784759521,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage median/fit_s",
+   "archived": 0.21094753742218017,
+   "rerun": 0.1539447546005249,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | LotFrontage nbhd_median/fit_s",
+   "archived": 0.17613296508789061,
+   "rerun": 0.1680121898651123,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA 80% variance/fit_s",
+   "archived": 0.15194895267486572,
+   "rerun": 0.14426867961883544,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA 90% variance/fit_s",
+   "archived": 0.22205400466918945,
+   "rerun": 0.1799450159072876,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA 95% variance/fit_s",
+   "archived": 0.20922610759735108,
+   "rerun": 0.18870582580566406,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA 99% variance/fit_s",
+   "archived": 0.20127501487731933,
+   "rerun": 0.19209754467010498,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | PCA numeric-only 95%/fit_s",
+   "archived": 0.15598323345184326,
+   "rerun": 0.13318977355957032,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S0 original/fit_s",
+   "archived": 0.18218538761138917,
+   "rerun": 0.1607459306716919,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S1 +domain imputation/fit_s",
+   "archived": 0.24412891864776612,
+   "rerun": 0.15880191326141357,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only ages/fit_s",
+   "archived": 0.16690363883972167,
+   "rerun": 0.12341642379760742,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only cyclic/fit_s",
+   "archived": 0.16063520908355713,
+   "rerun": 0.13326196670532225,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only indicators/fit_s",
+   "archived": 0.15191123485565186,
+   "rerun": 0.13153584003448487,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only interactions/fit_s",
+   "archived": 0.15574636459350585,
+   "rerun": 0.12936272621154785,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 + only totals/fit_s",
+   "archived": 0.14520742893218994,
+   "rerun": 0.1425342559814453,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S2 +ordinal encoding/fit_s",
+   "archived": 0.13854379653930665,
+   "rerun": 0.13059616088867188,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S3 +feature creation/fit_s",
+   "archived": 0.1597506046295166,
+   "rerun": 0.14167413711547852,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 +log-skew & scaling/fit_s",
+   "archived": 0.2155207395553589,
+   "rerun": 0.16180052757263183,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus ages/fit_s",
+   "archived": 0.18192074298858643,
+   "rerun": 0.15811071395874024,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus cyclic/fit_s",
+   "archived": 0.1957550287246704,
+   "rerun": 0.18059120178222657,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus indicators/fit_s",
+   "archived": 0.18270721435546874,
+   "rerun": 0.16870899200439454,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus interactions/fit_s",
+   "archived": 0.1800020456314087,
+   "rerun": 0.16200056076049804,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S4 minus totals/fit_s",
+   "archived": 0.17784926891326905,
+   "rerun": 0.1664123773574829,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 + LEAKY target enc/fit_s",
+   "archived": 0.20586352348327636,
+   "rerun": 0.17241401672363282,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 + fold-wise mean enc/fit_s",
+   "archived": 0.2189805030822754,
+   "rerun": 0.16384949684143066,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 + rare-level grouping (min 10)/fit_s",
+   "archived": 0.20065505504608155,
+   "rerun": 0.13842673301696778,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 + target enc (cross-fitted)/fit_s",
+   "archived": 0.17496466636657715,
+   "rerun": 0.1422591209411621,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | S5 +outlier removal/fit_s",
+   "archived": 0.18942456245422362,
+   "rerun": 0.15030064582824706,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | scaler=None/fit_s",
+   "archived": 0.1919187068939209,
+   "rerun": 0.15042645931243898,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | scaler=minmax/fit_s",
+   "archived": 0.24566807746887206,
+   "rerun": 0.16511116027832032,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | scaler=robust/fit_s",
+   "archived": 0.20968782901763916,
+   "rerun": 0.16421973705291748,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | scaler=standard/fit_s",
+   "archived": 0.217903208732605,
+   "rerun": 0.17236857414245604,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=10/fit_s",
+   "archived": 0.12023887634277344,
+   "rerun": 0.07830438613891602,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=20 OUTSIDE CV/fit_s",
+   "archived": 0.09776070117950439,
+   "rerun": 0.0670503854751587,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=20/fit_s",
+   "archived": 0.1114999771118164,
+   "rerun": 0.08436465263366699,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=40/fit_s",
+   "archived": 0.12672781944274902,
+   "rerun": 0.07986223697662354,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select f_test k=80/fit_s",
+   "archived": 0.11539943218231201,
+   "rerun": 0.09589428901672363,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select lasso k=10/fit_s",
+   "archived": 0.2817561626434326,
+   "rerun": 0.20786755084991454,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select lasso k=20/fit_s",
+   "archived": 0.3031870603561401,
+   "rerun": 0.2273387908935547,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select lasso k=40/fit_s",
+   "archived": 0.313535475730896,
+   "rerun": 0.24984030723571776,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select lasso k=80/fit_s",
+   "archived": 0.3061408281326294,
+   "rerun": 0.21728873252868652,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select mutual_info k=10/fit_s",
+   "archived": 1.408092474937439,
+   "rerun": 0.9329460859298706,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select mutual_info k=20/fit_s",
+   "archived": 1.3310410737991334,
+   "rerun": 0.9266913175582886,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select mutual_info k=40/fit_s",
+   "archived": 1.358615255355835,
+   "rerun": 0.9240383863449096,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select mutual_info k=80/fit_s",
+   "archived": 1.4479427099227906,
+   "rerun": 0.9678099632263184,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select permutation k=10/fit_s",
+   "archived": 11.672386240959167,
+   "rerun": 8.703086638450623,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select permutation k=20/fit_s",
+   "archived": 0.10649964809417725,
+   "rerun": 0.0720707654953003,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select permutation k=40/fit_s",
+   "archived": 0.10824487209320069,
+   "rerun": 0.07623419761657715,
+   "timing": true
+  },
+  {
+   "path": "/all_configs/ridge | select permutation k=80/fit_s",
+   "archived": 0.11850934028625489,
+   "rerun": 0.07269229888916015,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | LEAKY SMOTE/fit_s",
+   "archived": 0.32355287075042727,
+   "rerun": 0.3120772123336792,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | SMOTE/fit_s",
+   "archived": 0.5209043264389038,
+   "rerun": 0.4383450269699097,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | class_weight/fit_s",
+   "archived": 0.42889258861541746,
+   "rerun": 0.3072707414627075,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | none/fit_s",
+   "archived": 0.33623170852661133,
+   "rerun": 0.2701361656188965,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | engineered | undersample/fit_s",
+   "archived": 0.31484436988830566,
+   "rerun": 0.2167278528213501,
+   "timing": true
+  },
+  {
+   "path": "/classification/logit | original | none/fit_s",
+   "archived": 16.647001338005065,
+   "rerun": 15.965958666801452,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | LEAKY SMOTE/fit_s",
+   "archived": 0.8283610343933105,
+   "rerun": 0.6285798788070679,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | SMOTE/fit_s",
+   "archived": 0.96266770362854,
+   "rerun": 0.7588501453399659,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | class_weight/brier",
+   "archived": 0.04297017143434664,
+   "rerun": 0.04297017143434665,
+   "timing": false
+  },
+  {
+   "path": "/classification/rf | engineered | class_weight/fit_s",
+   "archived": 0.8609272480010987,
+   "rerun": 0.662674355506897,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | none/fit_s",
+   "archived": 0.9077905416488647,
+   "rerun": 0.6343538522720337,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | engineered | undersample/fit_s",
+   "archived": 0.820322322845459,
+   "rerun": 0.5721986770629883,
+   "timing": true
+  },
+  {
+   "path": "/classification/rf | original | none/fit_s",
+   "archived": 0.7771428108215332,
+   "rerun": 0.5838812112808227,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | LEAKY SMOTE/fit_s",
+   "archived": 0.051742932688651266,
+   "rerun": 0.05179377258811246,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | SMOTE/fit_s",
+   "archived": 0.06947528176169586,
+   "rerun": 0.03331738541109421,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | class_weight/fit_s",
+   "archived": 0.07862951302344728,
+   "rerun": 0.041827024921512544,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | none/fit_s",
+   "archived": 0.027007794825111935,
+   "rerun": 0.0207995970642091,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | engineered | undersample/fit_s",
+   "archived": 0.03511932194110298,
+   "rerun": 0.01712196355158575,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/logit | original | none/fit_s",
+   "archived": 1.00035932705716,
+   "rerun": 0.6436466510281165,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | LEAKY SMOTE/fit_s",
+   "archived": 0.02307721309008534,
+   "rerun": 0.044900454503122904,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | LEAKY SMOTE/roc_auc",
+   "archived": 0.0018455473714888962,
+   "rerun": 0.0018455473714888968,
+   "timing": false
+  },
+  {
+   "path": "/classification_sd/rf | engineered | SMOTE/fit_s",
+   "archived": 0.06054472221867244,
+   "rerun": 0.028577153402406647,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | class_weight/fit_s",
+   "archived": 0.06652327053021727,
+   "rerun": 0.041010424025329395,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | class_weight/mean_prob",
+   "archived": 0.01785654247322086,
+   "rerun": 0.017856542473220858,
+   "timing": false
+  },
+  {
+   "path": "/classification_sd/rf | engineered | none/fit_s",
+   "archived": 0.08271414836892906,
+   "rerun": 0.011808748016661166,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | engineered | undersample/brier",
+   "archived": 0.012526427940778158,
+   "rerun": 0.012526427940778162,
+   "timing": false
+  },
+  {
+   "path": "/classification_sd/rf | engineered | undersample/fit_s",
+   "archived": 0.11604877483505677,
+   "rerun": 0.04903710145292394,
+   "timing": true
+  },
+  {
+   "path": "/classification_sd/rf | original | none/fit_s",
+   "archived": 0.0359588608772128,
+   "rerun": 0.02766960524871651,
+   "timing": true
+  },
+  {
+   "path": "/cls_contrasts/rf_cw_vs_none_brier/ci_hi",
+   "archived": 0.014283627221183367,
+   "rerun": 0.014283627221183365,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_cw_vs_none_brier/ci_lo",
+   "archived": -0.002166053540676155,
+   "rerun": -0.0021660535406761525,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_cw_vs_none_brier/diff",
+   "archived": 0.0060587868402536054,
+   "rerun": 0.006058786840253606,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_cw_vs_none_brier/p",
+   "archived": 0.12998347130559676,
+   "rerun": 0.12998347130559684,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_cw_vs_none_brier/se",
+   "archived": 0.003635839505844031,
+   "rerun": 0.0036358395058440304,
+   "timing": false
+  },
+  {
+   "path": "/cls_contrasts/rf_cw_vs_none_brier/t",
+   "archived": 1.6664065700686386,
+   "rerun": 1.666406570068639,
+   "timing": false
+  },
+  {
+   "path": "/logit_fit_s_scaled",
+   "archived": 0.41535186767578125,
+   "rerun": 0.38606858253479004,
+   "timing": true
+  },
+  {
+   "path": "/logit_fit_s_unscaled",
+   "archived": 17.21066451072693,
+   "rerun": 16.3302104473114,
+   "timing": true
+  },
+  {
+   "path": "/scaling/hgb | None/fit_s",
+   "archived": 2.547922897338867,
+   "rerun": 2.3481634855270386,
+   "timing": true
+  },
+  {
+   "path": "/scaling/hgb | standard/fit_s",
+   "archived": 2.437684512138367,
+   "rerun": 2.2894629716873167,
+   "timing": true
+  },
+  {
+   "path": "/scaling/ridge | None/fit_s",
+   "archived": 0.1919187068939209,
+   "rerun": 0.15042645931243898,
+   "timing": true
+  },
+  {
+   "path": "/scaling/ridge | minmax/fit_s",
+   "archived": 0.24566807746887206,
+   "rerun": 0.16511116027832032,
+   "timing": true
+  },
+  {
+   "path": "/scaling/ridge | robust/fit_s",
+   "archived": 0.20968782901763916,
+   "rerun": 0.16421973705291748,
+   "timing": true
+  },
+  {
+   "path": "/scaling/ridge | standard/fit_s",
+   "archived": 0.217903208732605,
+   "rerun": 0.17236857414245604,
+   "timing": true
+  },
+  {
+   "path": "/versions/python",
+   "archived": "3.13.16",
+   "rerun": "3.13.18",
+   "timing": false
+  }
+ ],
+ "max_abs_diff_non_timing": 4.440892098500626e-16,
+ "n_different": 133,
+ "n_different_timing": 122,
+ "n_different_non_timing": 11
+}

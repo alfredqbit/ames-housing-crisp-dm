@@ -1,0 +1,102 @@
+{
+ "band_coverage": [
+  {
+   "covered_80": 0.8699186991869918,
+   "covered_90": 0.9471544715447154,
+   "group": "normal sales",
+   "holdout_houses": 246,
+   "median_width_usd_80": 35692.67798084747,
+   "median_width_usd_90": 48379.680090485985,
+   "nominal_80": 0.8,
+   "nominal_90": 0.9
+  },
+  {
+   "covered_80": 0.6086956521739131,
+   "covered_90": 0.7608695652173914,
+   "group": "other sales",
+   "holdout_houses": 46,
+   "median_width_usd_80": 50451.46728819677,
+   "median_width_usd_90": 80413.4463457278,
+   "nominal_80": 0.8,
+   "nominal_90": 0.9
+  },
+  {
+   "covered_80": 0.8287671232876712,
+   "covered_90": 0.9178082191780822,
+   "group": "all sales",
+   "holdout_houses": 292,
+   "median_width_usd_80": 37208.91233619278,
+   "median_width_usd_90": 50653.77431888347,
+   "nominal_80": 0.8,
+   "nominal_90": 0.9
+  }
+ ],
+ "files_sha256": {
+  "model_metadata": "ad16c35634eafd662d78b871a958ec71999afd1423de620d17e6157b9b167a5b"
+ },
+ "holdout": {
+  "mae_usd": 13904.261781764902,
+  "median_abs_error_pct": 5.318836889489531,
+  "n": 292
+ },
+ "holdout_flags": {
+  "above_4000_sqft": 0,
+  "outside_2006_2010": 0,
+  "outside_training_range": 11,
+  "sale_not_normal": 46,
+  "unexpected_missing": 0,
+  "unseen_category": 7
+ },
+ "model": {
+  "alpha": 8.531678524172815,
+  "data_sha256": "1e18addf81e5e4d347cc17ee6075bbe4a42b7fa26b9e5b063e8f692a5f929d41",
+  "error_band_source": "out-of-fold errors of 1164 development houses at or below 4,000 sq ft (first repetition, 5 folds)",
+  "error_bands": {
+   "normal": {
+    "80": [
+     -0.11206114420364877,
+     0.1094104801535778
+    ],
+    "90": [
+     -0.15299579757026915,
+     0.14716298714179743
+    ],
+    "median": 0.0037089721921876873,
+    "n": 951
+   },
+   "other": {
+    "80": [
+     -0.14344457458610338,
+     0.16451308157201333
+    ],
+    "90": [
+     -0.29010813911051087,
+     0.2200908001642392
+    ],
+    "median": 0.003798439628726058,
+    "n": 213
+   }
+  },
+  "feature_rung": "S5 +outlier removal",
+  "learner": "RidgeCV (30 penalties from 0.01 to 1,000, leave-one-out)",
+  "n_model_columns": 254,
+  "n_training_rows": 1164,
+  "name": "ames_ridge_engineered",
+  "package_version": "1.1.0",
+  "seed": 7255,
+  "software": {
+   "numpy": "2.5.3",
+   "pandas": "3.0.5",
+   "python": "3.13.18",
+   "scikit_learn": "1.9.1"
+  },
+  "target": "log(1 + SalePrice)"
+ },
+ "n_holdout_flagged": 58,
+ "self_test": {
+  "holdout_rmsle_phase_5": 0.11308110114784807,
+  "holdout_rmsle_saved_model": 0.11308110114784807,
+  "identical": true,
+  "max_abs_diff_out_of_fold_vs_phase_5": 0.0
+ }
+}
