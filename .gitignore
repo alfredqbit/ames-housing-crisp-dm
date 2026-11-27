@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Objects passed from one phase to the next; rebuilt by scripts/04_modeling.py
+outputs/cache/
+
+# Files of a quick test run (AMES_FAST=1); their numbers are not the reported ones
+*_fast.*
+
+# Operating system
+.DS_Store
+Thumbs.db

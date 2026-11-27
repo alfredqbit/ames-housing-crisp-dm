@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Feature engineering on the Ames housing data: a reproducible CRISP-DM project"
+abstract: "Code, data, and results for a study of what a documented sequence of engineered features adds to two models of house prices, organized by the six phases of CRISP-DM. One command reruns every number."
+version: 1.1.0
+date-released: 2026-11-27
+authors:
+  - family-names: "Sepúlveda-Jiménez"
+    given-names: "Alfredo"
+    affiliation: "School of Technology and Engineering, National University"
+repository-code: "https://github.com/alfredqbit/ames-housing-crisp-dm"
+license: MIT
+keywords:
+  - CRISP-DM
+  - reproducible research
+  - feature engineering
+  - cross-validation
+  - house prices

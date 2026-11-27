@@ -1,0 +1,14 @@
+# Keep the bytes of data and result files exactly as committed, on every operating system.
+# The code checks the SHA-256 hash of data/raw/train.csv, so Git must not convert its line endings.
+*.csv    -text
+*.json   -text
+*.md     text eol=lf
+*.py     text eol=lf
+*.txt    text eol=lf
+*.cff    text eol=lf
+*.ipynb  -text
+*.log    -text
+*.npz    binary
+*.joblib binary
+*.png    binary
+*.pdf    binary
